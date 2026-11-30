@@ -1,5 +1,5 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "katalog_ham_urunler": [
   {
    "boutiqueId": 61,
@@ -48,8 +48,8 @@
     "currencySymbol": "TL"
    },
    "ratingScore": {
-    "averageRating": 4.2966472303206995,
-    "totalCount": 1372
+    "averageRating": 4.297101449275362,
+    "totalCount": 1380
    },
    "stamps": {},
    "tagDetails": [
@@ -246,10 +246,10 @@
     }
    },
    "singlePromotion": null,
-   "rushDelivery": true,
+   "rushDelivery": false,
    "sameDayShipping": false,
    "nextDayDelivery": true,
-   "tomorrowShipping": false,
+   "tomorrowShipping": true,
    "dealBadge": null
   },
   {
@@ -299,8 +299,8 @@
     "currencySymbol": "TL"
    },
    "ratingScore": {
-    "averageRating": 4.035298607136041,
-    "totalCount": 5241
+    "averageRating": 4.035979440319816,
+    "totalCount": 5253
    },
    "stamps": {},
    "tagDetails": [
@@ -509,10 +509,10 @@
     }
    },
    "singlePromotion": null,
-   "rushDelivery": true,
+   "rushDelivery": false,
    "sameDayShipping": false,
    "nextDayDelivery": true,
-   "tomorrowShipping": false,
+   "tomorrowShipping": true,
    "dealBadge": null
   }
  ],
@@ -526,7 +526,7 @@
   "mımıza Katılın\",\"about_us\":\"Hakkımızda\",\"trendyol_assistant_question_text\":\"Yardım ister misiniz? Bize danışın.\",\"trendyol_assistant\":\"Trendyol Asistan\",\"shipping_return\":\"Kargo ve İadeler\",\"help_center\":\"Yardım Merkezi\",\"shop_i",
   "im\",\"header_my_reviews\":\"Değerlendirmelerim\",\"header_seller_questions\":\"Satıcı Mesajlarım\",\"header_loan\":\"Krediler\",\"header_raffle\":\"Şanslı Çekiliş\",\"header_my_coupons\":\"İndirim Kuponlarım\",\"header_my_personal_details\":\"Kullanıc",
   "_logo\":\"Trendyol\",\"site_logo_milla\":\"Trendyolmilla\",\"header_questions\":\"Mesajlarım\",\"header_trendyol_assistant_milla\":\"Asistan\",\"flash_sales\":\"Flaş Ürünler\",\"best_sellers\":\"Çok Satanlar\",\"navigation_onboarding_title\":\"Aradığın T",
-  "ct\":false,\"hasPromoExclude\":false,\"originInfo\":\"\"},\"isSellerQuestionEnabled\":true,\"favoriteCount\":140522,\"attributes\":[{\"key\":{\"id\":33,\"name\":\"Desen\"},\"value\":{\"id\":261977,\"name\":\"Düz\"},\"searchable\":true,\"type\":\"Pattern\",\"isStar",
+  "ct\":false,\"hasPromoExclude\":false,\"originInfo\":\"\"},\"isSellerQuestionEnabled\":true,\"favoriteCount\":140859,\"attributes\":[{\"key\":{\"id\":33,\"name\":\"Desen\"},\"value\":{\"id\":261977,\"name\":\"Düz\"},\"searchable\":true,\"type\":\"Pattern\",\"isStar",
   "3E{reviewCount}\\u003C\\u002Fbold\\u003E Değerlendirme\",\"total-questions-label\":\"\\u003Cbold\\u003E{questionCount}\\u003C\\u002Fbold\\u003E Soru-Cevap\",\"favorites-summary.count\":\"{favoriteCount}\",\"favorites-summary.count-with-label\":\"{f",
   "\"go-to-store-button-label-secondary\":\"Mağazaya Git\",\"seller-questions\":\"Satıcı Soruları ({questionCount})\",\"questions\":\"Toplam Fiyat\",\"your-question\":\"Sorunuz\",\"publish-question-criteria\":\"Soru Yayınlama Kriterlerimiz\",\"ask-ques",
   "ili sorularınızı buradan satıcıya sorabilirsiniz.\",\"art:ask-question-info\":\"Eser özellikleriyle ilgili sorularınızı buradan satıcıya sorabilirsiniz.\",\"ask-question-to-merchant\":\"Satıcıya Soru Sor\",\"privacy-statement-prompt\":\"Sor",
@@ -537,12 +537,28 @@
  "sepet_kesif": {
   "1224602680": {
    "detay_parcalari": [
-    "şil\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,2B\"},{\"key\":\"pageViewCount\",\"value\":\"593\"}]},\"listings\":{\"1224602680\"",
-    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,2B\"},{\"key\":\"pageViewCount\",\"value\":\"593\"}]},\"listings\":{\"1224602680\":{",
-    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,2B\"},{\"key\":\"pageViewCount\",\"value\":\"593\"}]},\"listings\":{\"1224602680\":{",
-    "\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,2B\"},{\"key\":\"pageViewCount\",\"value\":\"593\"}]},\"listings\":{\"1224602680\":{\"2663bfa465b006d51640c4b338ba40c6\":{\"availableQuantity\":null,\"sellingOut\":fal",
-    "\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,2B\"},{\"key\":\"pageViewCount\",\"value\":\"593\"}]},\"listings\":{\"1224602680\":{\"2663bfa465b006d51640c4b338ba40c6\":{\"availableQuantity\":null,\"sellingOut\":fal",
-    "e,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,2B\"},{\"key\":\"pageViewCount\",\"value\":\"593\"}]},\"listings\":{\"1224602680\":{\"2663bfa465b006d51640c4b338ba40c6\":{\"availableQuantity\":null,\"sellingOut\":fal",
+    "şil\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,3B\"},{\"key\":\"pageViewCount\",\"value\":\"535\"}]},\"listings\":{\"1224602680\"",
+    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,3B\"},{\"key\":\"pageViewCount\",\"value\":\"535\"}]},\"listings\":{\"1224602680\":{",
+    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,3B\"},{\"key\":\"pageViewCount\",\"value\":\"535\"}]},\"listings\":{\"1224602680\":{",
+    "\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,3B\"},{\"key\":\"pageViewCount\",\"value\":\"535\"}]},\"listings\":{\"1224602680\":{\"2663bfa465b006d51640c4b338ba40c6\":{\"availableQuantity\":null,\"sellingOut\":fal",
+    "\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,3B\"},{\"key\":\"pageViewCount\",\"value\":\"535\"}]},\"listings\":{\"1224602680\":{\"2663bfa465b006d51640c4b338ba40c6\":{\"availableQuantity\":null,\"sellingOut\":fal",
+    "e,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224602680\":[{\"key\":\"basketCount\",\"value\":\"1,2B\"},{\"key\":\"favoriteCount\",\"value\":\"8,3B\"},{\"key\":\"pageViewCount\",\"value\":\"535\"}]},\"listings\":{\"1224602680\":{\"2663bfa465b006d51640c4b338ba40c6\":{\"availableQuantity\":null,\"sellingOut\":fal",
+    "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
+    "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
+    "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"{hour} saat\",\"sold-product-info-remaining-time-seconds\":\"{second} saniye\",\"sold-product-info-remaining"
+   ],
+   "sosyal_screen_basket": "HATA: HTTP Error 404: Not Found",
+   "productgw_socialproof": "HATA: HTTP Error 556: <none>",
+   "socialproof_service": "HATA: HTTP Error 556: <none>"
+  },
+  "901071773": {
+   "detay_parcalari": [
+    "rdo\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"901071773\":[{\"key\":\"basketCount\",\"value\":\"1,1B\"},{\"key\":\"favoriteCount\",\"value\":\"93,3B\"},{\"key\":\"pageViewCount\",\"value\":\"873\"}]},\"listings\":{\"901071773\":",
+    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"901071773\":[{\"key\":\"basketCount\",\"value\":\"1,1B\"},{\"key\":\"favoriteCount\",\"value\":\"93,3B\"},{\"key\":\"pageViewCount\",\"value\":\"873\"}]},\"listings\":{\"901071773\":{\"",
+    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"901071773\":[{\"key\":\"basketCount\",\"value\":\"1,1B\"},{\"key\":\"favoriteCount\",\"value\":\"93,3B\"},{\"key\":\"pageViewCount\",\"value\":\"873\"}]},\"listings\":{\"901071773\":{\"",
+    ",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"901071773\":[{\"key\":\"basketCount\",\"value\":\"1,1B\"},{\"key\":\"favoriteCount\",\"value\":\"93,3B\"},{\"key\":\"pageViewCount\",\"value\":\"873\"}]},\"listings\":{\"901071773\":{\"90a195cd83c7896c440c410586350acd\":{\"availableQuantity\":null,\"sellingOut\":fal",
+    "l\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"901071773\":[{\"key\":\"basketCount\",\"value\":\"1,1B\"},{\"key\":\"favoriteCount\",\"value\":\"93,3B\"},{\"key\":\"pageViewCount\",\"value\":\"873\"}]},\"listings\":{\"901071773\":{\"90a195cd83c7896c440c410586350acd\":{\"availableQuantity\":null,\"sellingOut\":fal",
+    "ue,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"901071773\":[{\"key\":\"basketCount\",\"value\":\"1,1B\"},{\"key\":\"favoriteCount\",\"value\":\"93,3B\"},{\"key\":\"pageViewCount\",\"value\":\"873\"}]},\"listings\":{\"901071773\":{\"90a195cd83c7896c440c410586350acd\":{\"availableQuantity\":null,\"sellingOut\":fal",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"{hour} saat\",\"sold-product-info-remaining-time-seconds\":\"{second} saniye\",\"sold-product-info-remaining"
@@ -553,25 +569,12 @@
   },
   "86406024": {
    "detay_parcalari": [
-    "yah\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"517\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"}]},\"listings\":{\"86406024\":{\"0732d3b38b71d7674193f701d0a8d7bf\":{\"ava",
-    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"517\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"}]},\"listings\":{\"86406024\":{\"0732d3b38b71d7674193f701d0a8d7bf\":{\"avail",
-    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"517\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"}]},\"listings\":{\"86406024\":{\"0732d3b38b71d7674193f701d0a8d7bf\":{\"avail",
-    "\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"517\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"}]},\"listings\":{\"86406024\":{\"0732d3b38b71d7674193f701d0a8d7bf\":{\"availableQuantity\":null,\"sellingOut\":false,\"showSellingOutQuantity\":false}}}}}},",
-    "il\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"517\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"}]},\"listings\":{\"86406024\":{\"0732d3b38b71d7674193f701d0a8d7bf\":{\"availableQuantity\":null,\"sellingOut\":false,\"showSellingOutQuantity\":false}}}}}}<",
-    "rue,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"517\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"}]},\"listings\":{\"86406024\":{\"0732d3b38b71d7674193f701d0a8d7bf\":{\"availableQuantity\":null,\"sellingOut\":false,\"showSellingOutQuantity\":false}}}}},\"",
-    "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
-    "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
-    "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"{hour} saat\",\"sold-product-info-remaining-time-seconds\":\"{second} saniye\",\"sold-product-info-remaining"
-   ],
-   "sosyal_screen_basket": "HATA: HTTP Error 404: Not Found",
-   "productgw_socialproof": "HATA: HTTP Error 556: <none>",
-   "socialproof_service": "HATA: HTTP Error 556: <none>"
-  },
-  "1224599633": {
-   "detay_parcalari": [
-    "şil\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224599633\":[{\"key\":\"favoriteCount\",\"value\":\"6,5B\"},{\"key\":\"pageViewCount\",\"value\":\"439\"}]},\"listings\":{\"1224599633\":{\"469e16fbd3bc6db5625282a7490d8afc\":",
-    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224599633\":[{\"key\":\"favoriteCount\",\"value\":\"6,5B\"},{\"key\":\"pageViewCount\",\"value\":\"439\"}]},\"listings\":{\"1224599633\":{\"469e16fbd3bc6db5625282a7490d8afc\":{\"",
-    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1224599633\":[{\"key\":\"favoriteCount\",\"value\":\"6,5B\"},{\"key\":\"pageViewCount\",\"value\":\"439\"}]},\"listings\":{\"1224599633\":{\"469e16fbd3bc6db5625282a7490d8afc\":{\"",
+    "yah\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"516\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"},{\"key\":\"pageViewCount\",\"value\":\"330\"}]},\"listings\":{\"86406024\":{\"0",
+    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"516\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"},{\"key\":\"pageViewCount\",\"value\":\"330\"}]},\"listings\":{\"86406024\":{\"073",
+    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"516\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"},{\"key\":\"pageViewCount\",\"value\":\"330\"}]},\"listings\":{\"86406024\":{\"073",
+    "\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"516\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"},{\"key\":\"pageViewCount\",\"value\":\"330\"}]},\"listings\":{\"86406024\":{\"0732d3b38b71d7674193f701d0a8d7bf\":{\"availableQuantity\":null,\"sellingOut\":false",
+    "il\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"516\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"},{\"key\":\"pageViewCount\",\"value\":\"330\"}]},\"listings\":{\"86406024\":{\"0732d3b38b71d7674193f701d0a8d7bf\":{\"availableQuantity\":null,\"sellingOut\":false",
+    "rue,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"86406024\":[{\"key\":\"basketCount\",\"value\":\"516\"},{\"key\":\"favoriteCount\",\"value\":\"61,2B\"},{\"key\":\"pageViewCount\",\"value\":\"330\"}]},\"listings\":{\"86406024\":{\"0732d3b38b71d7674193f701d0a8d7bf\":{\"availableQuantity\":null,\"sellingOut\":false",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"{hour} saat\",\"sold-product-info-remaining-time-seconds\":\"{second} saniye\",\"sold-product-info-remaining"
