@@ -1,16 +1,16 @@
 {
- "collectedAt": "2026-12-05",
+ "collectedAt": "2026-12-06",
  "brand": "Los Ojos",
  "productCount": 355,
  "products": {
   "1045513205": {
    "name": "x Ece Kahverengi Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
    "price": 944.5,
-   "ratingCount": 1438,
+   "ratingCount": 1452,
    "rating": 4.3,
    "order": 100,
    "order_raw": "100+",
-   "favorite": 142000,
+   "favorite": 143000,
    "order3d": 500,
    "order3d_raw": "500+",
    "basket": 4400,
@@ -29,7 +29,7 @@
   "729649808": {
    "name": "Siyah Çapraz Bel Detaylı Cross Waist Tayt Envelope",
    "price": 594.5,
-   "ratingCount": 5315,
+   "ratingCount": 5320,
    "rating": 4.04,
    "order": 200,
    "order_raw": "200+",
@@ -52,7 +52,7 @@
   "129998832": {
    "name": "Kadın Siyah Yüksek Bel Toparlayıcı Çift Cepli Ispanyol Paça Tayt Bootcut",
    "price": 799.5,
-   "ratingCount": 11042,
+   "ratingCount": 11041,
    "rating": 4.25,
    "order": 100,
    "order_raw": "100+",
@@ -75,10 +75,10 @@
   "834011598": {
    "name": "x Melodi Siyah İspanyol Paça Jarse Pantolon Flared",
    "price": 849.5,
-   "ratingCount": 3492,
+   "ratingCount": 3496,
    "rating": 4.12,
-   "order": 100,
-   "order_raw": "100+",
+   "order": null,
+   "order_raw": null,
    "favorite": 160000,
    "order3d": 250,
    "order3d_raw": "250+",
@@ -98,7 +98,7 @@
   "834007684": {
    "name": "x Melodi Gri Melanj İspanyol Paça Jarse Pantolon Flared",
    "price": 849.5,
-   "ratingCount": 4620,
+   "ratingCount": 4622,
    "rating": 4.26,
    "order": null,
    "order_raw": null,
@@ -121,7 +121,7 @@
   "154459170": {
    "name": "Kadın Siyah Yüksek Bel Jogger Eşofman Altı Joggers",
    "price": 784.5,
-   "ratingCount": 7592,
+   "ratingCount": 7584,
    "rating": 4.44,
    "order": null,
    "order_raw": null,
@@ -144,8 +144,8 @@
   "1224602680": {
    "name": "x Ece Yeşil Yüksek Spor Tayt Mono Leggings",
    "price": 824.5,
-   "ratingCount": 44,
-   "rating": 3.89,
+   "ratingCount": 46,
+   "rating": 3.87,
    "order": null,
    "order_raw": null,
    "favorite": 9000,
@@ -171,7 +171,7 @@
    "rating": 4.27,
    "order": null,
    "order_raw": null,
-   "favorite": 160000,
+   "favorite": 159000,
    "order3d": 100,
    "order3d_raw": "100+",
    "basket": 982,
@@ -213,7 +213,7 @@
   "834013914": {
    "name": "x Melodi Siyah Fitilli Uzun Kollu Kısa Tulum Romper",
    "price": 834.5,
-   "ratingCount": 1149,
+   "ratingCount": 1152,
    "rating": 4.52,
    "order": null,
    "order_raw": null,
@@ -231,6 +231,29 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1346/product/media/images/prod/QC/20240603/14/b2f4daef-da6d-34a4-b408-41e5e372dc4e/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "655829041": {
+   "name": "Lacivert Çapraz Bel Detaylı Tayt Envelope",
+   "price": 594.5,
+   "ratingCount": 1777,
+   "rating": 4.18,
+   "order": null,
+   "order_raw": null,
+   "favorite": 61000,
+   "order3d": 100,
+   "order3d_raw": "100+",
+   "basket": 1000,
+   "views": 692,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260106/18/18a92757-db0b-3dbe-b126-b380f83f3fd1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "834014681": {
@@ -256,33 +279,10 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1345/product/media/images/prod/QC/20240603/14/b134b8bf-2f05-3df3-9e74-a0f925e2218a/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "655829041": {
-   "name": "Lacivert Çapraz Bel Detaylı Tayt Envelope",
-   "price": 594.5,
-   "ratingCount": 1776,
-   "rating": 4.18,
-   "order": null,
-   "order_raw": null,
-   "favorite": 61000,
-   "order3d": 100,
-   "order3d_raw": "100+",
-   "basket": 1000,
-   "views": 692,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260106/18/18a92757-db0b-3dbe-b126-b380f83f3fd1/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
   "1045494759": {
    "name": "x Ece Siyah Fermuarlı Spor Ceket Collared",
    "price": 1094.5,
-   "ratingCount": 274,
+   "ratingCount": 275,
    "rating": 4.23,
    "order": null,
    "order_raw": null,
@@ -328,11 +328,11 @@
   "1045500350": {
    "name": "x Ece Bordo Halter Yaka Top Halter Tank",
    "price": 664.5,
-   "ratingCount": 455,
+   "ratingCount": 457,
    "rating": 3.96,
    "order": null,
    "order_raw": null,
-   "favorite": 61000,
+   "favorite": 60000,
    "order3d": 82,
    "order3d_raw": "82",
    "basket": 647,
@@ -371,33 +371,10 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1638/prod/QC/20250220/19/ce269fb4-bebf-30b9-bb79-228d433309c0/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
-  "1224599633": {
-   "name": "x Ece Yeşil Fermuarlı Spor Ceket Collared",
-   "price": 1094.5,
-   "ratingCount": 28,
-   "rating": 4.68,
-   "order": null,
-   "order_raw": null,
-   "favorite": 7000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 229,
-   "views": 381,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/87ba8d23-7281-331b-b9dd-c551a700eeae/1_org_zoom.jpg",
-   "firstSeen": "2026-10-28"
-  },
   "129998182": {
    "name": "Kadın Lacivert Yüksek Bel Toparlayıcı Çift Cepli Ispanyol Paça Tayt Bootcut",
    "price": 799.5,
-   "ratingCount": 2887,
+   "ratingCount": 2888,
    "rating": 4.33,
    "order": null,
    "order_raw": null,
@@ -417,11 +394,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/05b819f3-0b25-39f3-b0e0-e959c11e1d94/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
+  "1224599633": {
+   "name": "x Ece Yeşil Fermuarlı Spor Ceket Collared",
+   "price": 1094.5,
+   "ratingCount": 30,
+   "rating": 4.7,
+   "order": null,
+   "order_raw": null,
+   "favorite": 7000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 229,
+   "views": 381,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/87ba8d23-7281-331b-b9dd-c551a700eeae/1_org_zoom.jpg",
+   "firstSeen": "2026-10-28"
+  },
   "1224599830": {
    "name": "x Melodi Yeşil İspanyol Paça Jarse Pantolon Flared",
    "price": 849.5,
-   "ratingCount": 20,
-   "rating": 3.7,
+   "ratingCount": 22,
+   "rating": 3.82,
    "order": null,
    "order_raw": null,
    "favorite": 3000,
@@ -463,29 +463,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/12/680237d9-9fa9-30ae-99e6-4cd8ef945815/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
-  "344201097": {
-   "name": "Siyah Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni",
-   "price": 619.5,
-   "ratingCount": 1382,
-   "rating": 4.1,
-   "order": null,
-   "order_raw": null,
-   "favorite": 84000,
-   "order3d": 48,
-   "order3d_raw": "48",
-   "basket": 402,
-   "views": 386,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/701dbeec-dac1-3c22-80f4-53f0195a2861/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
   "1224600958": {
    "name": "x Ece Yeşil Halter Yaka Top Halter Tank",
    "price": 664.5,
@@ -509,11 +486,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/39b1ea3b-0c9a-367f-a154-11708bae4f6f/1_org_zoom.jpg",
    "firstSeen": "2026-10-28"
   },
+  "344201097": {
+   "name": "Siyah Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni",
+   "price": 619.5,
+   "ratingCount": 1383,
+   "rating": 4.1,
+   "order": null,
+   "order_raw": null,
+   "favorite": 84000,
+   "order3d": 48,
+   "order3d_raw": "48",
+   "basket": 402,
+   "views": 386,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/701dbeec-dac1-3c22-80f4-53f0195a2861/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "1224603652": {
    "name": "Yeşil Geniş Kalıp Geniş Paça Eşofman Altı Straight Leg",
    "price": 1034.5,
-   "ratingCount": 18,
-   "rating": 3.94,
+   "ratingCount": 19,
+   "rating": 4,
    "order": null,
    "order_raw": null,
    "favorite": 4000,
@@ -531,6 +531,29 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/113b74cf-b307-33e0-8748-667daebee2f1/1_org_zoom.jpg",
    "firstSeen": "2026-11-03"
+  },
+  "1045500907": {
+   "name": "x Ece Bordo Yüksek Bel Spor Tayt Mono Leggings",
+   "price": 824.5,
+   "ratingCount": 354,
+   "rating": 3.79,
+   "order": null,
+   "order_raw": null,
+   "favorite": 24000,
+   "order3d": 84,
+   "order3d_raw": "84",
+   "basket": 546,
+   "views": 385,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/12/d8d78a13-746b-3946-baa0-0717a9e29528/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "946702965": {
    "name": "x Melodi Bordo Oversize Geniş Kalıp Tişört Boyfriend T-Shirt",
@@ -558,7 +581,7 @@
   "1045500574": {
    "name": "x Ece Siyah Halter Yaka Top Halter Tank",
    "price": 664.5,
-   "ratingCount": 477,
+   "ratingCount": 478,
    "rating": 4.08,
    "order": null,
    "order_raw": null,
@@ -577,52 +600,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/12/39d2defd-3cb7-30a0-be80-cda22d9b76e7/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
-  },
-  "1045500907": {
-   "name": "x Ece Bordo Yüksek Bel Spor Tayt Mono Leggings",
-   "price": 824.5,
-   "ratingCount": 353,
-   "rating": 3.8,
-   "order": null,
-   "order_raw": null,
-   "favorite": 24000,
-   "order3d": 84,
-   "order3d_raw": "84",
-   "basket": 546,
-   "views": 385,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/12/d8d78a13-746b-3946-baa0-0717a9e29528/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1224600987": {
-   "name": "x Melodi Yeşil Uzun Kollu Kısa Bluz Long Fitted",
-   "price": 594.5,
-   "ratingCount": 24,
-   "rating": 3.42,
-   "order": null,
-   "order_raw": null,
-   "favorite": 2000,
-   "order3d": 26,
-   "order3d_raw": "26",
-   "basket": 309,
-   "views": 138,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/00120475-8c26-3e91-8d4f-d4c548d5440e/1_org_zoom.jpg",
-   "firstSeen": "2026-10-28"
   },
   "1224599876": {
    "name": "Yeşil Geniş Kalıp Bisiklet Yaka Sweatshirt Crew Neck",
@@ -647,11 +624,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/050acbed-8eb9-3788-a107-d1dc1c92adba/1_org_zoom.jpg",
    "firstSeen": "2026-10-28"
   },
+  "1224600987": {
+   "name": "x Melodi Yeşil Uzun Kollu Kısa Bluz Long Fitted",
+   "price": 594.5,
+   "ratingCount": 25,
+   "rating": 3.48,
+   "order": null,
+   "order_raw": null,
+   "favorite": 2000,
+   "order3d": 26,
+   "order3d_raw": "26",
+   "basket": 309,
+   "views": 138,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/00120475-8c26-3e91-8d4f-d4c548d5440e/1_org_zoom.jpg",
+   "firstSeen": "2026-10-28"
+  },
   "903874990": {
    "name": "3 Adet Görünmez Lazer Kesim Boxer Külot Laser Cut Boyshort",
    "price": 874.5,
-   "ratingCount": 1113,
-   "rating": 4.27,
+   "ratingCount": 1117,
+   "rating": 4.26,
    "order": null,
    "order_raw": null,
    "favorite": 134000,
@@ -673,7 +673,7 @@
   "1045500926": {
    "name": "x Ece Siyah Yüksek Bel Spor Tayt Mono Leggings",
    "price": 824.5,
-   "ratingCount": 303,
+   "ratingCount": 304,
    "rating": 3.99,
    "order": null,
    "order_raw": null,
@@ -696,7 +696,7 @@
   "1045498667": {
    "name": "x Ece Bordo Fermuarlı Spor Ceket Collared",
    "price": 1094.5,
-   "ratingCount": 199,
+   "ratingCount": 200,
    "rating": 4.27,
    "order": null,
    "order_raw": null,
@@ -716,33 +716,10 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1787/prod/QC_PREP/20251106/12/faf5e559-c579-3552-bd0b-1d7aea3d7691/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "834014535": {
-   "name": "x Melodi Gri Melanj Bedene Oturan Tişört Short Fitted",
-   "price": 549.5,
-   "ratingCount": 1230,
-   "rating": 4.43,
-   "order": null,
-   "order_raw": null,
-   "favorite": 60000,
-   "order3d": 28,
-   "order3d_raw": "28",
-   "basket": 157,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1346/product/media/images/prod/QC/20240603/14/266cad68-43a3-3497-a65a-9e5f088b4bae/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
   "834004529": {
    "name": "x Melodi Siyah Bedene Oturan Tişört Short Fitted",
    "price": 549.5,
-   "ratingCount": 1139,
+   "ratingCount": 1140,
    "rating": 4.31,
    "order": null,
    "order_raw": null,
@@ -765,7 +742,7 @@
   "904602868": {
    "name": "Lazer Kesim Yüksek Bel Görünmez Boxer High Waisted Boyshort",
    "price": 544.5,
-   "ratingCount": 3942,
+   "ratingCount": 3947,
    "rating": 4.5,
    "order": null,
    "order_raw": null,
@@ -783,6 +760,29 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1646/prod/QC/20250303/21/26b8e111-4ccf-37b1-bb1d-96749f9624fe/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "834014535": {
+   "name": "x Melodi Gri Melanj Bedene Oturan Tişört Short Fitted",
+   "price": 549.5,
+   "ratingCount": 1231,
+   "rating": 4.43,
+   "order": null,
+   "order_raw": null,
+   "favorite": 60000,
+   "order3d": 28,
+   "order3d_raw": "28",
+   "basket": 157,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1346/product/media/images/prod/QC/20240603/14/266cad68-43a3-3497-a65a-9e5f088b4bae/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "1224609140": {
@@ -811,8 +811,8 @@
   "901445961": {
    "name": "Gri Melanj Geniş Kalıp Geniş Paça Eşofman Altı Straight Leg",
    "price": 1034.5,
-   "ratingCount": 112,
-   "rating": 4.02,
+   "ratingCount": 113,
+   "rating": 4.03,
    "order": null,
    "order_raw": null,
    "favorite": 34000,
@@ -834,8 +834,8 @@
   "1045513192": {
    "name": "x Ece Antrasit Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
    "price": 944.5,
-   "ratingCount": 774,
-   "rating": 4.2,
+   "ratingCount": 779,
+   "rating": 4.19,
    "order": null,
    "order_raw": null,
    "favorite": 61000,
@@ -853,6 +853,29 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/13/a2903085-c880-3a97-93d6-8c5556112704/1_org_zoom.jpg",
    "firstSeen": "2026-07-02"
+  },
+  "1045513204": {
+   "name": "x Ece Vizon Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
+   "price": 944.5,
+   "ratingCount": 397,
+   "rating": 4.38,
+   "order": null,
+   "order_raw": null,
+   "favorite": 42000,
+   "order3d": 100,
+   "order3d_raw": "100+",
+   "basket": 610,
+   "views": 1900,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/9daa1e6c-1c58-34fa-bec7-40f372736e8f/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "1224609625": {
    "name": "x Melodi Siyah Pamuklu Bol Kesim Jogger Eşofman Altı New Reversible",
@@ -877,52 +900,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/6addb265-21eb-3b37-bca4-62a68bf0e5ac/1_org_zoom.jpg",
    "firstSeen": "2026-11-02"
   },
-  "1140323930": {
-   "name": "x Ece Kahverengi Modal Kumaşlı Kısa Kollu Şortlu Pijama Takımı Ribbed PJ4",
-   "price": 769.5,
-   "ratingCount": 159,
-   "rating": 4.57,
-   "order": null,
-   "order_raw": null,
-   "favorite": 22000,
-   "order3d": 24,
-   "order3d_raw": "24",
-   "basket": 222,
-   "views": 378,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1929/prod/QC_ENRICHMENT/20260504/17/283dd2fe-c5a1-36d0-9ab1-8fdbda9d1d38/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
-  "155813505": {
-   "name": "Lacivert V Yaka Hafif Destekli Kaplı Spor Sütyeni Vneck",
-   "price": 619.5,
-   "ratingCount": 536,
-   "rating": 4.34,
-   "order": null,
-   "order_raw": null,
-   "favorite": 28000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 130,
-   "views": 105,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/90231e3e-d52b-383d-a714-740113a3ef9b/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
   "655379767": {
    "name": "Siyah Beli Lastikli Şalvar Görünümlü Harem Pantolon Yoga Joggers",
    "price": 789.5,
@@ -946,18 +923,18 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty744/product/media/images/20230223/18/287848135/866572610/2/2_org_zoom.jpg",
    "firstSeen": "2026-07-09"
   },
-  "1045513204": {
-   "name": "x Ece Vizon Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
-   "price": 944.5,
-   "ratingCount": 395,
-   "rating": 4.37,
+  "155813505": {
+   "name": "Lacivert V Yaka Hafif Destekli Kaplı Spor Sütyeni Vneck",
+   "price": 619.5,
+   "ratingCount": 539,
+   "rating": 4.34,
    "order": null,
    "order_raw": null,
-   "favorite": 42000,
-   "order3d": 100,
-   "order3d_raw": "100+",
-   "basket": 610,
-   "views": 1900,
+   "favorite": 28000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 130,
+   "views": 105,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -966,13 +943,36 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/9daa1e6c-1c58-34fa-bec7-40f372736e8f/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/90231e3e-d52b-383d-a714-740113a3ef9b/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "1140323930": {
+   "name": "x Ece Kahverengi Modal Kumaşlı Kısa Kollu Şortlu Pijama Takımı Ribbed PJ4",
+   "price": 769.5,
+   "ratingCount": 159,
+   "rating": 4.57,
+   "order": null,
+   "order_raw": null,
+   "favorite": 22000,
+   "order3d": 24,
+   "order3d_raw": "24",
+   "basket": 222,
+   "views": 378,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1929/prod/QC_ENRICHMENT/20260504/17/283dd2fe-c5a1-36d0-9ab1-8fdbda9d1d38/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
   "834010134": {
    "name": "x Melodi Lacivert İspanyol Paça Jarse Pantolon Flared",
    "price": 849.5,
-   "ratingCount": 562,
+   "ratingCount": 563,
    "rating": 4.28,
    "order": null,
    "order_raw": null,
@@ -1015,29 +1015,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1640/prod/QC/20250220/19/1624cab8-71e9-3ded-bd6f-482586b2fb1d/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "304912565": {
-   "name": "Kadın Beyaz Askılı Hafif Destekli Kaplı Spor Sütyeni Straps",
-   "price": 619.5,
-   "ratingCount": 1134,
-   "rating": 3.91,
-   "order": null,
-   "order_raw": null,
-   "favorite": 68000,
-   "order3d": 28,
-   "order3d_raw": "28",
-   "basket": 170,
-   "views": 137,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/16/f37fc6a8-78fc-39da-a409-9fb99cd1af59/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
   "1140487306": {
    "name": "x Ece Pembe Bel Detaylı İspanyol Paça Pantolon Ruched & Flared",
    "price": 994.5,
@@ -1059,29 +1036,6 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1895/prod/QC_ENRICHMENT/20260504/17/8c3addf9-e37d-3d67-a9c8-fec46f3a69b4/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1140486909": {
-   "name": "x Ece Pembe Yüksek Bel Spor Tayt Mono Leggings",
-   "price": 824.5,
-   "ratingCount": 89,
-   "rating": 3.64,
-   "order": null,
-   "order_raw": null,
-   "favorite": 11000,
-   "order3d": 31,
-   "order3d_raw": "31",
-   "basket": 318,
-   "views": 306,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1937/prod/QC_ENRICHMENT/20260504/17/aa8891af-f1d3-38ef-9de1-658a2acefc3a/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "1224605051": {
@@ -1106,6 +1060,52 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/abd872e6-a39b-34a2-ba4c-967a768d5292/1_org_zoom.jpg",
    "firstSeen": "2026-10-28"
+  },
+  "1140486909": {
+   "name": "x Ece Pembe Yüksek Bel Spor Tayt Mono Leggings",
+   "price": 824.5,
+   "ratingCount": 89,
+   "rating": 3.64,
+   "order": null,
+   "order_raw": null,
+   "favorite": 11000,
+   "order3d": 31,
+   "order3d_raw": "31",
+   "basket": 318,
+   "views": 306,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1937/prod/QC_ENRICHMENT/20260504/17/aa8891af-f1d3-38ef-9de1-658a2acefc3a/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "304912565": {
+   "name": "Kadın Beyaz Askılı Hafif Destekli Kaplı Spor Sütyeni Straps",
+   "price": 619.5,
+   "ratingCount": 1134,
+   "rating": 3.91,
+   "order": null,
+   "order_raw": null,
+   "favorite": 68000,
+   "order3d": 28,
+   "order3d_raw": "28",
+   "basket": 170,
+   "views": 137,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/16/f37fc6a8-78fc-39da-a409-9fb99cd1af59/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "1045501600": {
    "name": "x Ece Siyah Uzun Kollu U Yaka Spor Bluz Scoop Neck Top",
@@ -1133,8 +1133,8 @@
   "1045500357": {
    "name": "x Ece Vizon Halter Yaka Top Halter Tank",
    "price": 664.5,
-   "ratingCount": 323,
-   "rating": 4.05,
+   "ratingCount": 325,
+   "rating": 4.04,
    "order": null,
    "order_raw": null,
    "favorite": 49000,
@@ -1151,6 +1151,52 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_ENRICHMENT/20251110/13/206da0e8-8d7b-3c3c-a4c3-d9eda961a9e9/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "1224601003": {
+   "name": "Yeşil Geniş Kalıp Kapüşonlu Sweatshirt Hooded Sweat",
+   "price": 1084.5,
+   "ratingCount": 9,
+   "rating": 5,
+   "order": null,
+   "order_raw": null,
+   "favorite": 1000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 200,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/64de0f4a-9b60-3b95-8bdc-8c500e821542/1_org_zoom.jpg",
+   "firstSeen": "2026-10-28"
+  },
+  "1045513767": {
+   "name": "x Ece Gri Melanj Petek Dokulu Düğmeli Pijama Takımı Pointelle PJ",
+   "price": 1234.5,
+   "ratingCount": 83,
+   "rating": 3.9,
+   "order": null,
+   "order_raw": null,
+   "favorite": 12000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 127,
+   "views": 325,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/37f531e6-db1f-3c52-bf5f-1d2ee7552544/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "1140486357": {
@@ -1176,10 +1222,33 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1897/prod/QC_ENRICHMENT/20260504/17/da1064fe-9460-357e-b634-026e7543aa2c/1_org_zoom.jpg",
    "firstSeen": "2026-07-02"
   },
+  "1140485981": {
+   "name": "x Ece Pembe Fermuarlı Spor Ceket Collared",
+   "price": 1094.5,
+   "ratingCount": 51,
+   "rating": 4.49,
+   "order": null,
+   "order_raw": null,
+   "favorite": 11000,
+   "order3d": 21,
+   "order3d_raw": "21",
+   "basket": 374,
+   "views": 303,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1939/prod/QC_ENRICHMENT/20260504/17/8e276cc3-0be2-37ba-9cb4-ae1e63789201/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "154385500": {
    "name": "Kadın Lacivert Yüksek Bel Jogger Eşofman Altı",
    "price": 784.5,
-   "ratingCount": 2824,
+   "ratingCount": 2823,
    "rating": 4.57,
    "order": null,
    "order_raw": null,
@@ -1199,11 +1268,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/15/62a76d55-ccfa-3556-92e5-bb8cb76bc9a0/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "1224602593": {
+   "name": "x Melodi Yeşil Bedene Oturan Tişört Short Fitted",
+   "price": 549.5,
+   "ratingCount": 5,
+   "rating": 3.4,
+   "order": null,
+   "order_raw": null,
+   "favorite": 805,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 177,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/3c45c4c0-4533-3ddc-83a8-22cb7b19fd2f/1_org_zoom.jpg",
+   "firstSeen": "2026-10-28"
+  },
   "901443906": {
    "name": "Gri Melanj Geniş Kalıp Bisiklet Yaka Sweatshirt Crew Neck",
    "price": 914.5,
-   "ratingCount": 36,
-   "rating": 4.14,
+   "ratingCount": 37,
+   "rating": 4.16,
    "order": null,
    "order_raw": null,
    "favorite": 7000,
@@ -1225,8 +1317,8 @@
   "1224607719": {
    "name": "Beyaz Pamuklu Tozluk Görünümlü Uzun Boy Unisex Çorap Scrunch Socks",
    "price": 449.5,
-   "ratingCount": 4,
-   "rating": 4.5,
+   "ratingCount": 5,
+   "rating": 4.6,
    "order": null,
    "order_raw": null,
    "favorite": 2000,
@@ -1244,121 +1336,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/9bf9e012-e312-3771-83b8-a28b8c95775b/1_org_zoom.jpg",
    "firstSeen": "2026-10-31"
-  },
-  "1045513767": {
-   "name": "x Ece Gri Melanj Petek Dokulu Düğmeli Pijama Takımı Pointelle PJ",
-   "price": 1234.5,
-   "ratingCount": 83,
-   "rating": 3.9,
-   "order": null,
-   "order_raw": null,
-   "favorite": 12000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 127,
-   "views": 325,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/37f531e6-db1f-3c52-bf5f-1d2ee7552544/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1224602593": {
-   "name": "x Melodi Yeşil Bedene Oturan Tişört Short Fitted",
-   "price": 549.5,
-   "ratingCount": 5,
-   "rating": 3.4,
-   "order": null,
-   "order_raw": null,
-   "favorite": 804,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 177,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/3c45c4c0-4533-3ddc-83a8-22cb7b19fd2f/1_org_zoom.jpg",
-   "firstSeen": "2026-10-28"
-  },
-  "1224601003": {
-   "name": "Yeşil Geniş Kalıp Kapüşonlu Sweatshirt Hooded Sweat",
-   "price": 1084.5,
-   "ratingCount": 9,
-   "rating": 5,
-   "order": null,
-   "order_raw": null,
-   "favorite": 1000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 200,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/64de0f4a-9b60-3b95-8bdc-8c500e821542/1_org_zoom.jpg",
-   "firstSeen": "2026-10-28"
-  },
-  "1140485981": {
-   "name": "x Ece Pembe Fermuarlı Spor Ceket Collared",
-   "price": 1094.5,
-   "ratingCount": 50,
-   "rating": 4.5,
-   "order": null,
-   "order_raw": null,
-   "favorite": 11000,
-   "order3d": 21,
-   "order3d_raw": "21",
-   "basket": 374,
-   "views": 303,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1939/prod/QC_ENRICHMENT/20260504/17/8e276cc3-0be2-37ba-9cb4-ae1e63789201/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1140323595": {
-   "name": "x Ece Siyah Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
-   "price": 679.5,
-   "ratingCount": 114,
-   "rating": 3.97,
-   "order": null,
-   "order_raw": null,
-   "favorite": 10000,
-   "order3d": 20,
-   "order3d_raw": "20",
-   "basket": 155,
-   "views": 192,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1915/prod/QC_ENRICHMENT/20260504/17/be916f30-ddee-390a-8974-1c4d5860d21e/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
   },
   "1224607146": {
    "name": "Bej Pamuklu Tozluk Görünümlü Uzun Boy Unisex Çorap Scrunch Socks",
@@ -1383,18 +1360,18 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/41c1d043-c554-3f93-84fb-b0fb3889f648/1_org_zoom.jpg",
    "firstSeen": "2026-10-31"
   },
-  "130000406": {
-   "name": "Kadın Antrasit Yüksek Bel Toparlayıcı Çift Cepli Ispanyol Paça Tayt Bootcut",
-   "price": 799.5,
-   "ratingCount": 794,
-   "rating": 4.24,
+  "1140323595": {
+   "name": "x Ece Siyah Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
+   "price": 679.5,
+   "ratingCount": 114,
+   "rating": 3.97,
    "order": null,
    "order_raw": null,
-   "favorite": 24000,
-   "order3d": 26,
-   "order3d_raw": "26",
-   "basket": 340,
-   "views": 234,
+   "favorite": 10000,
+   "order3d": 20,
+   "order3d_raw": "20",
+   "basket": 155,
+   "views": 192,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -1403,8 +1380,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/6f2518e9-54ed-3618-851d-b8ba8e34047e/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1915/prod/QC_ENRICHMENT/20260504/17/be916f30-ddee-390a-8974-1c4d5860d21e/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "120593525": {
    "name": "Lacivert Hafif Destekli Sırt Detaylı Kaplı Crop Top Büstiyer Cropped",
@@ -1429,11 +1406,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/09d43db7-ec92-376e-a47a-3d728ca81830/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "130000406": {
+   "name": "Kadın Antrasit Yüksek Bel Toparlayıcı Çift Cepli Ispanyol Paça Tayt Bootcut",
+   "price": 799.5,
+   "ratingCount": 794,
+   "rating": 4.24,
+   "order": null,
+   "order_raw": null,
+   "favorite": 24000,
+   "order3d": 26,
+   "order3d_raw": "26",
+   "basket": 340,
+   "views": 234,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/6f2518e9-54ed-3618-851d-b8ba8e34047e/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
   "1224608419": {
    "name": "Yeşil Pamuklu Tozluk Görünümlü Uzun Boy Unisex Çorap Scrunch Socks",
    "price": 449.5,
-   "ratingCount": 5,
-   "rating": 4.8,
+   "ratingCount": 6,
+   "rating": 4.83,
    "order": null,
    "order_raw": null,
    "favorite": 1000,
@@ -1451,29 +1451,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/ac1a1df6-7746-3546-8763-ead1c84ca05a/1_org_zoom.jpg",
    "firstSeen": "2026-10-31"
-  },
-  "834013314": {
-   "name": "x Melodi Lacivert Uzun Kollu Kısa Bluz Long Fitted",
-   "price": 594.5,
-   "ratingCount": 405,
-   "rating": 4.33,
-   "order": null,
-   "order_raw": null,
-   "favorite": 14000,
-   "order3d": 48,
-   "order3d_raw": "48",
-   "basket": 298,
-   "views": 124,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1344/product/media/images/prod/QC/20240603/14/c017f02f-8386-3459-8f18-22e452b55035/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
   },
   "1045498653": {
    "name": "x Ece Lacivert Fermuarlı Spor Ceket Collared",
@@ -1544,6 +1521,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/12/d66fb261-7c5c-3452-bf96-101b70e1a4e7/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "692791737": {
+   "name": "Kadın Gri Yüksek Bel Toparlayıcı Çift Cepli İspanyol Paça Tayt Bootcut",
+   "price": 799.5,
+   "ratingCount": 981,
+   "rating": 4.1,
+   "order": null,
+   "order_raw": null,
+   "favorite": 68000,
+   "order3d": 24,
+   "order3d_raw": "24",
+   "basket": 204,
+   "views": 422,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/6fcbd092-59ca-3d08-943b-d7c21909e7c3/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "1224607641": {
    "name": "Pamuklu Orta Boy Unisex Çorap Half Crew Socks",
    "price": 599.5,
@@ -1551,7 +1551,7 @@
    "rating": 5,
    "order": null,
    "order_raw": null,
-   "favorite": 622,
+   "favorite": 632,
    "order3d": null,
    "order3d_raw": null,
    "basket": 151,
@@ -1567,11 +1567,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/de8dc899-2d62-3ae3-8c91-66725863699b/1_org_zoom.jpg",
    "firstSeen": "2026-10-31"
   },
+  "834013314": {
+   "name": "x Melodi Lacivert Uzun Kollu Kısa Bluz Long Fitted",
+   "price": 594.5,
+   "ratingCount": 406,
+   "rating": 4.33,
+   "order": null,
+   "order_raw": null,
+   "favorite": 14000,
+   "order3d": 48,
+   "order3d_raw": "48",
+   "basket": 298,
+   "views": 124,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1344/product/media/images/prod/QC/20240603/14/c017f02f-8386-3459-8f18-22e452b55035/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
+  },
   "156043784": {
    "name": "Siyah V Yaka Hafif Destekli Kaplı Spor Sütyeni",
    "price": 619.5,
-   "ratingCount": 644,
-   "rating": 4.3,
+   "ratingCount": 646,
+   "rating": 4.31,
    "order": null,
    "order_raw": null,
    "favorite": 20000,
@@ -1593,7 +1616,7 @@
   "120101043": {
    "name": "Lacivert Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni",
    "price": 619.5,
-   "ratingCount": 550,
+   "ratingCount": 552,
    "rating": 4.21,
    "order": null,
    "order_raw": null,
@@ -1616,7 +1639,7 @@
   "701480694": {
    "name": "Mavi Gri Destekli Sırt Detaylı Kaplı Spor Sütyeni Strappy Back",
    "price": 584.5,
-   "ratingCount": 423,
+   "ratingCount": 422,
    "rating": 4.28,
    "order": null,
    "order_raw": null,
@@ -1636,98 +1659,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/c778d8e2-00cf-376d-a639-15b5ec6de4c6/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
-  "692791737": {
-   "name": "Kadın Gri Yüksek Bel Toparlayıcı Çift Cepli İspanyol Paça Tayt Bootcut",
-   "price": 799.5,
-   "ratingCount": 980,
-   "rating": 4.09,
-   "order": null,
-   "order_raw": null,
-   "favorite": 68000,
-   "order3d": 24,
-   "order3d_raw": "24",
-   "basket": 204,
-   "views": 422,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/6fcbd092-59ca-3d08-943b-d7c21909e7c3/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1140323566": {
-   "name": "x Ece Pembe Spor Sütyeni Super Crop Top",
-   "price": 614.5,
-   "ratingCount": 78,
-   "rating": 4.26,
-   "order": null,
-   "order_raw": null,
-   "favorite": 11000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 152,
-   "views": 201,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1937/prod/QC_ENRICHMENT/20260504/17/146e3ab0-43ab-3ce9-aff9-efd4cffe6da4/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "701542395": {
-   "name": "Siyah Destekli Sırt Detaylı Kaplı Spor Sütyeni",
-   "price": 584.5,
-   "ratingCount": 1137,
-   "rating": 4.22,
-   "order": null,
-   "order_raw": null,
-   "favorite": 57000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 91,
-   "views": 105,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/60a48d8f-8de9-3348-b3c4-d4d775dd2105/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
-  "812666599": {
-   "name": "Vizon Yüksek Bel Dikişsiz Toparlayıcı Spor Tayt Stripes",
-   "price": 499.5,
-   "ratingCount": 7,
-   "rating": 3.57,
-   "order": null,
-   "order_raw": null,
-   "favorite": 1000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 39,
-   "views": 114,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1199/product/media/images/prod/SPM/PIM/20240306/18/89f1ae25-02f3-3c46-9f51-964f1452468e/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
   "1224608400": {
    "name": "Siyah Pamuklu Tozluk Görünümlü Uzun Boy Unisex Çorap Scrunch Socks",
    "price": 449.5,
@@ -1735,7 +1666,7 @@
    "rating": 5,
    "order": null,
    "order_raw": null,
-   "favorite": 761,
+   "favorite": 779,
    "order3d": 32,
    "order3d_raw": "32",
    "basket": 126,
@@ -1754,7 +1685,7 @@
   "1045500918": {
    "name": "x Ece Lacivert Yüksek Bel Spor Tayt Mono Leggings",
    "price": 824.5,
-   "ratingCount": 179,
+   "ratingCount": 180,
    "rating": 3.91,
    "order": null,
    "order_raw": null,
@@ -1774,18 +1705,18 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/12/28348951-78ab-33ac-ab75-f893b78f5cf8/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "1224606736": {
-   "name": "Pamuklu Orta Boy Unisex Çorap Half Crew Socks",
-   "price": 599.5,
-   "ratingCount": 11,
-   "rating": 4.91,
+  "1140323566": {
+   "name": "x Ece Pembe Spor Sütyeni Super Crop Top",
+   "price": 614.5,
+   "ratingCount": 79,
+   "rating": 4.22,
    "order": null,
    "order_raw": null,
-   "favorite": 392,
+   "favorite": 11000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 127,
-   "views": null,
+   "basket": 152,
+   "views": 201,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -1794,8 +1725,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/0f03672a-ce77-340b-be48-bb94ec5ef137/1_org_zoom.jpg",
-   "firstSeen": "2026-10-31"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1937/prod/QC_ENRICHMENT/20260504/17/146e3ab0-43ab-3ce9-aff9-efd4cffe6da4/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "904602638": {
    "name": "Lazer Kesim Yüksek Bel Görünmez Külot High Waisted Briefs",
@@ -1820,17 +1751,40 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1645/prod/QC/20250303/21/acd6801c-2c5f-33f1-8316-ad80879f38dd/1_org_zoom.jpg",
    "firstSeen": "2026-07-06"
   },
-  "1224607577": {
-   "name": "Yeşil Bedene Oturan Kısa Kollu Bluz Half Sleeve",
-   "price": 549.5,
-   "ratingCount": 2,
-   "rating": 4,
+  "812666599": {
+   "name": "Vizon Yüksek Bel Dikişsiz Toparlayıcı Spor Tayt Stripes",
+   "price": 499.5,
+   "ratingCount": 8,
+   "rating": 3.75,
    "order": null,
    "order_raw": null,
-   "favorite": 710,
+   "favorite": 1000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 43,
+   "basket": 39,
+   "views": 114,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1199/product/media/images/prod/SPM/PIM/20240306/18/89f1ae25-02f3-3c46-9f51-964f1452468e/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "1224606736": {
+   "name": "Pamuklu Orta Boy Unisex Çorap Half Crew Socks",
+   "price": 599.5,
+   "ratingCount": 11,
+   "rating": 4.91,
+   "order": null,
+   "order_raw": null,
+   "favorite": 397,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 127,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -1840,8 +1794,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/ed14c4ad-c0f4-3e3f-88c6-0e3cfbb0fe45/1_org_zoom.jpg",
-   "firstSeen": "2026-11-02"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/0f03672a-ce77-340b-be48-bb94ec5ef137/1_org_zoom.jpg",
+   "firstSeen": "2026-10-31"
   },
   "834012875": {
    "name": "x Melodi Lacivert Bedene Oturan Tişört Short Fitted",
@@ -1866,17 +1820,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1345/product/media/images/prod/QC/20240603/14/1cee4b94-6ac4-3760-b9fa-7ac19d06aaf6/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "86701991": {
-   "name": "Kadın Lacivert Yüksek Bel Çift Cepli Toparlayıcı Spor Tayt",
-   "price": 774.5,
-   "ratingCount": 596,
-   "rating": 3.91,
+  "1224607577": {
+   "name": "Yeşil Bedene Oturan Kısa Kollu Bluz Half Sleeve",
+   "price": 549.5,
+   "ratingCount": 2,
+   "rating": 4,
    "order": null,
    "order_raw": null,
-   "favorite": 14000,
+   "favorite": 719,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 131,
+   "basket": 43,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -1886,8 +1840,31 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/18/10c6250e-ac52-3f77-b5f9-229c316555c9/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/ed14c4ad-c0f4-3e3f-88c6-0e3cfbb0fe45/1_org_zoom.jpg",
+   "firstSeen": "2026-11-02"
+  },
+  "701542395": {
+   "name": "Siyah Destekli Sırt Detaylı Kaplı Spor Sütyeni",
+   "price": 584.5,
+   "ratingCount": 1136,
+   "rating": 4.22,
+   "order": null,
+   "order_raw": null,
+   "favorite": 57000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 91,
+   "views": 105,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/60a48d8f-8de9-3348-b3c4-d4d775dd2105/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "115481492": {
    "name": "Kadın Siyah Yüksek Bel Toparlayıcı Bisikletçi Şortu Kısa Spor Tayt Biker Basics",
@@ -1938,8 +1915,8 @@
   "1045500913": {
    "name": "x Ece Vizon Yüksek Bel Spor Tayt Mono Leggings",
    "price": 824.5,
-   "ratingCount": 151,
-   "rating": 4.04,
+   "ratingCount": 152,
+   "rating": 4.02,
    "order": null,
    "order_raw": null,
    "favorite": 13000,
@@ -1958,79 +1935,10 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_ENRICHMENT/20251110/13/288cf953-f153-3054-897c-cb867ce14f95/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "901446700": {
-   "name": "Siyah Fitilli Kısa Kollu Kısa Tulum Short Romper",
-   "price": 834.5,
-   "ratingCount": 748,
-   "rating": 4.46,
-   "order": null,
-   "order_raw": null,
-   "favorite": 78000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 187,
-   "views": 140,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/2ded77a5-e14e-3a29-a0e0-ebb8ab57165a/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "901444145": {
-   "name": "Bordo Geniş Kalıp Geniş Paça Eşofman Altı Straight Leg",
-   "price": 1034.5,
-   "ratingCount": 100,
-   "rating": 4.02,
-   "order": null,
-   "order_raw": null,
-   "favorite": 15000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 134,
-   "views": 193,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/595e5e94-6fe9-393c-9b7d-a021aa0d839d/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
-  },
-  "945480081": {
-   "name": "Siyah Katlanabilir Bel Detaylı Şort Lounge Shorts",
-   "price": 589.5,
-   "ratingCount": 261,
-   "rating": 4.08,
-   "order": null,
-   "order_raw": null,
-   "favorite": 20000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 128,
-   "views": 112,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1694/prod/QC_PREP/20250616/17/10d41d27-36f5-3929-a93c-aee449a1adab/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
   "736250093": {
    "name": "3 Adet Seamless Boxer Külot 3xBoyshort",
    "price": 659.5,
-   "ratingCount": 1739,
+   "ratingCount": 1738,
    "rating": 4.47,
    "order": null,
    "order_raw": null,
@@ -2048,52 +1956,6 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1653/prod/QC/20250326/16/902a2e8c-3155-34be-93d5-f1e4e4ec4d1f/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1057245120": {
-   "name": "Lacivert Çapraz Bel Detaylı Tayt New Envelope",
-   "price": 834.5,
-   "ratingCount": 54,
-   "rating": 4.22,
-   "order": null,
-   "order_raw": null,
-   "favorite": 6000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 66,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1792/prod/QC_PREP/20251127/15/d83283ce-0537-3304-bc2a-450d9ca2ab1a/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "154468172": {
-   "name": "Kadın Antrasit Yüksek Bel Jogger Eşofman Altı Joggers",
-   "price": 784.5,
-   "ratingCount": 1753,
-   "rating": 4.46,
-   "order": null,
-   "order_raw": null,
-   "favorite": 27000,
-   "order3d": 40,
-   "order3d_raw": "40",
-   "basket": 243,
-   "views": 159,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/c3f03890-248c-3f40-ad9c-09139cfe4da6/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "1045500349": {
@@ -2119,33 +1981,10 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/12/c9635df5-548d-3515-abdd-563c7daa60f4/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "1224606772": {
-   "name": "3 Çift Çok Renkli Pamuklu Uzun Boy Unisex Çorap Crew Socks",
-   "price": 599.5,
-   "ratingCount": 4,
-   "rating": 4,
-   "order": null,
-   "order_raw": null,
-   "favorite": 700,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 151,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/a97892aa-9d4d-3c48-8b12-ffd9af1587d0/1_org_zoom.jpg",
-   "firstSeen": "2026-10-31"
-  },
   "120274055": {
    "name": "Siyah Hafif Destekli Sırt Detaylı Kaplı Crop Top Büstiyer Cropped",
    "price": 619.5,
-   "ratingCount": 498,
+   "ratingCount": 499,
    "rating": 4.31,
    "order": null,
    "order_raw": null,
@@ -2163,6 +2002,121 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/ed99bde8-18fd-3bd8-ae47-b71c97496f51/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "901446700": {
+   "name": "Siyah Fitilli Kısa Kollu Kısa Tulum Short Romper",
+   "price": 834.5,
+   "ratingCount": 748,
+   "rating": 4.46,
+   "order": null,
+   "order_raw": null,
+   "favorite": 78000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 187,
+   "views": 140,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/2ded77a5-e14e-3a29-a0e0-ebb8ab57165a/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "945480081": {
+   "name": "Siyah Katlanabilir Bel Detaylı Şort Lounge Shorts",
+   "price": 589.5,
+   "ratingCount": 261,
+   "rating": 4.08,
+   "order": null,
+   "order_raw": null,
+   "favorite": 20000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 128,
+   "views": 112,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1694/prod/QC_PREP/20250616/17/10d41d27-36f5-3929-a93c-aee449a1adab/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "1057245120": {
+   "name": "Lacivert Çapraz Bel Detaylı Tayt New Envelope",
+   "price": 834.5,
+   "ratingCount": 54,
+   "rating": 4.22,
+   "order": null,
+   "order_raw": null,
+   "favorite": 6000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 66,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1792/prod/QC_PREP/20251127/15/d83283ce-0537-3304-bc2a-450d9ca2ab1a/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "901444145": {
+   "name": "Bordo Geniş Kalıp Geniş Paça Eşofman Altı Straight Leg",
+   "price": 1034.5,
+   "ratingCount": 100,
+   "rating": 4.02,
+   "order": null,
+   "order_raw": null,
+   "favorite": 15000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 134,
+   "views": 193,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/595e5e94-6fe9-393c-9b7d-a021aa0d839d/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
+  },
+  "86701991": {
+   "name": "Kadın Lacivert Yüksek Bel Çift Cepli Toparlayıcı Spor Tayt",
+   "price": 774.5,
+   "ratingCount": 598,
+   "rating": 3.91,
+   "order": null,
+   "order_raw": null,
+   "favorite": 14000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 131,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/18/10c6250e-ac52-3f77-b5f9-229c316555c9/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "97555654": {
@@ -2191,7 +2145,7 @@
   "834012876": {
    "name": "x Melodi Beyaz Uzun Kollu Kısa Bluz Long Fitted",
    "price": 594.5,
-   "ratingCount": 541,
+   "ratingCount": 542,
    "rating": 4.14,
    "order": null,
    "order_raw": null,
@@ -2211,6 +2165,52 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1345/product/media/images/prod/QC/20240603/14/379305ae-f2e1-3c94-a0aa-a95ea87dd8d2/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "154468172": {
+   "name": "Kadın Antrasit Yüksek Bel Jogger Eşofman Altı Joggers",
+   "price": 784.5,
+   "ratingCount": 1757,
+   "rating": 4.46,
+   "order": null,
+   "order_raw": null,
+   "favorite": 27000,
+   "order3d": 40,
+   "order3d_raw": "40",
+   "basket": 243,
+   "views": 159,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/c3f03890-248c-3f40-ad9c-09139cfe4da6/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "1224606772": {
+   "name": "3 Çift Çok Renkli Pamuklu Uzun Boy Unisex Çorap Crew Socks",
+   "price": 599.5,
+   "ratingCount": 5,
+   "rating": 3.6,
+   "order": null,
+   "order_raw": null,
+   "favorite": 704,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 151,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/a97892aa-9d4d-3c48-8b12-ffd9af1587d0/1_org_zoom.jpg",
+   "firstSeen": "2026-10-31"
+  },
   "1224609058": {
    "name": "x Melodi Gri Melanj Pamuklu Bol Kesim Jogger Eşofman Altı New Reversible",
    "price": 1034.5,
@@ -2218,7 +2218,7 @@
    "rating": 4,
    "order": null,
    "order_raw": null,
-   "favorite": 703,
+   "favorite": 710,
    "order3d": null,
    "order3d_raw": null,
    "basket": 127,
@@ -2257,6 +2257,52 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1906/prod/QC_ENRICHMENT/20260504/17/69fd412c-8722-3302-8967-b6a75a668d22/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "1045512291": {
+   "name": "x Ece Vizon Modal Kumaşlı Uzun Kollu Şortlu Pijama Takımı Ribbed PJ",
+   "price": 769.5,
+   "ratingCount": 184,
+   "rating": 4.57,
+   "order": null,
+   "order_raw": null,
+   "favorite": 22000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 53,
+   "views": 225,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/12/db95514b-360a-3b69-88c6-79af838dac74/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
+  "1224608974": {
+   "name": "Gri Melanj Bedene Oturan Kısa Kollu Bluz Half Sleeve",
+   "price": 549.5,
+   "ratingCount": 2,
+   "rating": 5,
+   "order": null,
+   "order_raw": null,
+   "favorite": 225,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 26,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/901a99c0-81fc-3051-9576-9895e84d82de/1_org_zoom.jpg",
+   "firstSeen": "2026-11-02"
+  },
   "1045498656": {
    "name": "x Ece Vizon Fermuarlı Spor Ceket Collared",
    "price": 1094.5,
@@ -2280,18 +2326,18 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/12/cfd91568-2448-3afd-bea8-ec2785f32421/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
-  "1045512291": {
-   "name": "x Ece Vizon Modal Kumaşlı Uzun Kollu Şortlu Pijama Takımı Ribbed PJ",
-   "price": 769.5,
-   "ratingCount": 184,
-   "rating": 4.57,
+  "1140323682": {
+   "name": "x Ece Bordo Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
+   "price": 679.5,
+   "ratingCount": 27,
+   "rating": 3.59,
    "order": null,
    "order_raw": null,
-   "favorite": 22000,
+   "favorite": 4000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 53,
-   "views": 225,
+   "basket": 95,
+   "views": 138,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -2300,8 +2346,31 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/12/db95514b-360a-3b69-88c6-79af838dac74/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1934/prod/QC_ENRICHMENT/20260504/17/7f081a56-5715-382c-a1cb-16301ddf77d9/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "304364347": {
+   "name": "Kadın Ekru Askılı Fitilli Kare Yaka Crop Top Büstiyer Square",
+   "price": 559.5,
+   "ratingCount": 458,
+   "rating": 4.36,
+   "order": null,
+   "order_raw": null,
+   "favorite": 30000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 47,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1415/product/media/images/prod/QC/20240711/13/39c3e8d0-2945-3ab5-84e3-6cc5b76a0df9/1_org_zoom.jpg",
+   "firstSeen": "2026-08-31"
   },
   "659623133": {
    "name": "Kadın Haki Kargo Cepli Beli Ve Paçası Lastikli Jogger Pantolon Cargo",
@@ -2326,17 +2395,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/dc754ec2-1c8b-3e9a-b8ac-b8d13f85508e/1_org_zoom.jpg",
    "firstSeen": "2026-08-05"
   },
-  "1224608974": {
-   "name": "Gri Melanj Bedene Oturan Kısa Kollu Bluz Half Sleeve",
-   "price": 549.5,
-   "ratingCount": 2,
-   "rating": 5,
+  "1140323792": {
+   "name": "x Ece Bordo Yüksek Bel Kısa Tayt Mono Biker",
+   "price": 649.5,
+   "ratingCount": 59,
+   "rating": 4.24,
    "order": null,
    "order_raw": null,
-   "favorite": 220,
+   "favorite": 5000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 26,
+   "basket": 52,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2346,20 +2415,20 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/901a99c0-81fc-3051-9576-9895e84d82de/1_org_zoom.jpg",
-   "firstSeen": "2026-11-02"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1893/prod/QC_ENRICHMENT/20260504/17/05da2ac4-5dcf-3434-b97a-6afbadbe34d8/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
-  "304364347": {
-   "name": "Kadın Ekru Askılı Fitilli Kare Yaka Crop Top Büstiyer Square",
-   "price": 559.5,
-   "ratingCount": 461,
-   "rating": 4.37,
+  "120101108": {
+   "name": "Antrasit Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni Crisscross",
+   "price": 619.5,
+   "ratingCount": 281,
+   "rating": 4.19,
    "order": null,
    "order_raw": null,
-   "favorite": 30000,
+   "favorite": 11000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 47,
+   "basket": 73,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2369,21 +2438,21 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1415/product/media/images/prod/QC/20240711/13/39c3e8d0-2945-3ab5-84e3-6cc5b76a0df9/1_org_zoom.jpg",
-   "firstSeen": "2026-08-31"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/16/e1504011-ee70-374a-87a8-77c453778e40/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
-  "1140402507": {
-   "name": "x Ece Pembe Kare Yaka Askılı Kısa Spor Tulum Unitard",
-   "price": 909.5,
-   "ratingCount": 67,
-   "rating": 3.81,
+  "1140323700": {
+   "name": "x Ece Pembe Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
+   "price": 679.5,
+   "ratingCount": 91,
+   "rating": 3.9,
    "order": null,
    "order_raw": null,
-   "favorite": 24000,
+   "favorite": 12000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 113,
-   "views": 323,
+   "basket": 103,
+   "views": null,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -2392,7 +2461,7 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_ENRICHMENT/20260504/17/5bc33a6b-5f1a-3f79-9a22-01558c660702/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1900/prod/QC_ENRICHMENT/20260504/17/2f468bbc-864d-3c96-8dd6-8bd8a8cfa15f/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
   "97827284": {
@@ -2418,73 +2487,24 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty805/product/media/images/20230331/11/316168014/162832846/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "901444108": {
-   "name": "Ekru Geniş Kalıp Bisiklet Yaka Sweatshirt Crew Neck",
-   "price": 914.5,
-   "ratingCount": 40,
-   "rating": 4.17,
+  "847775345": {
+   "name": "Haki Esnek ve Toparlayıcı Spor Tayt Basic Seamless",
+   "price": 268.32,
+   "ratingCount": 43,
+   "rating": 4.3,
    "order": null,
    "order_raw": null,
-   "favorite": 4000,
+   "favorite": 2000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 99,
+   "basket": 37,
    "views": null,
    "questions": null,
    "social_extra": null,
    "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
+    "Hızlı Satıcı"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/bb552ecc-fb4c-3b94-8c0c-dff5eb66a214/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1140323792": {
-   "name": "x Ece Bordo Yüksek Bel Kısa Tayt Mono Biker",
-   "price": 649.5,
-   "ratingCount": 59,
-   "rating": 4.24,
-   "order": null,
-   "order_raw": null,
-   "favorite": 5000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 52,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1893/prod/QC_ENRICHMENT/20260504/17/05da2ac4-5dcf-3434-b97a-6afbadbe34d8/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
-  "1140323620": {
-   "name": "x Ece Bordo Spor Sütyeni Super Crop Top",
-   "price": 614.5,
-   "ratingCount": 61,
-   "rating": 4.52,
-   "order": null,
-   "order_raw": null,
-   "favorite": 4000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 35,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1910/prod/QC_ENRICHMENT/20260504/17/7a0507d2-53ed-343d-bac2-d20918697665/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1461/product/media/images/prod/QC/20240805/11/53c5af20-019c-3805-bd07-759fb618fdaa/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
   "304365085": {
@@ -2510,17 +2530,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1806/prod/QC_ENRICHMENT/20260106/18/e8191142-20f2-3ed6-9200-78284c012c9e/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "120101108": {
-   "name": "Antrasit Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni Crisscross",
-   "price": 619.5,
-   "ratingCount": 282,
-   "rating": 4.19,
+  "1140487719": {
+   "name": "x Ece Pembe Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
+   "price": 944.5,
+   "ratingCount": 79,
+   "rating": 4.13,
    "order": null,
    "order_raw": null,
    "favorite": 11000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 73,
+   "basket": null,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2530,21 +2550,67 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/16/e1504011-ee70-374a-87a8-77c453778e40/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1914/prod/QC_ENRICHMENT/20260504/17/e12605d2-bd79-3987-85a5-75c6331db3eb/1_org_zoom.jpg",
+   "firstSeen": "2026-07-02"
   },
-  "1140323682": {
-   "name": "x Ece Bordo Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
-   "price": 679.5,
-   "ratingCount": 27,
-   "rating": 3.59,
+  "1140402507": {
+   "name": "x Ece Pembe Kare Yaka Askılı Kısa Spor Tulum Unitard",
+   "price": 909.5,
+   "ratingCount": 67,
+   "rating": 3.81,
+   "order": null,
+   "order_raw": null,
+   "favorite": 24000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 113,
+   "views": 323,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_ENRICHMENT/20260504/17/5bc33a6b-5f1a-3f79-9a22-01558c660702/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
+  },
+  "1140323897": {
+   "name": "x Ece Pembe Modal Kumaşlı Kısa Kollu Şortlu Pijama Takımı Ribbed PJ4",
+   "price": 769.5,
+   "ratingCount": 89,
+   "rating": 4.3,
+   "order": null,
+   "order_raw": null,
+   "favorite": 12000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 117,
+   "views": 108,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1941/prod/QC_ENRICHMENT/20260504/17/79a8214e-ab6c-3730-978d-e726a3efe6f8/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
+  "901444108": {
+   "name": "Ekru Geniş Kalıp Bisiklet Yaka Sweatshirt Crew Neck",
+   "price": 914.5,
+   "ratingCount": 40,
+   "rating": 4.17,
    "order": null,
    "order_raw": null,
    "favorite": 4000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 95,
-   "views": 138,
+   "basket": 99,
+   "views": null,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -2553,28 +2619,31 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1934/prod/QC_ENRICHMENT/20260504/17/7f081a56-5715-382c-a1cb-16301ddf77d9/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/bb552ecc-fb4c-3b94-8c0c-dff5eb66a214/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "847775345": {
-   "name": "Haki Esnek ve Toparlayıcı Spor Tayt Basic Seamless",
-   "price": 268.41,
-   "ratingCount": 43,
-   "rating": 4.3,
+  "1224608643": {
+   "name": "Siyah Bedene Oturan Kısa Kollu Bluz Half Sleeve",
+   "price": 549.5,
+   "ratingCount": 3,
+   "rating": 3.67,
    "order": null,
    "order_raw": null,
-   "favorite": 2000,
+   "favorite": 197,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 37,
+   "basket": 34,
    "views": null,
    "questions": null,
    "social_extra": null,
    "badges": [
-    "Hızlı Satıcı"
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1461/product/media/images/prod/QC/20240805/11/53c5af20-019c-3805-bd07-759fb618fdaa/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/3adae9f4-abfd-3598-9931-751393c1a269/1_org_zoom.jpg",
+   "firstSeen": "2026-10-28"
   },
   "834009380": {
    "name": "x Melodi Gri Melanj Oversize Geniş Kalıp Tişört Boyfriend T-Shirt",
@@ -2622,18 +2691,18 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1638/prod/QC/20250220/19/40355e25-b81e-3c5e-8a31-c7253fc05ff8/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "1140323700": {
-   "name": "x Ece Pembe Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
-   "price": 679.5,
-   "ratingCount": 91,
-   "rating": 3.9,
+  "308170887": {
+   "name": "Kadın Pembe 2 Katmanlı Spor Şort - Şortlu Tayt 2in1",
+   "price": 779.5,
+   "ratingCount": 517,
+   "rating": 4.32,
    "order": null,
    "order_raw": null,
-   "favorite": 12000,
+   "favorite": 50000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 103,
-   "views": null,
+   "basket": 149,
+   "views": 159,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -2642,20 +2711,20 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1900/prod/QC_ENRICHMENT/20260504/17/2f468bbc-864d-3c96-8dd6-8bd8a8cfa15f/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260106/18/5d8ee138-9b54-3935-be83-37310763f272/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
-  "1140487719": {
-   "name": "x Ece Pembe Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
-   "price": 944.5,
-   "ratingCount": 79,
-   "rating": 4.13,
+  "772023310": {
+   "name": "x Melodi Siyah Pamuklu Fitilli Uzun Kollu Crop Spor Bluz Long Sleeve",
+   "price": 644.5,
+   "ratingCount": 224,
+   "rating": 4.12,
    "order": null,
    "order_raw": null,
-   "favorite": 11000,
+   "favorite": 18000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": null,
+   "basket": 54,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2665,31 +2734,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1914/prod/QC_ENRICHMENT/20260504/17/e12605d2-bd79-3987-85a5-75c6331db3eb/1_org_zoom.jpg",
-   "firstSeen": "2026-07-02"
-  },
-  "1224608643": {
-   "name": "Siyah Bedene Oturan Kısa Kollu Bluz Half Sleeve",
-   "price": 549.5,
-   "ratingCount": 3,
-   "rating": 3.67,
-   "order": null,
-   "order_raw": null,
-   "favorite": 198,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 34,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/3adae9f4-abfd-3598-9931-751393c1a269/1_org_zoom.jpg",
-   "firstSeen": "2026-10-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1016/product/media/images/prod/SPM/PIM/20231018/21/cee25735-b739-3a0d-9b70-ed65a0a960b1/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "901443685": {
    "name": "Siyah Geniş Kalıp Bisiklet Yaka Sweatshirt Crew Neck",
@@ -2737,18 +2783,18 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250617/18/6b729c24-50ed-354d-8101-593585bd7dd3/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
-  "308170887": {
-   "name": "Kadın Pembe 2 Katmanlı Spor Şort - Şortlu Tayt 2in1",
-   "price": 779.5,
-   "ratingCount": 517,
-   "rating": 4.32,
+  "1140323620": {
+   "name": "x Ece Bordo Spor Sütyeni Super Crop Top",
+   "price": 614.5,
+   "ratingCount": 61,
+   "rating": 4.52,
    "order": null,
    "order_raw": null,
-   "favorite": 50000,
+   "favorite": 4000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 149,
-   "views": 159,
+   "basket": 35,
+   "views": null,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -2757,36 +2803,13 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260106/18/5d8ee138-9b54-3935-be83-37310763f272/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
-  "1140323897": {
-   "name": "x Ece Pembe Modal Kumaşlı Kısa Kollu Şortlu Pijama Takımı Ribbed PJ4",
-   "price": 769.5,
-   "ratingCount": 89,
-   "rating": 4.3,
-   "order": null,
-   "order_raw": null,
-   "favorite": 12000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 117,
-   "views": 108,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1941/prod/QC_ENRICHMENT/20260504/17/79a8214e-ab6c-3730-978d-e726a3efe6f8/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1910/prod/QC_ENRICHMENT/20260504/17/7a0507d2-53ed-343d-bac2-d20918697665/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
   "129999160": {
    "name": "Kadın Lavanta Yüksek Bel Toparlayıcı Çift Cepli Ispanyol Paça Tayt Bootcut",
    "price": 799.5,
-   "ratingCount": 365,
+   "ratingCount": 366,
    "rating": 4.15,
    "order": null,
    "order_raw": null,
@@ -2806,17 +2829,40 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/e1831abc-ca6e-347d-837b-1e269a819be5/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "772023310": {
-   "name": "x Melodi Siyah Pamuklu Fitilli Uzun Kollu Crop Spor Bluz Long Sleeve",
-   "price": 644.5,
-   "ratingCount": 224,
-   "rating": 4.12,
+  "901443921": {
+   "name": "Bordo Geniş Kalıp Bisiklet Yaka Sweatshirt Crew Neck",
+   "price": 914.5,
+   "ratingCount": 82,
+   "rating": 4.39,
    "order": null,
    "order_raw": null,
    "favorite": 18000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 54,
+   "basket": 69,
+   "views": 397,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/6221fbc5-0737-380f-b8d8-ab64e52259c7/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "1045511699": {
+   "name": "x Ece Bej Melanj Bel Detaylı İspanyol Paça Pantolon Ruched & Flared",
+   "price": 994.5,
+   "ratingCount": 61,
+   "rating": 4.33,
+   "order": null,
+   "order_raw": null,
+   "favorite": 5000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 38,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2826,8 +2872,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1016/product/media/images/prod/SPM/PIM/20231018/21/cee25735-b739-3a0d-9b70-ed65a0a960b1/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1787/prod/QC_PREP/20251106/12/9179f9c7-80ab-3c40-99f3-340327673dda/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "304912246": {
    "name": "Kadın Lacivert Askılı Hafif Destekli Kaplı Spor Sütyeni Straps",
@@ -2873,98 +2919,6 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/12/0ec42222-a50f-3c06-9812-4b22d18280ef/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1140323837": {
-   "name": "x Ece Vizon Modal Kumaşlı Kısa Kollu Şortlu Pijama Takımı Ribbed PJ4",
-   "price": 769.5,
-   "ratingCount": 117,
-   "rating": 4.71,
-   "order": null,
-   "order_raw": null,
-   "favorite": 22000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 32,
-   "views": 204,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1910/prod/QC_ENRICHMENT/20260504/17/fb6d74f3-625f-3127-9425-bf52a08cb28c/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1140323664": {
-   "name": "x Ece Siyah Spor Sütyeni Super Crop Top",
-   "price": 614.5,
-   "ratingCount": 51,
-   "rating": 4.22,
-   "order": null,
-   "order_raw": null,
-   "favorite": 4000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 108,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1891/prod/QC_ENRICHMENT/20260504/17/5dd5f23c-8fd6-3fac-90ec-34c7347d1055/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1045511699": {
-   "name": "x Ece Bej Melanj Bel Detaylı İspanyol Paça Pantolon Ruched & Flared",
-   "price": 994.5,
-   "ratingCount": 61,
-   "rating": 4.33,
-   "order": null,
-   "order_raw": null,
-   "favorite": 5000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 38,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1787/prod/QC_PREP/20251106/12/9179f9c7-80ab-3c40-99f3-340327673dda/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
-  "901443921": {
-   "name": "Bordo Geniş Kalıp Bisiklet Yaka Sweatshirt Crew Neck",
-   "price": 914.5,
-   "ratingCount": 82,
-   "rating": 4.39,
-   "order": null,
-   "order_raw": null,
-   "favorite": 18000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 69,
-   "views": 397,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/6221fbc5-0737-380f-b8d8-ab64e52259c7/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "1140323876": {
@@ -3013,11 +2967,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260106/19/46e1d4c2-137f-3004-bc76-4ba6e1da9382/1_org_zoom.jpg",
    "firstSeen": "2026-07-08"
   },
+  "1140323664": {
+   "name": "x Ece Siyah Spor Sütyeni Super Crop Top",
+   "price": 614.5,
+   "ratingCount": 51,
+   "rating": 4.22,
+   "order": null,
+   "order_raw": null,
+   "favorite": 4000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 108,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1891/prod/QC_ENRICHMENT/20260504/17/5dd5f23c-8fd6-3fac-90ec-34c7347d1055/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "736364167": {
    "name": "3 Adet Seamless Boxer Külot 3xBoyshort",
    "price": 659.5,
-   "ratingCount": 1041,
-   "rating": 4.41,
+   "ratingCount": 1042,
+   "rating": 4.4,
    "order": null,
    "order_raw": null,
    "favorite": 67000,
@@ -3035,29 +3012,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1653/prod/QC/20250326/16/c0755c43-7fe7-3ff5-821c-b074438f7270/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
-  },
-  "901427614": {
-   "name": "Ekru Geniş Kalıp Geniş Paça Eşofman Altı Straight Leg",
-   "price": 1034.5,
-   "ratingCount": 62,
-   "rating": 3.58,
-   "order": null,
-   "order_raw": null,
-   "favorite": 16000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 116,
-   "views": 133,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1643/prod/QC/20250221/18/cb8052bb-fdbe-398f-ae28-b8a815572f52/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
   },
   "1140487442": {
    "name": "x Ece Pembe Modal Kumaşlı Uzun Kollu Şortlu Pijama Takımı Ribbed PJ",
@@ -3082,29 +3036,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1891/prod/QC_ENRICHMENT/20260504/17/4d6d9597-0474-316b-9fd3-c4083a005eb5/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
-  "130006219": {
-   "name": "Kadın Bej Yüksek Bel Toparlayıcı Çift Cepli Ispanyol Paça Tayt Bootcut",
-   "price": 799.5,
-   "ratingCount": 411,
-   "rating": 4.25,
-   "order": null,
-   "order_raw": null,
-   "favorite": 16000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 25,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/ab0b88a0-8693-34e9-99fd-70be6d2e21ea/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
-  },
   "736364369": {
    "name": "3 Adet Seamless Klasik Külot 3xClassic",
    "price": 659.5,
@@ -3128,11 +3059,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty948/product/media/images/20230614/14/385495229/968541395/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "1140323837": {
+   "name": "x Ece Vizon Modal Kumaşlı Kısa Kollu Şortlu Pijama Takımı Ribbed PJ4",
+   "price": 769.5,
+   "ratingCount": 117,
+   "rating": 4.71,
+   "order": null,
+   "order_raw": null,
+   "favorite": 22000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 32,
+   "views": 204,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1910/prod/QC_ENRICHMENT/20260504/17/fb6d74f3-625f-3127-9425-bf52a08cb28c/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "1140323921": {
    "name": "x Ece Antrasit Modal Kumaşlı Kısa Kollu Şortlu Pijama Takımı Ribbed PJ4",
    "price": 769.5,
-   "ratingCount": 80,
-   "rating": 4.4,
+   "ratingCount": 81,
+   "rating": 4.38,
    "order": null,
    "order_raw": null,
    "favorite": 6000,
@@ -3151,18 +3105,18 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1903/prod/QC_ENRICHMENT/20260504/17/2b0e3558-21fe-3c96-86e5-b74ac0fbcdda/1_org_zoom.jpg",
    "firstSeen": "2026-07-02"
   },
-  "901444133": {
-   "name": "Lacivert Geniş Kalıp Bisiklet Yaka Sweatshirt Crew Neck",
-   "price": 914.5,
-   "ratingCount": 44,
-   "rating": 3.93,
+  "901427614": {
+   "name": "Ekru Geniş Kalıp Geniş Paça Eşofman Altı Straight Leg",
+   "price": 1034.5,
+   "ratingCount": 62,
+   "rating": 3.58,
    "order": null,
    "order_raw": null,
-   "favorite": 5000,
+   "favorite": 16000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 108,
-   "views": null,
+   "basket": 116,
+   "views": 133,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -3171,13 +3125,13 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/221134ed-81bb-37a0-8632-dde0eb59d0b7/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1643/prod/QC/20250221/18/cb8052bb-fdbe-398f-ae28-b8a815572f52/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "304364402": {
    "name": "Kadın Siyah Askılı Fitilli Kare Yaka Crop Top Büstiyer Square",
    "price": 559.5,
-   "ratingCount": 395,
+   "ratingCount": 393,
    "rating": 4.52,
    "order": null,
    "order_raw": null,
@@ -3243,29 +3197,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/1e3193e7-38f0-3daf-9b68-a92efe9a47ff/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "834013993": {
-   "name": "x Melodi Beyaz Bedene Oturan Tişört Short Fitted",
-   "price": 549.5,
-   "ratingCount": 369,
-   "rating": 4.33,
-   "order": null,
-   "order_raw": null,
-   "favorite": 11000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 28,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1345/product/media/images/prod/QC/20240603/14/84ce235d-be00-3208-b6ac-fa167e0aa821/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
   "655423584": {
    "name": "Lacivert Beli Lastikli Şalvar Görünümlü Harem Pantolon Yoga Joggers",
    "price": 789.5,
@@ -3312,40 +3243,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/f6b2c276-9a38-3946-b0ad-a6dfcaf11be1/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
-  "304364112": {
-   "name": "Kadın Lacivert 2 Katmanlı Spor Şort - Şortlu Tayt 2in1",
-   "price": 779.5,
-   "ratingCount": 436,
-   "rating": 4.42,
-   "order": null,
-   "order_raw": null,
-   "favorite": 20000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 77,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/18/5ea6d5c4-24c4-39af-9099-1b94b8747a52/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
-  "1224608284": {
-   "name": "x Melodi Lacivert Pamuklu Bol Kesim Jogger Eşofman Altı New Reversible",
-   "price": 1034.5,
+  "1224607317": {
+   "name": "3 Çift Çok Renkli Pamuklu Uzun Boy Unisex Çorap Crew Socks",
+   "price": 599.5,
    "ratingCount": 4,
-   "rating": 4.25,
+   "rating": 4,
    "order": null,
    "order_raw": null,
-   "favorite": 454,
+   "favorite": 210,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 109,
+   "basket": 126,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -3355,8 +3263,31 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/0d0b2968-2f57-39a0-9dc5-c059d428ed13/1_org_zoom.jpg",
-   "firstSeen": "2026-11-02"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/e1455d7e-290f-3954-a2ef-b201a1fc266d/1_org_zoom.jpg",
+   "firstSeen": "2026-10-31"
+  },
+  "901444133": {
+   "name": "Lacivert Geniş Kalıp Bisiklet Yaka Sweatshirt Crew Neck",
+   "price": 914.5,
+   "ratingCount": 44,
+   "rating": 3.93,
+   "order": null,
+   "order_raw": null,
+   "favorite": 5000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 108,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/221134ed-81bb-37a0-8632-dde0eb59d0b7/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "698127332": {
    "name": "Beyaz Destekli Sırt Detaylı Kaplı Spor Sütyeni Strappy Back",
@@ -3381,9 +3312,55 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty853/product/media/images/20230430/20/335603533/923150094/1/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
+  "834013993": {
+   "name": "x Melodi Beyaz Bedene Oturan Tişört Short Fitted",
+   "price": 549.5,
+   "ratingCount": 369,
+   "rating": 4.33,
+   "order": null,
+   "order_raw": null,
+   "favorite": 11000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 28,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1345/product/media/images/prod/QC/20240603/14/84ce235d-be00-3208-b6ac-fa167e0aa821/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
+  "130006219": {
+   "name": "Kadın Bej Yüksek Bel Toparlayıcı Çift Cepli Ispanyol Paça Tayt Bootcut",
+   "price": 799.5,
+   "ratingCount": 409,
+   "rating": 4.25,
+   "order": null,
+   "order_raw": null,
+   "favorite": 16000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 25,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/ab0b88a0-8693-34e9-99fd-70be6d2e21ea/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
+  },
   "117047042": {
    "name": "Kadın Antrasit Yüksek Bel Toparlayıcı Spor Tayt Basics",
-   "price": 286.55,
+   "price": 286.46,
    "ratingCount": 159,
    "rating": 3.79,
    "order": null,
@@ -3409,7 +3386,7 @@
    "rating": 5,
    "order": null,
    "order_raw": null,
-   "favorite": 473,
+   "favorite": 476,
    "order3d": null,
    "order3d_raw": null,
    "basket": 60,
@@ -3424,6 +3401,26 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/5c0688cc-977c-398a-b55c-cf6f3f539afd/1_org_zoom.jpg",
    "firstSeen": "2026-11-02"
+  },
+  "847776016": {
+   "name": "Gri Esnek ve Toparlayıcı Spor Tayt Basic Seamless",
+   "price": 296.31,
+   "ratingCount": 34,
+   "rating": 4.21,
+   "order": null,
+   "order_raw": null,
+   "favorite": 1000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 20,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1461/product/media/images/prod/QC/20240805/11/193b8fb9-c4b8-3890-b2c0-aedf7a44e071/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "120275043": {
    "name": "Antrasit Hafif Destekli Sırt Detaylı Kaplı Crop Top Büstiyer Cropped",
@@ -3471,17 +3468,40 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/d73d8d53-f932-3c00-964a-3d408b064bc1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "1224607317": {
-   "name": "3 Çift Çok Renkli Pamuklu Uzun Boy Unisex Çorap Crew Socks",
-   "price": 599.5,
+  "304364112": {
+   "name": "Kadın Lacivert 2 Katmanlı Spor Şort - Şortlu Tayt 2in1",
+   "price": 779.5,
+   "ratingCount": 437,
+   "rating": 4.43,
+   "order": null,
+   "order_raw": null,
+   "favorite": 20000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 77,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/18/5ea6d5c4-24c4-39af-9099-1b94b8747a52/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
+  "1224608284": {
+   "name": "x Melodi Lacivert Pamuklu Bol Kesim Jogger Eşofman Altı New Reversible",
+   "price": 1034.5,
    "ratingCount": 4,
-   "rating": 4,
+   "rating": 4.25,
    "order": null,
    "order_raw": null,
-   "favorite": 209,
+   "favorite": 455,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 126,
+   "basket": 109,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -3491,20 +3511,20 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/e1455d7e-290f-3954-a2ef-b201a1fc266d/1_org_zoom.jpg",
-   "firstSeen": "2026-10-31"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/0d0b2968-2f57-39a0-9dc5-c059d428ed13/1_org_zoom.jpg",
+   "firstSeen": "2026-11-02"
   },
-  "97574864": {
-   "name": "Kadın Koyu Haki Yüksek Bel Çift Cepli Toparlayıcı Spor Tayt",
-   "price": 774.5,
-   "ratingCount": 142,
-   "rating": 3.8,
+  "125465778": {
+   "name": "Kadın Siyah Yüksek Bel Toparlayıcı Çift Cepli Diz Altı Kapri Tayt Capri",
+   "price": 709.5,
+   "ratingCount": 648,
+   "rating": 4.23,
    "order": null,
    "order_raw": null,
-   "favorite": 5000,
+   "favorite": 17000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 69,
+   "basket": 38,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -3514,31 +3534,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1806/prod/QC_ENRICHMENT/20260106/18/4fe1c23e-f3ee-3cab-b471-e0fb5f5d8d80/1_org_zoom.jpg",
-   "firstSeen": "2026-07-30"
-  },
-  "154466841": {
-   "name": "Kadın Lavanta Yüksek Bel Jogger Eşofman Altı Joggers",
-   "price": 784.5,
-   "ratingCount": 479,
-   "rating": 4.54,
-   "order": null,
-   "order_raw": null,
-   "favorite": 7000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 62,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/15/fd2c4e72-40c0-3ba3-beec-78d00a4d4aca/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/b841c376-f11d-3afa-961f-c12a67e115ea/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "901437547": {
    "name": "Ekru Geniş Kalıp Kapüşonlu Sweatshirt Hooded Sweat",
@@ -3586,29 +3583,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250225/11/edc48e35-3b0c-3402-8668-a4641c85279f/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
-  "701478956": {
-   "name": "Lacivert Destekli Sırt Detaylı Kaplı Spor Sütyeni Strappy Back",
-   "price": 584.5,
-   "ratingCount": 547,
-   "rating": 4.33,
-   "order": null,
-   "order_raw": null,
-   "favorite": 27000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 44,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/96e3f828-f501-30cd-82db-017767918c41/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
-  },
   "1140323852": {
    "name": "x Ece Pembe 2 Katmanlı Tenis Eteği Skort",
    "price": 909.5,
@@ -3635,8 +3609,8 @@
   "1142355991": {
    "name": "x Ece Mocha Melanj Bel Detaylı Kısa Tayt Ruched Biker Shorts",
    "price": 699.5,
-   "ratingCount": 35,
-   "rating": 4.57,
+   "ratingCount": 36,
+   "rating": 4.58,
    "order": null,
    "order_raw": null,
    "favorite": 5000,
@@ -3655,29 +3629,9 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1918/prod/QC_PREP/20260505/16/2eb76c17-231f-3b34-9d27-09a37272d285/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "847776016": {
-   "name": "Gri Esnek ve Toparlayıcı Spor Tayt Basic Seamless",
-   "price": 296.31,
-   "ratingCount": 34,
-   "rating": 4.21,
-   "order": null,
-   "order_raw": null,
-   "favorite": 1000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 20,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1461/product/media/images/prod/QC/20240805/11/193b8fb9-c4b8-3890-b2c0-aedf7a44e071/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
   "182766677": {
    "name": "Kadın Melanj Gri Paçası Lastikli Jogger Eşofman Altı",
-   "price": 388.62,
+   "price": 389.13,
    "ratingCount": 152,
    "rating": 4.26,
    "order": null,
@@ -3695,29 +3649,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty586/product/media/images/20221103/4/206294750/299113372/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
-  },
-  "1224608997": {
-   "name": "Gri Melanj Jarse Geniş Paça Kapri Pantolon Culottes",
-   "price": 849.5,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": 564,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 40,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/85d462c7-34fa-3cef-a675-309d8bd0aa04/1_org_zoom.jpg",
-   "firstSeen": "2026-11-02"
   },
   "739416538": {
    "name": "Siyah Seamless Yumuşak Dokulu Spor T-Shirt Crop Top",
@@ -3834,17 +3765,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/0fc53748-883b-335c-bb67-8e965c95951f/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "1045501493": {
-   "name": "x Ece Bej Melanj Uzun Kollu U Yaka Spor Bluz Scoop Neck Top",
-   "price": 764.5,
-   "ratingCount": 46,
-   "rating": 4.43,
+  "97574864": {
+   "name": "Kadın Koyu Haki Yüksek Bel Çift Cepli Toparlayıcı Spor Tayt",
+   "price": 774.5,
+   "ratingCount": 142,
+   "rating": 3.8,
    "order": null,
    "order_raw": null,
-   "favorite": 2000,
+   "favorite": 5000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": null,
+   "basket": 69,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -3854,20 +3785,20 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/12/67d4b129-fc94-3a4e-86fc-3ee45b026e9f/1_org_zoom.jpg",
-   "firstSeen": "2026-07-09"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1806/prod/QC_ENRICHMENT/20260106/18/4fe1c23e-f3ee-3cab-b471-e0fb5f5d8d80/1_org_zoom.jpg",
+   "firstSeen": "2026-07-30"
   },
-  "125465778": {
-   "name": "Kadın Siyah Yüksek Bel Toparlayıcı Çift Cepli Diz Altı Kapri Tayt Capri",
-   "price": 709.5,
-   "ratingCount": 648,
-   "rating": 4.23,
+  "154466841": {
+   "name": "Kadın Lavanta Yüksek Bel Jogger Eşofman Altı Joggers",
+   "price": 784.5,
+   "ratingCount": 480,
+   "rating": 4.54,
    "order": null,
    "order_raw": null,
-   "favorite": 17000,
+   "favorite": 7000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 38,
+   "basket": 62,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -3877,8 +3808,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/b841c376-f11d-3afa-961f-c12a67e115ea/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/15/fd2c4e72-40c0-3ba3-beec-78d00a4d4aca/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "120101310": {
    "name": "Lavanta Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni",
@@ -3949,10 +3880,33 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1934/prod/QC_ENRICHMENT/20260504/17/4d789d2a-96e7-381f-8b00-1d67a578f483/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "701478956": {
+   "name": "Lacivert Destekli Sırt Detaylı Kaplı Spor Sütyeni Strappy Back",
+   "price": 584.5,
+   "ratingCount": 547,
+   "rating": 4.33,
+   "order": null,
+   "order_raw": null,
+   "favorite": 27000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 44,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/96e3f828-f501-30cd-82db-017767918c41/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
+  },
   "304364534": {
    "name": "Kadın Lacivert Askılı Fitilli Kare Yaka Crop Top Büstiyer Square",
    "price": 559.5,
-   "ratingCount": 179,
+   "ratingCount": 178,
    "rating": 4.61,
    "order": null,
    "order_raw": null,
@@ -3972,52 +3926,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1415/product/media/images/prod/QC/20240711/12/afbc1945-1b54-375e-b19d-7c7b195ced41/1_org_zoom.jpg",
    "firstSeen": "2026-07-07"
   },
-  "945479930": {
-   "name": "Gri Katlanabilir Bel Detaylı Şort Lounge Shorts",
-   "price": 589.5,
-   "ratingCount": 137,
-   "rating": 4.34,
-   "order": null,
-   "order_raw": null,
-   "favorite": 10000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 63,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1693/prod/QC_PREP/20250616/17/aee5d46e-2c9d-3c92-ad6b-d15e71496f94/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
-  },
-  "1140323878": {
-   "name": "x Ece Siyah 2 Katmanlı Tenis Eteği Skort",
-   "price": 909.5,
-   "ratingCount": 64,
-   "rating": 4.19,
-   "order": null,
-   "order_raw": null,
-   "favorite": 6000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 66,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1916/prod/QC_ENRICHMENT/20260504/17/ee286061-65c0-34d5-9ed0-00d6b969f568/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
   "1224610107": {
    "name": "x Melodi Ekru Pamuklu Bol Kesim Jogger Eşofman Altı New Reversible",
    "price": 1034.5,
@@ -4025,7 +3933,7 @@
    "rating": null,
    "order": null,
    "order_raw": null,
-   "favorite": 195,
+   "favorite": 197,
    "order3d": null,
    "order3d_raw": null,
    "basket": 43,
@@ -4040,29 +3948,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/9c4cd273-b6b7-3827-bbbf-2ad3e2e750ea/1_org_zoom.jpg",
    "firstSeen": "2026-11-02"
-  },
-  "1053715194": {
-   "name": "x Ece Vizon Petek Dokulu Düğmeli Pijama Takımı Pointelle PJ",
-   "price": 1234.5,
-   "ratingCount": 10,
-   "rating": 3.4,
-   "order": null,
-   "order_raw": null,
-   "favorite": 3000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 53,
-   "views": 133,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1792/prod/QC_PREP/20251120/17/5bc93c05-64e8-3426-8f6e-526611eebafa/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
   },
   "901445433": {
    "name": "Siyah Geniş Kalıp Beli Büzgülü Crop Sweatshirt Cropped Pullover",
@@ -4087,6 +3972,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1643/prod/QC/20250221/18/6dde92ce-de3d-3f1a-95d5-52ada058a853/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "1224608997": {
+   "name": "Gri Melanj Jarse Geniş Paça Kapri Pantolon Culottes",
+   "price": 849.5,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": 564,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 40,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/85d462c7-34fa-3cef-a675-309d8bd0aa04/1_org_zoom.jpg",
+   "firstSeen": "2026-11-02"
+  },
   "772308529": {
    "name": "x Melodi Siyah Seamless Destekli Askılı Spor Sütyeni Adjust",
    "price": 834.5,
@@ -4110,110 +4018,18 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1018/product/media/images/prod/SPM/PIM/20231018/21/55f9339f-87d7-35fe-ba52-c37401d92023/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "901437831": {
-   "name": "Gri Melanj Geniş Kalıp Beli Büzgülü Crop Sweatshirt Cropped Pullover",
-   "price": 884.5,
-   "ratingCount": 5,
-   "rating": 5,
-   "order": null,
-   "order_raw": null,
-   "favorite": 724,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1641/prod/QC/20250221/18/fe7da5a6-5427-3efd-9ebf-241bf867f4ff/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "945652349": {
-   "name": "Lacivert Düz Kesim Tişört Regular T-Shirt",
-   "price": 639.5,
-   "ratingCount": 32,
-   "rating": 4.31,
-   "order": null,
-   "order_raw": null,
-   "favorite": 2000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 21,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1696/prod/QC_PREP/20250617/18/5a50559c-1d51-32ee-8ec6-43377211829a/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "954359466": {
-   "name": "Lacivert Fitilli Uzun Kollu Kısa Tulum Romper",
-   "price": 834.5,
-   "ratingCount": 438,
-   "rating": 4.46,
-   "order": null,
-   "order_raw": null,
-   "favorite": 38000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 199,
-   "views": 108,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1662/prod/QC/20250413/14/b658ca8f-bf47-377c-a17f-dce83d70a5ec/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "344096123": {
-   "name": "Beyaz Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni",
-   "price": 619.5,
-   "ratingCount": 414,
-   "rating": 3.99,
-   "order": null,
-   "order_raw": null,
-   "favorite": 9000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 74,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/16/63677513-de79-3579-942a-09d6d2946d29/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "175004834": {
-   "name": "Kadın Gri Yüksek Bel Jogger Eşofman Altı Joggers",
-   "price": 784.5,
-   "ratingCount": 848,
-   "rating": 4.5,
+  "901438648": {
+   "name": "Lacivert Geniş Kalıp Geniş Paça Eşofman Altı Straight Leg",
+   "price": 1034.5,
+   "ratingCount": 94,
+   "rating": 4.02,
    "order": null,
    "order_raw": null,
    "favorite": 12000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 54,
-   "views": null,
+   "basket": 51,
+   "views": 120,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -4222,7 +4038,7 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/7ad0d6a3-a3b9-3c61-8623-db27e3590edf/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/8dd157ca-3c0e-3f57-848a-ee386f231504/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
   "304364684": {
@@ -4248,17 +4064,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1095/product/media/images/prod/SPM/PIM/20231219/15/3f716edd-7a1a-333c-bc64-c3b0d3a0277a/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "736364102": {
-   "name": "3 Adet Fitilli Seamless Boxer Külot 3xboyshort",
-   "price": 659.5,
-   "ratingCount": 427,
-   "rating": 4.39,
+  "1045501493": {
+   "name": "x Ece Bej Melanj Uzun Kollu U Yaka Spor Bluz Scoop Neck Top",
+   "price": 764.5,
+   "ratingCount": 46,
+   "rating": 4.43,
    "order": null,
    "order_raw": null,
-   "favorite": 24000,
+   "favorite": 2000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 27,
+   "basket": null,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -4268,31 +4084,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1654/prod/QC/20250326/16/884c36cf-9e1b-3c3c-b432-f851d77075a7/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
-  },
-  "901442999": {
-   "name": "Lacivert Fitilli Kısa Kollu Kısa Tulum Short Romper",
-   "price": 834.5,
-   "ratingCount": 296,
-   "rating": 4.58,
-   "order": null,
-   "order_raw": null,
-   "favorite": 24000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 84,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1641/prod/QC/20250221/18/c7e8a9f9-7a5d-3a0a-aa8d-e65bf53e936d/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/12/67d4b129-fc94-3a4e-86fc-3ee45b026e9f/1_org_zoom.jpg",
+   "firstSeen": "2026-07-09"
   },
   "304909286": {
    "name": "Kadın Pembe Askılı Hafif Destekli Kaplı Spor Sütyeni Straps",
@@ -4338,6 +4131,75 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1019/product/media/images/prod/SPM/PIM/20231018/21/1258f3a9-0e39-3acf-89f6-1af3b4f3cee5/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
+  "736364102": {
+   "name": "3 Adet Fitilli Seamless Boxer Külot 3xboyshort",
+   "price": 659.5,
+   "ratingCount": 427,
+   "rating": 4.39,
+   "order": null,
+   "order_raw": null,
+   "favorite": 24000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 27,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1654/prod/QC/20250326/16/884c36cf-9e1b-3c3c-b432-f851d77075a7/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
+  },
+  "945479930": {
+   "name": "Gri Katlanabilir Bel Detaylı Şort Lounge Shorts",
+   "price": 589.5,
+   "ratingCount": 137,
+   "rating": 4.34,
+   "order": null,
+   "order_raw": null,
+   "favorite": 10000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 63,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1693/prod/QC_PREP/20250616/17/aee5d46e-2c9d-3c92-ad6b-d15e71496f94/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
+  },
+  "1140323878": {
+   "name": "x Ece Siyah 2 Katmanlı Tenis Eteği Skort",
+   "price": 909.5,
+   "ratingCount": 64,
+   "rating": 4.19,
+   "order": null,
+   "order_raw": null,
+   "favorite": 6000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 66,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1916/prod/QC_ENRICHMENT/20260504/17/ee286061-65c0-34d5-9ed0-00d6b969f568/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
   "154923203": {
@@ -4416,7 +4278,7 @@
    "rating": 4.58,
    "order": null,
    "order_raw": null,
-   "favorite": 475,
+   "favorite": 477,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -4428,29 +4290,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty569/product/media/images/20221017/18/195810129/297210946/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
-  },
-  "115469768": {
-   "name": "Kadın Lacivert Yüksek Bel Toparlayıcı Bisikletçi Şortu Kısa Spor Tayt",
-   "price": 514.5,
-   "ratingCount": 128,
-   "rating": 4.05,
-   "order": null,
-   "order_raw": null,
-   "favorite": 4000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty438/product/media/images/20220523/16/115209852/186850006/1/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
   },
   "1224607504": {
    "name": "Siyah Jarse Kapri Pantolon Foldover Capri",
@@ -4474,6 +4313,29 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1992/prod/QC_PREP/20261027/18/b4b2cff1-c2f7-3315-a49a-74e76fd11c4b/1_org_zoom.jpg",
    "firstSeen": "2026-11-02"
+  },
+  "115469768": {
+   "name": "Kadın Lacivert Yüksek Bel Toparlayıcı Bisikletçi Şortu Kısa Spor Tayt",
+   "price": 514.5,
+   "ratingCount": 128,
+   "rating": 4.05,
+   "order": null,
+   "order_raw": null,
+   "favorite": 4000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty438/product/media/images/20220523/16/115209852/186850006/1/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
   },
   "1057245123": {
    "name": "Siyah Çapraz Bel Detaylı Tayt New Envelope",
@@ -4521,9 +4383,32 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1347/product/media/images/prod/QC/20240603/15/b9b38b4c-67fc-3a33-a9ca-80941b6665e9/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "901437831": {
+   "name": "Gri Melanj Geniş Kalıp Beli Büzgülü Crop Sweatshirt Cropped Pullover",
+   "price": 884.5,
+   "ratingCount": 5,
+   "rating": 5,
+   "order": null,
+   "order_raw": null,
+   "favorite": 724,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1641/prod/QC/20250221/18/fe7da5a6-5427-3efd-9ebf-241bf867f4ff/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "739819840": {
    "name": "Vizon Seamless Yumuşak Dokulu Spor T-Shirt Crop Top",
-   "price": 232.26,
+   "price": 232.06,
    "ratingCount": 20,
    "rating": 4.5,
    "order": null,
@@ -4540,6 +4425,29 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty958/product/media/images/20230626/12/389331347/973298927/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
+  },
+  "945652349": {
+   "name": "Lacivert Düz Kesim Tişört Regular T-Shirt",
+   "price": 639.5,
+   "ratingCount": 32,
+   "rating": 4.31,
+   "order": null,
+   "order_raw": null,
+   "favorite": 2000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 21,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1696/prod/QC_PREP/20250617/18/5a50559c-1d51-32ee-8ec6-43377211829a/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "736250287": {
    "name": "3 Adet Seamless Klasik Külot 3xClassic",
@@ -4587,17 +4495,40 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1643/prod/QC/20250221/18/fcc51822-cc3c-39c2-aad8-8d267099e11a/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "947445642": {
-   "name": "Siyah Yüksek Bel Bikini Altı Sporty Bottom",
-   "price": 514.5,
-   "ratingCount": 79,
-   "rating": 4.33,
+  "954359466": {
+   "name": "Lacivert Fitilli Uzun Kollu Kısa Tulum Romper",
+   "price": 834.5,
+   "ratingCount": 438,
+   "rating": 4.46,
    "order": null,
    "order_raw": null,
-   "favorite": 5000,
+   "favorite": 38000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": null,
+   "basket": 199,
+   "views": 108,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1662/prod/QC/20250413/14/b658ca8f-bf47-377c-a17f-dce83d70a5ec/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "344096123": {
+   "name": "Beyaz Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni",
+   "price": 619.5,
+   "ratingCount": 415,
+   "rating": 3.98,
+   "order": null,
+   "order_raw": null,
+   "favorite": 9000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 74,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -4607,31 +4538,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1696/prod/QC_PREP/20250620/18/fb85533a-dbef-3bc1-9b4c-3ff333e90669/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/16/63677513-de79-3579-942a-09d6d2946d29/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
-  },
-  "901438648": {
-   "name": "Lacivert Geniş Kalıp Geniş Paça Eşofman Altı Straight Leg",
-   "price": 1034.5,
-   "ratingCount": 94,
-   "rating": 4.02,
-   "order": null,
-   "order_raw": null,
-   "favorite": 12000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 51,
-   "views": 120,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/8dd157ca-3c0e-3f57-848a-ee386f231504/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
   },
   "834013724": {
    "name": "x Melodi Lacivert Oversize Geniş Kalıp Tişört Boyfriend T-Shirt",
@@ -4656,6 +4564,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1346/product/media/images/prod/QC/20240603/14/845d73e4-a957-3387-a16f-b5f9912ce17b/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "175004834": {
+   "name": "Kadın Gri Yüksek Bel Jogger Eşofman Altı Joggers",
+   "price": 784.5,
+   "ratingCount": 848,
+   "rating": 4.5,
+   "order": null,
+   "order_raw": null,
+   "favorite": 12000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 54,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/7ad0d6a3-a3b9-3c61-8623-db27e3590edf/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
   "901443021": {
    "name": "Gri Melanj Fitilli Kısa Kollu Kısa Tulum Short Romper",
    "price": 834.5,
@@ -4663,7 +4594,7 @@
    "rating": 4.43,
    "order": null,
    "order_raw": null,
-   "favorite": 28000,
+   "favorite": 27000,
    "order3d": null,
    "order3d_raw": null,
    "basket": 84,
@@ -4678,29 +4609,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1643/prod/QC/20250221/18/5b87568e-8fff-3b9c-b4db-e86f2772c204/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
-  },
-  "1224609156": {
-   "name": "x Melodi Bordo Pamuklu Bol Kesim Jogger Eşofman Altı New Reversible",
-   "price": 1034.5,
-   "ratingCount": 1,
-   "rating": 5,
-   "order": null,
-   "order_raw": null,
-   "favorite": 265,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 63,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/b4f729ae-bd86-3939-959a-aa153b76afb8/1_org_zoom.jpg",
-   "firstSeen": "2026-11-02"
   },
   "155570909": {
    "name": "Antrasit V Yaka Hafif Destekli Kaplı Spor Sütyeni Vneck",
@@ -4723,6 +4631,29 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/b814860d-e8da-3872-bae6-fbe041eade78/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "901442999": {
+   "name": "Lacivert Fitilli Kısa Kollu Kısa Tulum Short Romper",
+   "price": 834.5,
+   "ratingCount": 296,
+   "rating": 4.58,
+   "order": null,
+   "order_raw": null,
+   "favorite": 24000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 84,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1641/prod/QC/20250221/18/c7e8a9f9-7a5d-3a0a-aa8d-e65bf53e936d/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "1140323801": {
@@ -4748,17 +4679,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1932/prod/QC_ENRICHMENT/20260504/17/02293f34-ded5-356a-85b0-9afcdcda35c3/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "304912323": {
-   "name": "Kadın Vizon Askılı Hafif Destekli Kaplı Spor Sütyeni Straps",
-   "price": 619.5,
-   "ratingCount": 175,
-   "rating": 4.21,
+  "1140323672": {
+   "name": "x Ece Bej Spor Sütyeni Super Crop Top",
+   "price": 614.5,
+   "ratingCount": 5,
+   "rating": 3.6,
    "order": null,
    "order_raw": null,
-   "favorite": 8000,
+   "favorite": 814,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 21,
+   "basket": null,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -4768,8 +4699,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/360fc5b2-a254-347d-826a-53a705ab39cc/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1933/prod/QC_ENRICHMENT/20260504/17/42be3257-7aaa-3851-b1dc-abd5ba369bb0/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "901443796": {
    "name": "Lacivert Geniş Kalıp Kapüşonlu Sweatshirt Hooded Sweat",
@@ -4793,52 +4724,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/325c744b-19d7-3d28-b16f-874c6409abd0/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
-  },
-  "1140323672": {
-   "name": "x Ece Bej Spor Sütyeni Super Crop Top",
-   "price": 614.5,
-   "ratingCount": 5,
-   "rating": 3.6,
-   "order": null,
-   "order_raw": null,
-   "favorite": 813,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1933/prod/QC_ENRICHMENT/20260504/17/42be3257-7aaa-3851-b1dc-abd5ba369bb0/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "97606298": {
-   "name": "Kadın Siyah Yüksek Bel Dikişsiz Fitilli Toparlayıcı Spor Tayt",
-   "price": 774.5,
-   "ratingCount": 93,
-   "rating": 3.81,
-   "order": null,
-   "order_raw": null,
-   "favorite": 7000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 24,
-   "views": 139,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty796/product/media/images/20230324/15/311070069/162520529/1/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
   },
   "736364306": {
    "name": "3 Adet Fitilli Seamless Klasik Külot 3xclassic",
@@ -4886,18 +4771,18 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty433/product/media/images/20220517/17/112723907/481341287/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "1140323872": {
-   "name": "x Ece Pembe Modal Kumaşlı Askılı Şortlu Pijama Takımı Ribbed PJ3",
-   "price": 719.5,
-   "ratingCount": 86,
-   "rating": 3.95,
+  "97606298": {
+   "name": "Kadın Siyah Yüksek Bel Dikişsiz Fitilli Toparlayıcı Spor Tayt",
+   "price": 774.5,
+   "ratingCount": 93,
+   "rating": 3.81,
    "order": null,
    "order_raw": null,
    "favorite": 7000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 26,
-   "views": null,
+   "basket": 24,
+   "views": 139,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -4906,8 +4791,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1912/prod/QC_ENRICHMENT/20260504/17/ecf68bda-c5fa-351d-8aae-e782133b25fd/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty796/product/media/images/20230324/15/311070069/162520529/1/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "120101254": {
    "name": "Mercan Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni",
@@ -4955,17 +4840,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1693/prod/QC_PREP/20250616/17/b667fe1c-3499-332f-bb49-3537c92e92ce/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "97827059": {
-   "name": "Kadın Lacivert Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
-   "price": 659.5,
-   "ratingCount": 182,
-   "rating": 4.36,
+  "1140323872": {
+   "name": "x Ece Pembe Modal Kumaşlı Askılı Şortlu Pijama Takımı Ribbed PJ3",
+   "price": 719.5,
+   "ratingCount": 86,
+   "rating": 3.95,
    "order": null,
    "order_raw": null,
-   "favorite": 3000,
+   "favorite": 7000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": null,
+   "basket": 26,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -4975,8 +4860,31 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty807/product/media/images/20230331/11/316167279/162832219/1/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1912/prod/QC_ENRICHMENT/20260504/17/ecf68bda-c5fa-351d-8aae-e782133b25fd/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
+  },
+  "155676981": {
+   "name": "Beyaz V Yaka Hafif Destekli Kaplı Spor Sütyeni Vneck",
+   "price": 619.5,
+   "ratingCount": 256,
+   "rating": 4.2,
+   "order": null,
+   "order_raw": null,
+   "favorite": 6000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 38,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/e5669a25-385d-394f-b4a7-2e13c3845033/1_org_zoom.jpg",
+   "firstSeen": "2026-07-08"
   },
   "120101162": {
    "name": "Bej Hafif Destekli Sırt Detaylı Kaplı Spor Sütyeni",
@@ -5001,33 +4909,10 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/9ae01b36-b496-3075-8b87-199270af58b5/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "1140323649": {
-   "name": "x Ece Vizon Spor Sütyeni Super Crop Top",
-   "price": 614.5,
-   "ratingCount": 24,
-   "rating": 4.42,
-   "order": null,
-   "order_raw": null,
-   "favorite": 2000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 35,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1942/prod/QC_ENRICHMENT/20260504/17/4eebae51-de4d-31ae-ba27-eb9ae7438bb7/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
   "304366648": {
    "name": "Kadın Beyaz 2 Katmanlı Spor Şort - Şortlu Tayt 2in1",
    "price": 779.5,
-   "ratingCount": 485,
+   "ratingCount": 484,
    "rating": 4.38,
    "order": null,
    "order_raw": null,
@@ -5046,6 +4931,29 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1806/prod/QC_ENRICHMENT/20260106/18/aa34665c-33b7-3348-9dd7-c14885d488a4/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
+  },
+  "1224609156": {
+   "name": "x Melodi Bordo Pamuklu Bol Kesim Jogger Eşofman Altı New Reversible",
+   "price": 1034.5,
+   "ratingCount": 1,
+   "rating": 5,
+   "order": null,
+   "order_raw": null,
+   "favorite": 269,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 63,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1994/prod/QC_PREP/20261027/18/b4f729ae-bd86-3939-959a-aa153b76afb8/1_org_zoom.jpg",
+   "firstSeen": "2026-11-02"
   },
   "901442645": {
    "name": "Bordo Fitilli Kısa Kollu Kısa Tulum Short Romper",
@@ -5070,17 +4978,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1643/prod/QC/20250221/18/86753bc0-7b7b-3e05-907f-ed52368254ff/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "655447804": {
-   "name": "Antrasit Beli Lastikli Şalvar Görünümlü Eşofman Altı",
-   "price": 789.5,
-   "ratingCount": 267,
-   "rating": 4.42,
+  "155779464": {
+   "name": "Bej V Yaka Hafif Destekli Kaplı Spor Sütyeni Vneck",
+   "price": 619.5,
+   "ratingCount": 147,
+   "rating": 4.31,
    "order": null,
    "order_raw": null,
-   "favorite": 6000,
+   "favorite": 4000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 43,
+   "basket": 26,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -5090,31 +4998,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty745/product/media/images/20230223/19/287917005/866661382/1/1_org_zoom.jpg",
-   "firstSeen": "2026-07-10"
-  },
-  "1140323676": {
-   "name": "x Ece Mocha Spor Sütyeni Super Crop Top",
-   "price": 614.5,
-   "ratingCount": 27,
-   "rating": 4.41,
-   "order": null,
-   "order_raw": null,
-   "favorite": 2000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 28,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1932/prod/QC_ENRICHMENT/20260504/17/3b39917e-caed-393f-88c0-618a04759225/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/d3bdd112-547f-31d2-b326-1bb1d0d6a6ae/1_org_zoom.jpg",
+   "firstSeen": "2026-07-02"
   },
   "1045501538": {
    "name": "x Ece Mocha Melanj Uzun Kollu U Yaka Spor Bluz Scoop Neck Top",
@@ -5139,17 +5024,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1787/prod/QC_PREP/20251106/12/e87f1995-b3eb-3591-b4f0-17dc8868ea50/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "155779464": {
-   "name": "Bej V Yaka Hafif Destekli Kaplı Spor Sütyeni Vneck",
-   "price": 619.5,
-   "ratingCount": 147,
-   "rating": 4.31,
+  "1140323676": {
+   "name": "x Ece Mocha Spor Sütyeni Super Crop Top",
+   "price": 614.5,
+   "ratingCount": 27,
+   "rating": 4.41,
    "order": null,
    "order_raw": null,
-   "favorite": 4000,
+   "favorite": 2000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 26,
+   "basket": 28,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -5159,8 +5044,54 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/d3bdd112-547f-31d2-b326-1bb1d0d6a6ae/1_org_zoom.jpg",
-   "firstSeen": "2026-07-02"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1932/prod/QC_ENRICHMENT/20260504/17/3b39917e-caed-393f-88c0-618a04759225/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "304912323": {
+   "name": "Kadın Vizon Askılı Hafif Destekli Kaplı Spor Sütyeni Straps",
+   "price": 619.5,
+   "ratingCount": 175,
+   "rating": 4.21,
+   "order": null,
+   "order_raw": null,
+   "favorite": 8000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 21,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/360fc5b2-a254-347d-826a-53a705ab39cc/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
+  "1053715194": {
+   "name": "x Ece Vizon Petek Dokulu Düğmeli Pijama Takımı Pointelle PJ",
+   "price": 1234.5,
+   "ratingCount": 10,
+   "rating": 3.4,
+   "order": null,
+   "order_raw": null,
+   "favorite": 3000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 53,
+   "views": 133,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1792/prod/QC_PREP/20251120/17/5bc93c05-64e8-3426-8f6e-526611eebafa/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "304371408": {
    "name": "Kadın Haki 2 Katmanlı Spor Şort - Şortlu Tayt 2in1",
@@ -5210,7 +5141,7 @@
   },
   "847775174": {
    "name": "Siyah Esnek ve Toparlayıcı Spor Tayt Basic Seamless",
-   "price": 316.72,
+   "price": 316.69,
    "ratingCount": 63,
    "rating": 3.71,
    "order": null,
@@ -5247,29 +5178,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1463/product/media/images/prod/QC/20240805/11/0e302ddf-7cba-3430-96b6-bf1c9224944d/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
-  },
-  "945607417": {
-   "name": "Bordo Katlanabilir Bel Detaylı Şort Lounge Shorts",
-   "price": 589.5,
-   "ratingCount": 108,
-   "rating": 4.12,
-   "order": null,
-   "order_raw": null,
-   "favorite": 7000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 20,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1693/prod/QC_PREP/20250616/17/cf558544-bfad-3c18-917b-14ffc252b8a2/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
   },
   "772024287": {
    "name": "x Melodi Pembe Tenis Elbisesi Spor Elbise Tennis Dress",
@@ -5347,7 +5255,7 @@
    "rating": null,
    "order": null,
    "order_raw": null,
-   "favorite": 311,
+   "favorite": 310,
    "order3d": null,
    "order3d_raw": null,
    "basket": 21,
@@ -5409,6 +5317,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty957/product/media/images/20230624/11/388900840/972716532/1/1_org_zoom.jpg",
    "firstSeen": "2026-07-12"
   },
+  "97827059": {
+   "name": "Kadın Lacivert Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
+   "price": 659.5,
+   "ratingCount": 182,
+   "rating": 4.36,
+   "order": null,
+   "order_raw": null,
+   "favorite": 3000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty807/product/media/images/20230331/11/316167279/162832219/1/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "97646324": {
    "name": "Kadın Bej Yüksek Bel Dikişsiz Fitilli Toparlayıcı Spor Tayt",
    "price": 774.5,
@@ -5432,11 +5363,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty797/product/media/images/20230324/15/311070086/162563256/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "947445642": {
+   "name": "Siyah Yüksek Bel Bikini Altı Sporty Bottom",
+   "price": 514.5,
+   "ratingCount": 79,
+   "rating": 4.33,
+   "order": null,
+   "order_raw": null,
+   "favorite": 5000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1696/prod/QC_PREP/20250620/18/fb85533a-dbef-3bc1-9b4c-3ff333e90669/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "1045512318": {
    "name": "x Ece Kahverengi Modal Kumaşlı Uzun Kollu Şortlu Pijama Takımı Ribbed PJ",
    "price": 769.5,
-   "ratingCount": 257,
-   "rating": 4.44,
+   "ratingCount": 258,
+   "rating": 4.45,
    "order": null,
    "order_raw": null,
    "favorite": 30000,
@@ -5501,17 +5455,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1344/product/media/images/prod/QC/20240603/14/df783d3e-0f1b-3a8b-8ee6-22d2b8293d5c/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
-  "155676981": {
-   "name": "Beyaz V Yaka Hafif Destekli Kaplı Spor Sütyeni Vneck",
-   "price": 619.5,
-   "ratingCount": 256,
-   "rating": 4.2,
+  "1140323649": {
+   "name": "x Ece Vizon Spor Sütyeni Super Crop Top",
+   "price": 614.5,
+   "ratingCount": 24,
+   "rating": 4.42,
    "order": null,
    "order_raw": null,
-   "favorite": 6000,
+   "favorite": 2000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 38,
+   "basket": 35,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -5521,13 +5475,13 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/e5669a25-385d-394f-b4a7-2e13c3845033/1_org_zoom.jpg",
-   "firstSeen": "2026-07-08"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1942/prod/QC_ENRICHMENT/20260504/17/4eebae51-de4d-31ae-ba27-eb9ae7438bb7/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "120273863": {
    "name": "Beyaz Hafif Destekli Sırt Detaylı Kaplı Crop Top Büstiyer Cropped",
    "price": 619.5,
-   "ratingCount": 223,
+   "ratingCount": 222,
    "rating": 4.24,
    "order": null,
    "order_raw": null,
@@ -5546,6 +5500,29 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/15/6a14cd6f-036f-3664-85c6-35161ceac197/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
+  },
+  "655447804": {
+   "name": "Antrasit Beli Lastikli Şalvar Görünümlü Eşofman Altı",
+   "price": 789.5,
+   "ratingCount": 267,
+   "rating": 4.42,
+   "order": null,
+   "order_raw": null,
+   "favorite": 6000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 43,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty745/product/media/images/20230223/19/287917005/866661382/1/1_org_zoom.jpg",
+   "firstSeen": "2026-07-10"
   },
   "1140402155": {
    "name": "x Ece Vizon Kare Yaka Askılı Kısa Spor Tulum Unitard",
@@ -5596,7 +5573,7 @@
   "772303183": {
    "name": "x Melodi Kar Melanj Oversize/geniş Kalıp Pamuklu Kalın Eşofman Altı Reversible",
    "price": 1039.5,
-   "ratingCount": 373,
+   "ratingCount": 374,
    "rating": 3.99,
    "order": null,
    "order_raw": null,
@@ -5642,8 +5619,8 @@
   "304364653": {
    "name": "Kadın Gri 2 Katmanlı Spor Şort - Şortlu Tayt 2in1",
    "price": 779.5,
-   "ratingCount": 152,
-   "rating": 4.31,
+   "ratingCount": 151,
+   "rating": 4.3,
    "order": null,
    "order_raw": null,
    "favorite": 7000,
@@ -5661,6 +5638,52 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/18/c3da79a2-47d6-3500-b577-b50d716c2bb4/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
+  },
+  "655985753": {
+   "name": "Haki Çapraz Bel Detaylı Tayt Envelope",
+   "price": 594.5,
+   "ratingCount": 258,
+   "rating": 3.59,
+   "order": null,
+   "order_raw": null,
+   "favorite": 8000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": 148,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/18/1ea25b1b-08d2-3bea-9b65-9a7f947f0e56/1_org_zoom.jpg",
+   "firstSeen": "2026-07-29"
+  },
+  "945607417": {
+   "name": "Bordo Katlanabilir Bel Detaylı Şort Lounge Shorts",
+   "price": 589.5,
+   "ratingCount": 108,
+   "rating": 4.12,
+   "order": null,
+   "order_raw": null,
+   "favorite": 7000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 20,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1693/prod/QC_PREP/20250616/17/cf558544-bfad-3c18-917b-14ffc252b8a2/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "659037862": {
    "name": "Kadın Antrasit Kargo Cepli Beli ve Paçası Lastikli Jogger Pantolon Cargo",
@@ -5708,29 +5731,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/18/19a90bab-0a1e-3461-b84f-19dce950438b/1_org_zoom.jpg",
    "firstSeen": "2026-08-29"
   },
-  "655985753": {
-   "name": "Haki Çapraz Bel Detaylı Tayt Envelope",
-   "price": 594.5,
-   "ratingCount": 258,
-   "rating": 3.59,
-   "order": null,
-   "order_raw": null,
-   "favorite": 8000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": 148,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/18/1ea25b1b-08d2-3bea-9b65-9a7f947f0e56/1_org_zoom.jpg",
-   "firstSeen": "2026-07-29"
-  },
   "659054744": {
    "name": "Kadın Lacivert Kargo Cepli Beli ve Paçası Lastikli Jogger Pantolon Cargo",
    "price": 1119.5,
@@ -5753,29 +5753,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/5a0948ea-b8ae-32bf-8d39-257aed3473d2/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
-  },
-  "1142355827": {
-   "name": "x Ece Pembe Bel Detaylı Kısa Tayt Ruched Biker Shorts",
-   "price": 699.5,
-   "ratingCount": 27,
-   "rating": 4.04,
-   "order": null,
-   "order_raw": null,
-   "favorite": 7000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1911/prod/QC_PREP/20260505/16/a5038037-bb8b-3287-81c1-4fc9d86845d6/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
   },
   "702042870": {
    "name": "Vizon Beli Lastikli Şalvar Görünümlü Harem Pantolon Yoga Joggers",
@@ -5800,6 +5777,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty865/product/media/images/20230505/14/340395463/928237651/1/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
+  "1142355827": {
+   "name": "x Ece Pembe Bel Detaylı Kısa Tayt Ruched Biker Shorts",
+   "price": 699.5,
+   "ratingCount": 27,
+   "rating": 4.04,
+   "order": null,
+   "order_raw": null,
+   "favorite": 7000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1911/prod/QC_PREP/20260505/16/a5038037-bb8b-3287-81c1-4fc9d86845d6/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
   "302230814": {
    "name": "Kadın Ekru Yüksek Bel Fitilli Toparlayıcı Kısa Spor Tayt Ribbed Biker",
    "price": 559.5,
@@ -5822,29 +5822,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty432/product/media/images/20220517/17/112723882/481341270/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
-  },
-  "701482807": {
-   "name": "Haki Destekli Sırt Detaylı Kaplı Spor Sütyeni Strappy Back",
-   "price": 584.5,
-   "ratingCount": 333,
-   "rating": 4.3,
-   "order": null,
-   "order_raw": null,
-   "favorite": 14000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/16/def9e269-262f-3ac5-b5f2-494bb6b91096/1_org_zoom.jpg",
-   "firstSeen": "2026-07-13"
   },
   "772023360": {
    "name": "x Melodi Beyaz Pamuklu Fitilli Uzun Kollu Crop Spor Bluz Long Sleeve",
@@ -5915,29 +5892,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1915/prod/QC_ENRICHMENT/20260504/17/3e34e224-6c34-3a8f-ba5f-4e83d0015f4c/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
-  "945651550": {
-   "name": "Gri Düz Kesim Tişört Regular T-Shirt",
-   "price": 639.5,
-   "ratingCount": 21,
-   "rating": 4.19,
-   "order": null,
-   "order_raw": null,
-   "favorite": 1000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1696/prod/QC_PREP/20250617/18/17827064-b56d-3b85-87bc-1c8148558b34/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
   "117047707": {
    "name": "Kadın Lavanta Yüksek Bel Toparlayıcı Spor Tayt Basics",
    "price": 594.5,
@@ -5945,7 +5899,7 @@
    "rating": 3.65,
    "order": null,
    "order_raw": null,
-   "favorite": 735,
+   "favorite": 736,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -5984,6 +5938,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250620/18/cb3c3d6c-960d-32b3-b27d-d47aeddd4586/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "945651550": {
+   "name": "Gri Düz Kesim Tişört Regular T-Shirt",
+   "price": 639.5,
+   "ratingCount": 21,
+   "rating": 4.19,
+   "order": null,
+   "order_raw": null,
+   "favorite": 1000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1696/prod/QC_PREP/20250617/18/17827064-b56d-3b85-87bc-1c8148558b34/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "115480891": {
    "name": "Kadın Lavanta Yüksek Bel Toparlayıcı Bisikletçi Şortu Kısa Spor Tayt Biker Basics",
    "price": 514.5,
@@ -6006,29 +5983,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1806/prod/QC_ENRICHMENT/20260106/19/77d434ae-7040-3d34-9336-3c1e629b6be1/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
-  },
-  "125467332": {
-   "name": "Kadın Bej Yüksek Bel Toparlayıcı Çift Cepli Diz Altı Kapri Tayt Capri",
-   "price": 709.5,
-   "ratingCount": 67,
-   "rating": 4.45,
-   "order": null,
-   "order_raw": null,
-   "favorite": 1000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/edc32744-8ffc-3765-9a63-c044fcc9f32c/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
   },
   "664940326": {
    "name": "Haki Yüksek Bel Dikişsiz Toparlayıcı Kısa Spor Tayt Seamless Biker",
@@ -6053,14 +6007,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty766/product/media/images/20230307/12/298394828/879777148/1/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
-  "115469860": {
-   "name": "Kadın Antrasit Yüksek Bel Toparlayıcı Bisikletçi Şortu Kısa Spor Tayt",
-   "price": 514.5,
-   "ratingCount": 81,
-   "rating": 4.09,
+  "125467332": {
+   "name": "Kadın Bej Yüksek Bel Toparlayıcı Çift Cepli Diz Altı Kapri Tayt Capri",
+   "price": 709.5,
+   "ratingCount": 66,
+   "rating": 4.44,
    "order": null,
    "order_raw": null,
-   "favorite": 2000,
+   "favorite": 1000,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -6073,12 +6027,12 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty807/product/media/images/20230331/11/316169166/186851728/1/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/15/edc32744-8ffc-3765-9a63-c044fcc9f32c/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "664938067": {
    "name": "Beyaz 2 Katmanlı Tenis Eteği - Şort Etek - Spor Etek Tennis Skirt",
-   "price": 318.31,
+   "price": 319.84,
    "ratingCount": 293,
    "rating": 4.23,
    "order": null,
@@ -6120,17 +6074,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1696/prod/QC_PREP/20250620/18/f6b06bad-a513-38b2-96d3-44e3db199afa/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "736364157": {
-   "name": "3 Adet Fitilli Seamless Boxer Külot 3xboyshort",
-   "price": 659.5,
-   "ratingCount": 448,
-   "rating": 4.44,
+  "772297580": {
+   "name": "x Melodi Siyah Oversize/geniş Kalıp Pamuklu Kalın Eşofman Altı Reversible",
+   "price": 1039.5,
+   "ratingCount": 360,
+   "rating": 4.3,
    "order": null,
    "order_raw": null,
-   "favorite": 29000,
+   "favorite": 25000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 29,
+   "basket": 25,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -6140,13 +6094,13 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1654/prod/QC/20250326/16/3ae8b672-6d6e-3000-b813-891b32aba520/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1019/product/media/images/prod/SPM/PIM/20231018/21/b1d4474d-570a-39b6-ac98-35516b0d687b/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "127061975": {
    "name": "Kadın Lacivert Yüksek Bel Toparlayıcı Çift Cepli Diz Altı Kapri Tayt Capri",
    "price": 709.5,
-   "ratingCount": 332,
+   "ratingCount": 331,
    "rating": 4.09,
    "order": null,
    "order_raw": null,
@@ -6166,17 +6120,17 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/14d92ba6-dfce-3292-a4eb-4aca09b468b0/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "772297580": {
-   "name": "x Melodi Siyah Oversize/geniş Kalıp Pamuklu Kalın Eşofman Altı Reversible",
-   "price": 1039.5,
-   "ratingCount": 361,
-   "rating": 4.3,
+  "736364157": {
+   "name": "3 Adet Fitilli Seamless Boxer Külot 3xboyshort",
+   "price": 659.5,
+   "ratingCount": 447,
+   "rating": 4.44,
    "order": null,
    "order_raw": null,
-   "favorite": 25000,
+   "favorite": 29000,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 25,
+   "basket": 29,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -6186,7 +6140,76 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1019/product/media/images/prod/SPM/PIM/20231018/21/b1d4474d-570a-39b6-ac98-35516b0d687b/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1654/prod/QC/20250326/16/3ae8b672-6d6e-3000-b813-891b32aba520/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
+  "1053715197": {
+   "name": "x Ece Kahverengi Petek Dokulu Düğmeli Pijama Takımı Pointelle PJ",
+   "price": 1234.5,
+   "ratingCount": 8,
+   "rating": 3.25,
+   "order": null,
+   "order_raw": null,
+   "favorite": 1000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 28,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1791/prod/QC_PREP/20251120/17/a3a69cf3-bb9b-3d52-a5f9-e8448f63ccd0/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
+  },
+  "154468851": {
+   "name": "Kadın Bej Yüksek Bel Jogger Eşofman Altı Joggers",
+   "price": 784.5,
+   "ratingCount": 744,
+   "rating": 4.5,
+   "order": null,
+   "order_raw": null,
+   "favorite": 14000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/5057a800-666a-3af6-876b-7860d2ae23f6/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "1140323706": {
+   "name": "x Ece Mocha Melanj Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
+   "price": 679.5,
+   "ratingCount": 8,
+   "rating": 3,
+   "order": null,
+   "order_raw": null,
+   "favorite": 1000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 20,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1893/prod/QC_ENRICHMENT/20260504/17/5c474c94-05d0-37da-8ef3-226e473938e0/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "304912503": {
@@ -6215,7 +6238,7 @@
   "120593574": {
    "name": "Bej Hafif Destekli Sırt Detaylı Kaplı Crop Top Büstiyer Cropped",
    "price": 619.5,
-   "ratingCount": 137,
+   "ratingCount": 136,
    "rating": 4.18,
    "order": null,
    "order_raw": null,
@@ -6233,98 +6256,6 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/195f5b5f-c6c9-3df2-919f-383afcf66cdf/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1053715197": {
-   "name": "x Ece Kahverengi Petek Dokulu Düğmeli Pijama Takımı Pointelle PJ",
-   "price": 1234.5,
-   "ratingCount": 8,
-   "rating": 3.25,
-   "order": null,
-   "order_raw": null,
-   "favorite": 1000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 28,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1791/prod/QC_PREP/20251120/17/a3a69cf3-bb9b-3d52-a5f9-e8448f63ccd0/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
-  },
-  "1140323715": {
-   "name": "x Ece Vizon Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
-   "price": 679.5,
-   "ratingCount": 3,
-   "rating": 5,
-   "order": null,
-   "order_raw": null,
-   "favorite": 730,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 21,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1940/prod/QC_ENRICHMENT/20260504/17/f20bbc86-2461-3078-8090-a348ebbf8bee/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "1140323706": {
-   "name": "x Ece Mocha Melanj Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
-   "price": 679.5,
-   "ratingCount": 8,
-   "rating": 3,
-   "order": null,
-   "order_raw": null,
-   "favorite": 1000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 20,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1893/prod/QC_ENRICHMENT/20260504/17/5c474c94-05d0-37da-8ef3-226e473938e0/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "154468851": {
-   "name": "Kadın Bej Yüksek Bel Jogger Eşofman Altı Joggers",
-   "price": 784.5,
-   "ratingCount": 744,
-   "rating": 4.5,
-   "order": null,
-   "order_raw": null,
-   "favorite": 14000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/15/5057a800-666a-3af6-876b-7860d2ae23f6/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "1140323762": {
@@ -6350,6 +6281,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1919/prod/QC_ENRICHMENT/20260504/17/9040ccba-f5be-35b0-9cf4-92af5a96be21/1_org_zoom.jpg",
    "firstSeen": "2026-07-02"
   },
+  "1140323715": {
+   "name": "x Ece Vizon Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
+   "price": 679.5,
+   "ratingCount": 3,
+   "rating": 5,
+   "order": null,
+   "order_raw": null,
+   "favorite": 730,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 21,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1940/prod/QC_ENRICHMENT/20260504/17/f20bbc86-2461-3078-8090-a348ebbf8bee/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "1142355784": {
    "name": "x Ece Siyah Bel Detaylı Kısa Tayt Ruched Biker Shorts",
    "price": 699.5,
@@ -6371,27 +6325,6 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_PREP/20260505/16/524a8f30-2f4c-3982-a7b1-b66535168cd1/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "664969524": {
-   "name": "Pembe 2 Katmanlı Tenis Eteği - Spor Etek Tennis Skirt",
-   "price": 307.26,
-   "ratingCount": 181,
-   "rating": 4.4,
-   "order": null,
-   "order_raw": null,
-   "favorite": 8000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "MOST_RATED #9",
-    "Hızlı Satıcı"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty767/product/media/images/20230307/14/298429855/879818798/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "901446322": {
@@ -6424,7 +6357,7 @@
    "rating": 4.4,
    "order": null,
    "order_raw": null,
-   "favorite": 852,
+   "favorite": 849,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -6439,6 +6372,73 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1930/prod/QC_ENRICHMENT/20260504/17/2bc24ef4-a178-3260-8222-a0eec69a69bb/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
+  },
+  "664969524": {
+   "name": "Pembe 2 Katmanlı Tenis Eteği - Spor Etek Tennis Skirt",
+   "price": 308.79,
+   "ratingCount": 181,
+   "rating": 4.4,
+   "order": null,
+   "order_raw": null,
+   "favorite": 8000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "MOST_RATED #9",
+    "Hızlı Satıcı"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty767/product/media/images/20230307/14/298429855/879818798/1/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "1140323684": {
+   "name": "x Ece Bej Melanj Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
+   "price": 679.5,
+   "ratingCount": 6,
+   "rating": 3.33,
+   "order": null,
+   "order_raw": null,
+   "favorite": 362,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_ENRICHMENT/20260504/17/1202008e-7a32-322b-8b90-cbcbbfcf4911/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
+  "901437826": {
+   "name": "Lacivert Geniş Kalıp Beli Büzgülü Crop Sweatshirt Cropped Pullover",
+   "price": 884.5,
+   "ratingCount": 8,
+   "rating": 5,
+   "order": null,
+   "order_raw": null,
+   "favorite": 543,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/b9b98b75-aafc-3510-9818-d2c8953098cc/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "97827389": {
    "name": "Kadın Antrasit Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
@@ -6463,29 +6463,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty807/product/media/images/20230331/11/316167981/162832341/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "1140323684": {
-   "name": "x Ece Bej Melanj Kalp Yaka Spor Sütyeni Sweetheart Neck Top",
-   "price": 679.5,
-   "ratingCount": 6,
-   "rating": 3.33,
-   "order": null,
-   "order_raw": null,
-   "favorite": 361,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1909/prod/QC_ENRICHMENT/20260504/17/1202008e-7a32-322b-8b90-cbcbbfcf4911/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
   "772024296": {
    "name": "x Melodi Beyaz Tenis Elbisesi Spor Elbise Tennis Dress",
    "price": 1184.5,
@@ -6508,29 +6485,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1016/product/media/images/prod/SPM/PIM/20231018/21/87e468c0-ae5a-3a74-ab4a-b695e4564d69/1_org_zoom.jpg",
    "firstSeen": "2026-07-25"
-  },
-  "901437826": {
-   "name": "Lacivert Geniş Kalıp Beli Büzgülü Crop Sweatshirt Cropped Pullover",
-   "price": 884.5,
-   "ratingCount": 8,
-   "rating": 5,
-   "order": null,
-   "order_raw": null,
-   "favorite": 542,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1642/prod/QC/20250221/18/b9b98b75-aafc-3510-9818-d2c8953098cc/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
   },
   "97827124": {
    "name": "Kadın Beyaz Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
@@ -6558,8 +6512,8 @@
   "772024315": {
    "name": "x Melodi Yeşil Tenis Elbisesi Spor Elbise Tennis Dress",
    "price": 1184.5,
-   "ratingCount": 51,
-   "rating": 3.94,
+   "ratingCount": 52,
+   "rating": 3.9,
    "order": null,
    "order_raw": null,
    "favorite": 3000,
@@ -6580,7 +6534,7 @@
   },
   "664945361": {
    "name": "Lacivert 2 Katmanlı Tenis Eteği - Şort Etek - Spor Etek Tennis Skirt",
-   "price": 319.19,
+   "price": 320.73,
    "ratingCount": 142,
    "rating": 4.68,
    "order": null,
@@ -6644,14 +6598,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1931/prod/QC_PREP/20260505/16/86abcd2d-07b3-39fb-91f1-73a948d22e12/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "701480658": {
-   "name": "Gül Kurusu Destekli Sırt Detaylı Kaplı Spor Sütyeni Strappy Back",
+  "701482807": {
+   "name": "Haki Destekli Sırt Detaylı Kaplı Spor Sütyeni Strappy Back",
    "price": 584.5,
-   "ratingCount": 365,
-   "rating": 4.23,
+   "ratingCount": 333,
+   "rating": 4.3,
    "order": null,
    "order_raw": null,
-   "favorite": 10000,
+   "favorite": 14000,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -6664,8 +6618,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/05d69ed0-9c28-3384-acd4-99ec67618ec5/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1720/prod/QC_ENRICHMENT/20250807/16/def9e269-262f-3ac5-b5f2-494bb6b91096/1_org_zoom.jpg",
+   "firstSeen": "2026-07-13"
   },
   "772023338": {
    "name": "x Melodi Gri Pamuklu Fitilli Uzun Kollu Crop Spor Bluz Long Sleeve",
@@ -6689,6 +6643,29 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1014/product/media/images/prod/SPM/PIM/20231018/21/5fc6fd78-d13e-3cb5-9ca4-4cd66a7c810d/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
+  },
+  "701480658": {
+   "name": "Gül Kurusu Destekli Sırt Detaylı Kaplı Spor Sütyeni Strappy Back",
+   "price": 584.5,
+   "ratingCount": 366,
+   "rating": 4.22,
+   "order": null,
+   "order_raw": null,
+   "favorite": 10000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1721/prod/QC_ENRICHMENT/20250807/16/05d69ed0-9c28-3384-acd4-99ec67618ec5/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "97555629": {
    "name": "Kadın Lavanta Yüksek Bel Çift Cepli Toparlayıcı Spor Tayt",
@@ -6759,14 +6736,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1719/prod/QC_ENRICHMENT/20250807/16/f8d13059-a2de-3eb6-984d-ddeef97aa858/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "97831278": {
-   "name": "Kadın Bej Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
-   "price": 659.5,
-   "ratingCount": 68,
-   "rating": 4.41,
+  "1224607501": {
+   "name": "Yeşil Jarse Geniş Paça Kapri Pantolon Culottes",
+   "price": 849.5,
+   "ratingCount": null,
+   "rating": null,
    "order": null,
    "order_raw": null,
-   "favorite": 1000,
+   "favorite": null,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -6779,8 +6756,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/19/17500c8d-ca27-3796-9d15-5223e6c78968/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/8b8e55ba-a0fe-3e4b-a240-5ad413f2d023/1_org_zoom.jpg",
+   "firstSeen": "2026-11-30"
   },
   "97831398": {
    "name": "Kadın Mercan Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
@@ -6805,14 +6782,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260106/19/d45d8484-6c7c-3038-b1e9-16fcffbb93fe/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
-  "834012095": {
-   "name": "x Melodi Siyah-Krem Brezilya Modeli Bikini Altı Retro Bottom",
-   "price": 864.5,
-   "ratingCount": 47,
-   "rating": 4.17,
+  "97831278": {
+   "name": "Kadın Bej Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
+   "price": 659.5,
+   "ratingCount": 68,
+   "rating": 4.41,
    "order": null,
    "order_raw": null,
-   "favorite": 6000,
+   "favorite": 1000,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -6825,8 +6802,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1345/product/media/images/prod/QC/20240603/14/bc383179-39d0-3039-9b4d-8a9a86cc34a3/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/19/17500c8d-ca27-3796-9d15-5223e6c78968/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "945651489": {
    "name": "Beyaz Düz Kesim Tişört Regular T-Shirt",
@@ -6850,6 +6827,29 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250617/18/588d7b14-1a32-384e-87b3-e92161bc791e/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
+  },
+  "834012095": {
+   "name": "x Melodi Siyah-Krem Brezilya Modeli Bikini Altı Retro Bottom",
+   "price": 864.5,
+   "ratingCount": 47,
+   "rating": 4.17,
+   "order": null,
+   "order_raw": null,
+   "favorite": 6000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1345/product/media/images/prod/QC/20240603/14/bc383179-39d0-3039-9b4d-8a9a86cc34a3/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "834269789": {
    "name": "Gri Biker Şort Kısa Spor Tayt Envelope Biker",
@@ -6876,7 +6876,7 @@
   },
   "664941140": {
    "name": "Antrasit Hafif Destekli Kaplı Önü Büzgülü Crop Top Büstiyer Low Scoop",
-   "price": 248.51,
+   "price": 248.42,
    "ratingCount": 47,
    "rating": 4.66,
    "order": null,
@@ -6894,11 +6894,34 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty767/product/media/images/20230307/13/298396137/879778348/1/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
+  "739416948": {
+   "name": "Lacivert Seamless Yumuşak Dokulu Spor T-Shirt Crop Top",
+   "price": 619.5,
+   "ratingCount": 50,
+   "rating": 4.3,
+   "order": null,
+   "order_raw": null,
+   "favorite": 2000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty959/product/media/images/20230624/10/388900447/972716001/1/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
   "302229328": {
    "name": "Kadın Lacivert Yüksek Bel Fitilli Toparlayıcı Kısa Spor Tayt Ribbed Biker",
    "price": 559.5,
-   "ratingCount": 55,
-   "rating": 4.02,
+   "ratingCount": 54,
+   "rating": 4,
    "order": null,
    "order_raw": null,
    "favorite": 2000,
@@ -6943,8 +6966,8 @@
   "125467238": {
    "name": "Kadın Lavanta Yüksek Bel Toparlayıcı Çift Cepli Diz Altı Kapri Tayt Capri",
    "price": 709.5,
-   "ratingCount": 85,
-   "rating": 3.92,
+   "ratingCount": 84,
+   "rating": 3.9,
    "order": null,
    "order_raw": null,
    "favorite": 2000,
@@ -6965,7 +6988,7 @@
   },
   "707066322": {
    "name": "Gri 2 Katmanlı Pileli Tenis Eteği - Spor Etek Tennis Skirt2",
-   "price": 340.86,
+   "price": 342.39,
    "ratingCount": 68,
    "rating": 3.6,
    "order": null,
@@ -6983,14 +7006,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty876/product/media/images/20230511/11/345523259/934082715/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "1224607501": {
-   "name": "Yeşil Jarse Geniş Paça Kapri Pantolon Culottes",
-   "price": 849.5,
-   "ratingCount": null,
-   "rating": null,
+  "115469860": {
+   "name": "Kadın Antrasit Yüksek Bel Toparlayıcı Bisikletçi Şortu Kısa Spor Tayt",
+   "price": 514.5,
+   "ratingCount": 81,
+   "rating": 4.09,
    "order": null,
    "order_raw": null,
-   "favorite": null,
+   "favorite": 2000,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -7003,8 +7026,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1993/prod/QC_PREP/20261027/18/8b8e55ba-a0fe-3e4b-a240-5ad413f2d023/1_org_zoom.jpg",
-   "firstSeen": "2026-11-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty807/product/media/images/20230331/11/316169166/186851728/1/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "947445460": {
    "name": "Bordo Kare Yaka Spor Bikini Üstü Sporty Top",
@@ -7121,29 +7144,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty438/product/media/images/20220527/12/116774942/145131839/1/1_org_zoom.jpg",
    "firstSeen": "2026-08-31"
   },
-  "739416948": {
-   "name": "Lacivert Seamless Yumuşak Dokulu Spor T-Shirt Crop Top",
-   "price": 619.5,
-   "ratingCount": 50,
-   "rating": 4.3,
-   "order": null,
-   "order_raw": null,
-   "favorite": 2000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty959/product/media/images/20230624/10/388900447/972716001/1/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
   "834187765": {
    "name": "Beyaz Biker Şort Kısa Spor Tayt Envelope Biker",
    "price": 659.5,
@@ -7236,29 +7236,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1015/product/media/images/prod/SPM/PIM/20231018/21/1fb23e5f-edbc-33c4-9277-4d070cdd5103/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "947445355": {
-   "name": "Siyah Kare Yaka Spor Bikini Üstü Sporty Top",
-   "price": 649.5,
-   "ratingCount": 51,
-   "rating": 3.84,
-   "order": null,
-   "order_raw": null,
-   "favorite": 5000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1697/prod/QC_PREP/20250620/18/d905fbcd-e529-3ff1-ac73-199a13c34f98/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
   "834005876": {
    "name": "x Melodi Krem-Siyah Brezilya Modeli Bikini Altı Retro Bottom",
    "price": 864.5,
@@ -7282,6 +7259,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1344/product/media/images/prod/QC/20240603/14/4c12a934-5d25-3af3-b582-6f39ca4c7b49/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
+  "947445355": {
+   "name": "Siyah Kare Yaka Spor Bikini Üstü Sporty Top",
+   "price": 649.5,
+   "ratingCount": 51,
+   "rating": 3.84,
+   "order": null,
+   "order_raw": null,
+   "favorite": 5000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1697/prod/QC_PREP/20250620/18/d905fbcd-e529-3ff1-ac73-199a13c34f98/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
   "302230871": {
    "name": "Kadın Mavi Yüksek Bel Fitilli Toparlayıcı Kısa Spor Tayt Ribbed Biker",
    "price": 559.5,
@@ -7289,7 +7289,7 @@
    "rating": 4.62,
    "order": null,
    "order_raw": null,
-   "favorite": 463,
+   "favorite": 462,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -7327,29 +7327,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty949/product/media/images/20230613/17/385287029/968237598/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
-  },
-  "772158441": {
-   "name": "x Melodi Pembe Kontrast Biye ve Fermuar Detaylı Body Bodysuit",
-   "price": 754.5,
-   "ratingCount": 15,
-   "rating": 3.93,
-   "order": null,
-   "order_raw": null,
-   "favorite": 878,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1018/product/media/images/prod/SPM/PIM/20231018/15/5bc1f043-f568-3a90-b9c0-fb7efeee866f/1_org_zoom.jpg",
-   "firstSeen": "2026-10-02"
   },
   "772023674": {
    "name": "x Melodi Siyah Pamuklu Fitilli Crop T-Shirt Short Sleeve",
@@ -7397,37 +7374,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1347/product/media/images/prod/QC/20240603/12/5c87ff05-c95b-3530-a7bf-c46efd4f5aa0/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "97831309": {
-   "name": "Kadın Bordo Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
-   "price": 659.5,
-   "ratingCount": 9,
-   "rating": 4.33,
-   "order": null,
-   "order_raw": null,
-   "favorite": 427,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty812/product/media/images/20230403/16/317653578/162837640/1/1_org_zoom.jpg",
-   "firstSeen": "2026-10-02"
-  },
-  "771985400": {
-   "name": "x Melodi Yeşil Kontrast Biye ve Fermuar Detaylı Body Bodysuit",
+  "772158441": {
+   "name": "x Melodi Pembe Kontrast Biye ve Fermuar Detaylı Body Bodysuit",
    "price": 754.5,
-   "ratingCount": 14,
-   "rating": 4.5,
+   "ratingCount": 15,
+   "rating": 3.93,
    "order": null,
    "order_raw": null,
-   "favorite": 523,
+   "favorite": 878,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -7440,8 +7394,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1016/product/media/images/prod/SPM/PIM/20231018/15/6fed78b4-a7c4-3438-aae2-4df1a8a46b83/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1018/product/media/images/prod/SPM/PIM/20231018/15/5bc1f043-f568-3a90-b9c0-fb7efeee866f/1_org_zoom.jpg",
+   "firstSeen": "2026-10-02"
   },
   "736230301": {
    "name": "Kadın Mavi Batik Desenli Pijama Takımı PJ",
@@ -7466,6 +7420,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty949/product/media/images/20230613/17/385287150/968237770/1/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "97831309": {
+   "name": "Kadın Bordo Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
+   "price": 659.5,
+   "ratingCount": 9,
+   "rating": 4.33,
+   "order": null,
+   "order_raw": null,
+   "favorite": 427,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty812/product/media/images/20230403/16/317653578/162837640/1/1_org_zoom.jpg",
+   "firstSeen": "2026-10-02"
+  },
   "834193253": {
    "name": "Melodi Krem-Siyah Dokulu Bikini Üstü Bandeau Top",
    "price": 884.5,
@@ -7489,14 +7466,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1349/product/media/images/prod/QC/20240603/12/1f49b441-a18c-3664-b6fb-f7ec8e114e81/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
-  "834181204": {
-   "name": "x Melodi Krem-Siyah Fitilli Halter Yaka Bikini Üstü Vintage Top2",
-   "price": 824.5,
-   "ratingCount": 9,
-   "rating": 4.22,
+  "771985400": {
+   "name": "x Melodi Yeşil Kontrast Biye ve Fermuar Detaylı Body Bodysuit",
+   "price": 754.5,
+   "ratingCount": 14,
+   "rating": 4.5,
    "order": null,
    "order_raw": null,
-   "favorite": 1000,
+   "favorite": 523,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -7509,8 +7486,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1347/product/media/images/prod/QC/20240603/14/72439d6d-4a7b-3ad7-bbfd-a71d19f0e0f6/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1016/product/media/images/prod/SPM/PIM/20231018/15/6fed78b4-a7c4-3438-aae2-4df1a8a46b83/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
   },
   "834188146": {
    "name": "x Melodi Krem-Siyah Fitilli Kare Yaka Bikini Üstü Vintage Top",
@@ -7558,14 +7535,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1346/product/media/images/prod/QC/20240603/14/354c24d7-30f3-3786-895e-7d2c34eadfe7/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
-  "115481498": {
-   "name": "Kadın Mercan Yüksek Bel Toparlayıcı Bisikletçi Şortu Kısa Spor Tayt Biker Basics",
-   "price": 514.5,
-   "ratingCount": 29,
-   "rating": 4.14,
+  "834181204": {
+   "name": "x Melodi Krem-Siyah Fitilli Halter Yaka Bikini Üstü Vintage Top2",
+   "price": 824.5,
+   "ratingCount": 9,
+   "rating": 4.22,
    "order": null,
    "order_raw": null,
-   "favorite": 572,
+   "favorite": 1000,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -7578,30 +7555,7 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1806/prod/QC_ENRICHMENT/20260106/19/45c5bc1d-1a4a-3cc4-a2f5-32bf5cf3a89e/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
-  "947445481": {
-   "name": "Siyah-Beyaz Çizgili Kare Yaka Spor Bikini Üstü Sporty Top",
-   "price": 649.5,
-   "ratingCount": 47,
-   "rating": 3.66,
-   "order": null,
-   "order_raw": null,
-   "favorite": 3000,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1697/prod/QC_PREP/20250620/18/7f9a5ec2-d7b9-3c36-895b-253afe324792/1_org_zoom.jpg",
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1347/product/media/images/prod/QC/20240603/14/72439d6d-4a7b-3ad7-bbfd-a71d19f0e0f6/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
   "834186818": {
@@ -7627,14 +7581,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1349/product/media/images/prod/QC/20240603/12/880a65a9-0f67-3ffd-ae09-7548a65327c5/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
-  "772024856": {
-   "name": "x Melodi Pembe Fitilli Seamless Yüksek Bel Biker Tayt Ribbed Short",
-   "price": 664.5,
-   "ratingCount": 11,
-   "rating": 4,
+  "947445481": {
+   "name": "Siyah-Beyaz Çizgili Kare Yaka Spor Bikini Üstü Sporty Top",
+   "price": 649.5,
+   "ratingCount": 47,
+   "rating": 3.66,
    "order": null,
    "order_raw": null,
-   "favorite": 715,
+   "favorite": 3000,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -7647,8 +7601,31 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1015/product/media/images/prod/SPM/PIM/20231018/21/e407acd1-64ef-3320-ac3f-288f8c7fbf5d/1_org_zoom.jpg",
-   "firstSeen": "2026-07-01"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1697/prod/QC_PREP/20250620/18/7f9a5ec2-d7b9-3c36-895b-253afe324792/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
+  "115481498": {
+   "name": "Kadın Mercan Yüksek Bel Toparlayıcı Bisikletçi Şortu Kısa Spor Tayt Biker Basics",
+   "price": 514.5,
+   "ratingCount": 29,
+   "rating": 4.14,
+   "order": null,
+   "order_raw": null,
+   "favorite": 571,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1806/prod/QC_ENRICHMENT/20260106/19/45c5bc1d-1a4a-3cc4-a2f5-32bf5cf3a89e/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "834011806": {
    "name": "x Melodi Pudra-Krem Brezilya Modeli Bikini Altı Retro Bottom",
@@ -7696,6 +7673,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1345/product/media/images/prod/QC/20240603/14/db6ac256-24cb-3d5b-a259-b9edea51d60e/1_org_zoom.jpg",
    "firstSeen": "2026-07-06"
   },
+  "772024856": {
+   "name": "x Melodi Pembe Fitilli Seamless Yüksek Bel Biker Tayt Ribbed Short",
+   "price": 664.5,
+   "ratingCount": 11,
+   "rating": 4,
+   "order": null,
+   "order_raw": null,
+   "favorite": 715,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1015/product/media/images/prod/SPM/PIM/20231018/21/e407acd1-64ef-3320-ac3f-288f8c7fbf5d/1_org_zoom.jpg",
+   "firstSeen": "2026-07-01"
+  },
   "664398214": {
    "name": "Lavanta Hafif Destekli Büzgülü Askı Detaylı Kaplı Spor Sütyeni Ruched",
    "price": 619.5,
@@ -7742,29 +7742,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260106/19/d6e9fc12-834e-3965-8b95-3b185a74e613/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
-  "947445389": {
-   "name": "Siyah-Beyaz Çizgili Yüksek Bel Bikini Altı Sporty Bottom",
-   "price": 514.5,
-   "ratingCount": 34,
-   "rating": 3.82,
-   "order": null,
-   "order_raw": null,
-   "favorite": 971,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250620/18/1c1d317d-8778-3842-9073-17e0a6e64cae/1_org_zoom.jpg",
-   "firstSeen": "2026-07-02"
-  },
   "947445417": {
    "name": "Bordo U Yaka Spor Mayo Sporty One Piece",
    "price": 974.5,
@@ -7788,6 +7765,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1696/prod/QC_PREP/20250620/18/0da4e6b2-2649-3d61-9720-2505b9e083aa/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
   },
+  "947445389": {
+   "name": "Siyah-Beyaz Çizgili Yüksek Bel Bikini Altı Sporty Bottom",
+   "price": 514.5,
+   "ratingCount": 34,
+   "rating": 3.82,
+   "order": null,
+   "order_raw": null,
+   "favorite": 971,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250620/18/1c1d317d-8778-3842-9073-17e0a6e64cae/1_org_zoom.jpg",
+   "firstSeen": "2026-07-02"
+  },
   "947445773": {
    "name": "Lacivert-Beyaz Çizgili Yüksek Bel Bikini Altı Sporty Bottom",
    "price": 514.5,
@@ -7809,6 +7809,29 @@
     "2. Ürün %20"
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250620/18/3dfbf18e-0a1c-38cf-be4e-dd27972757ec/1_org_zoom.jpg",
+   "firstSeen": "2026-06-30"
+  },
+  "834010328": {
+   "name": "x Melodi Siyah-Krem Fitilli Halter Yaka Bikini Üstü Vintage Top2",
+   "price": 824.5,
+   "ratingCount": 11,
+   "rating": 4.55,
+   "order": null,
+   "order_raw": null,
+   "favorite": 600,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1344/product/media/images/prod/QC/20240603/14/4e309a4c-bafd-31f7-866a-ceca867a8528/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
   "97831440": {
@@ -7834,29 +7857,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1807/prod/QC_ENRICHMENT/20260106/19/285ab34b-f047-3da1-ab07-c5e7abef99a6/1_org_zoom.jpg",
    "firstSeen": "2026-07-01"
   },
-  "834010328": {
-   "name": "x Melodi Siyah-Krem Fitilli Halter Yaka Bikini Üstü Vintage Top2",
-   "price": 824.5,
-   "ratingCount": 11,
-   "rating": 4.55,
-   "order": null,
-   "order_raw": null,
-   "favorite": 600,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1344/product/media/images/prod/QC/20240603/14/4e309a4c-bafd-31f7-866a-ceca867a8528/1_org_zoom.jpg",
-   "firstSeen": "2026-06-30"
-  },
   "834013696": {
    "name": "x Melodi Krem-Siyah Brezilya Modeli Bikini Altı Vintage Bottom",
    "price": 784.5,
@@ -7879,29 +7879,6 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1344/product/media/images/prod/QC/20240603/14/3971f161-9475-33c0-b92a-b06eaa775fe7/1_org_zoom.jpg",
    "firstSeen": "2026-06-28"
-  },
-  "947445468": {
-   "name": "Lacivert-Beyaz Çizgili Kare Yaka Spor Bikini Üstü Sporty Top",
-   "price": 649.5,
-   "ratingCount": 13,
-   "rating": 4.31,
-   "order": null,
-   "order_raw": null,
-   "favorite": 901,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250620/18/ea691fd1-621a-31c6-b539-5d5cc989eb58/1_org_zoom.jpg",
-   "firstSeen": "2026-07-02"
   },
   "97831704": {
    "name": "Kadın Kırçıllı Siyah Yüksek Bel Toparlayıcı Çift Cepli Biker Şort Kısa Spor Tayt",
@@ -7926,14 +7903,14 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty809/product/media/images/20230331/11/316169211/162838380/1/1_org_zoom.jpg",
    "firstSeen": "2026-10-04"
   },
-  "947445358": {
-   "name": "Siyah-Beyaz Çizgili U Yaka Spor Mayo Sporty One Piece",
-   "price": 974.5,
+  "947445468": {
+   "name": "Lacivert-Beyaz Çizgili Kare Yaka Spor Bikini Üstü Sporty Top",
+   "price": 649.5,
    "ratingCount": 13,
-   "rating": 4.15,
+   "rating": 4.31,
    "order": null,
    "order_raw": null,
-   "favorite": 1000,
+   "favorite": 900,
    "order3d": null,
    "order3d_raw": null,
    "basket": null,
@@ -7946,8 +7923,8 @@
     "Kargo Bedava",
     "2. Ürün %20"
    ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1697/prod/QC_PREP/20250620/18/8ed4ce43-c9e2-39d4-ab85-ab30e898d67b/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250620/18/ea691fd1-621a-31c6-b539-5d5cc989eb58/1_org_zoom.jpg",
+   "firstSeen": "2026-07-02"
   },
   "834271448": {
    "name": "Melodi Siyah-Krem Fitilli Kare Yaka Bikini Üstü Vintage Top",
@@ -7995,6 +7972,29 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1808/prod/QC_ENRICHMENT/20260106/19/8fce3376-c677-3d01-ac98-8b57cf345dd7/1_org_zoom.jpg",
    "firstSeen": "2026-10-02"
   },
+  "947445358": {
+   "name": "Siyah-Beyaz Çizgili U Yaka Spor Mayo Sporty One Piece",
+   "price": 974.5,
+   "ratingCount": 13,
+   "rating": 4.15,
+   "order": null,
+   "order_raw": null,
+   "favorite": 1000,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1697/prod/QC_PREP/20250620/18/8ed4ce43-c9e2-39d4-ab85-ab30e898d67b/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
+  },
   "834193362": {
    "name": "x Melodi Pudra-Krem Fitilli Kare Yaka Bikini Üstü Vintage Top",
    "price": 799.5,
@@ -8041,29 +8041,6 @@
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1696/prod/QC_PREP/20250620/18/86312a37-6195-3d9e-834b-957c966663d2/1_org_zoom.jpg",
    "firstSeen": "2026-06-30"
   },
-  "947445614": {
-   "name": "Bordo-Beyaz Çizgili Kare Yaka Spor Bikini Üstü Sporty Top",
-   "price": 649.5,
-   "ratingCount": 7,
-   "rating": 5,
-   "order": null,
-   "order_raw": null,
-   "favorite": 420,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Süper Kampanya",
-    "Hızlı Satıcı",
-    "Kargo Bedava",
-    "2. Ürün %20"
-   ],
-   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250620/18/ebab7c19-7e81-36ab-be08-007a9b0b7212/1_org_zoom.jpg",
-   "firstSeen": "2026-06-28"
-  },
   "834181261": {
    "name": "x Melodi Pudra-Krem Fitilli Halter Yaka Bikini Üstü Vintage Top2",
    "price": 824.5,
@@ -8109,6 +8086,29 @@
    ],
    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250620/18/fda918ae-a6b3-3381-bb45-1fa68a3a9811/1_org_zoom.jpg",
    "firstSeen": "2026-07-02"
+  },
+  "947445614": {
+   "name": "Bordo-Beyaz Çizgili Kare Yaka Spor Bikini Üstü Sporty Top",
+   "price": 649.5,
+   "ratingCount": 7,
+   "rating": 5,
+   "order": null,
+   "order_raw": null,
+   "favorite": 419,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Süper Kampanya",
+    "Hızlı Satıcı",
+    "Kargo Bedava",
+    "2. Ürün %20"
+   ],
+   "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1695/prod/QC_PREP/20250620/18/ebab7c19-7e81-36ab-be08-007a9b0b7212/1_org_zoom.jpg",
+   "firstSeen": "2026-06-28"
   },
   "117361457": {
    "name": "Kadın Bej Yüksek Bel Toparlayıcı Spor Tayt Basics",
