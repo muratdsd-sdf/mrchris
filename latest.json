@@ -1,7 +1,7 @@
 {
- "collectedAt": "2026-12-22",
+ "collectedAt": "2026-12-23",
  "brand": "Los Ojos",
- "productCount": 349,
+ "productCount": 348,
  "products": {
   "1045513205": {
    "name": "",
@@ -171,30 +171,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1224602680": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 78,
-   "order3d_raw": "78",
-   "basket": 1200,
-   "views": 569,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-10-28"
-  },
   "1045494759": {
    "name": "",
    "price": null,
@@ -219,30 +195,6 @@
    "image": null,
    "firstSeen": "2026-07-02"
   },
-  "901071773": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 100,
-   "order3d_raw": "100+",
-   "basket": 1100,
-   "views": 909,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "655829041": {
    "name": "",
    "price": null,
@@ -255,6 +207,54 @@
    "order3d_raw": "100+",
    "basket": 1000,
    "views": 692,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1224602680": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 78,
+   "order3d_raw": "78",
+   "basket": 1200,
+   "views": 569,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-10-28"
+  },
+  "901071773": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 100,
+   "order3d_raw": "100+",
+   "basket": 1100,
+   "views": 909,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -291,7 +291,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "834013914": {
+  "834014681": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -301,8 +301,8 @@
    "favorite": null,
    "order3d": 100,
    "order3d_raw": "100+",
-   "basket": 1300,
-   "views": 908,
+   "basket": 917,
+   "views": 485,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -339,7 +339,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "834014681": {
+  "834013914": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -349,8 +349,8 @@
    "favorite": null,
    "order3d": 100,
    "order3d_raw": "100+",
-   "basket": 917,
-   "views": 485,
+   "basket": 1300,
+   "views": 908,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -435,30 +435,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "901089893": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 66,
-   "order3d_raw": "66",
-   "basket": 532,
-   "views": 442,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
   "901445961": {
    "name": "",
    "price": null,
@@ -507,7 +483,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "1045511709": {
+  "901089893": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -515,10 +491,10 @@
    "order": null,
    "order_raw": null,
    "favorite": null,
-   "order3d": 40,
-   "order3d_raw": "40",
-   "basket": 355,
-   "views": 287,
+   "order3d": 66,
+   "order3d_raw": "66",
+   "basket": 532,
+   "views": 442,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -529,7 +505,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-07-01"
+   "firstSeen": "2026-06-30"
   },
   "834004529": {
    "name": "",
@@ -554,6 +530,30 @@
    ],
    "image": null,
    "firstSeen": "2026-06-30"
+  },
+  "1045511709": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 40,
+   "order3d_raw": "40",
+   "basket": 355,
+   "views": 287,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
   },
   "1045500574": {
    "name": "",
@@ -675,30 +675,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "903874990": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 59,
-   "order3d_raw": "59",
-   "basket": 452,
-   "views": 201,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "655379767": {
    "name": "",
    "price": null,
@@ -722,6 +698,30 @@
    ],
    "image": null,
    "firstSeen": "2026-07-09"
+  },
+  "903874990": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 59,
+   "order3d_raw": "59",
+   "basket": 452,
+   "views": 201,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "904602868": {
    "name": "",
@@ -771,30 +771,6 @@
    "image": null,
    "firstSeen": "2026-10-28"
   },
-  "1224599830": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 33,
-   "order3d_raw": "33",
-   "basket": 567,
-   "views": 321,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-10-28"
-  },
   "834014535": {
    "name": "",
    "price": null,
@@ -818,6 +794,30 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
+  },
+  "1224599830": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 33,
+   "order3d_raw": "33",
+   "basket": 567,
+   "views": 321,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-10-28"
   },
   "1224603652": {
    "name": "",
@@ -843,30 +843,6 @@
    "image": null,
    "firstSeen": "2026-11-03"
   },
-  "1224599633": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 229,
-   "views": 381,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-10-28"
-  },
   "1140487306": {
    "name": "",
    "price": null,
@@ -890,30 +866,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
-  },
-  "901443906": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 172,
-   "views": 144,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-14"
   },
   "1140487719": {
    "name": "",
@@ -939,55 +891,7 @@
    "image": null,
    "firstSeen": "2026-07-02"
   },
-  "1140323930": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 24,
-   "order3d_raw": "24",
-   "basket": 222,
-   "views": 378,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "1224609625": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 45,
-   "order3d_raw": "45",
-   "basket": 276,
-   "views": 248,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-11-02"
-  },
-  "155813505": {
+  "901443906": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -997,8 +901,8 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 130,
-   "views": 105,
+   "basket": 172,
+   "views": 144,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -1009,31 +913,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1140323595": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 20,
-   "order3d_raw": "20",
-   "basket": 155,
-   "views": 192,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-07-14"
   },
   "1224607146": {
    "name": "",
@@ -1059,7 +939,55 @@
    "image": null,
    "firstSeen": "2026-10-31"
   },
-  "1224599876": {
+  "1140323595": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 20,
+   "order3d_raw": "20",
+   "basket": 155,
+   "views": 192,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1224609625": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 45,
+   "order3d_raw": "45",
+   "basket": 276,
+   "views": 248,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-11-02"
+  },
+  "1224599633": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -1069,8 +997,8 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 282,
-   "views": 141,
+   "basket": 229,
+   "views": 381,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -1082,78 +1010,6 @@
    ],
    "image": null,
    "firstSeen": "2026-10-28"
-  },
-  "1140485981": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 21,
-   "order3d_raw": "21",
-   "basket": 374,
-   "views": 303,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "120593525": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 53,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1140486357": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 38,
-   "order3d_raw": "38",
-   "basket": 405,
-   "views": 304,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-02"
   },
   "1224608400": {
    "name": "",
@@ -1178,6 +1034,30 @@
    ],
    "image": null,
    "firstSeen": "2026-10-31"
+  },
+  "1140485981": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 21,
+   "order3d_raw": "21",
+   "basket": 374,
+   "views": 303,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "304912565": {
    "name": "",
@@ -1227,6 +1107,78 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
+  "1140323930": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 24,
+   "order3d_raw": "24",
+   "basket": 222,
+   "views": 378,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
+  },
+  "155813505": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 130,
+   "views": 105,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1140486357": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 38,
+   "order3d_raw": "38",
+   "basket": 405,
+   "views": 304,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-02"
+  },
   "901077842": {
    "name": "",
    "price": null,
@@ -1251,31 +1203,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "834010134": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 65,
-   "order3d_raw": "65",
-   "basket": 363,
-   "views": 293,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-01"
-  },
-  "1045498653": {
+  "120593525": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -1285,56 +1213,8 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 77,
-   "views": 231,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1140486909": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 31,
-   "order3d_raw": "31",
-   "basket": 318,
-   "views": 306,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1045500357": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 35,
-   "order3d_raw": "35",
-   "basket": 222,
-   "views": 381,
+   "basket": 53,
+   "views": null,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -1371,7 +1251,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1045501600": {
+  "834010134": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -1379,10 +1259,10 @@
    "order": null,
    "order_raw": null,
    "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 124,
-   "views": 116,
+   "order3d": 65,
+   "order3d_raw": "65",
+   "basket": 363,
+   "views": 293,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -1393,7 +1273,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-07-01"
   },
   "1224608419": {
    "name": "",
@@ -1419,6 +1299,150 @@
    "image": null,
    "firstSeen": "2026-10-31"
   },
+  "1045501600": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 124,
+   "views": 116,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1045500357": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 35,
+   "order3d_raw": "35",
+   "basket": 222,
+   "views": 381,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1045498653": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 77,
+   "views": 231,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "156043784": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 36,
+   "order3d_raw": "36",
+   "basket": 167,
+   "views": 161,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "834017738": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 30,
+   "order3d_raw": "30",
+   "basket": 398,
+   "views": 262,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1140486909": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 31,
+   "order3d_raw": "31",
+   "basket": 318,
+   "views": 306,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
   "1224609140": {
    "name": "",
    "price": null,
@@ -1442,6 +1466,54 @@
    ],
    "image": null,
    "firstSeen": "2026-10-28"
+  },
+  "1045500349": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 20,
+   "order3d_raw": "20",
+   "basket": 160,
+   "views": 211,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1224607641": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 151,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-10-31"
   },
   "1045512324": {
    "name": "",
@@ -1491,7 +1563,7 @@
    "image": null,
    "firstSeen": "2026-10-28"
   },
-  "1224607641": {
+  "1224607577": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -1501,7 +1573,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 151,
+   "basket": 43,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -1513,7 +1585,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-10-31"
+   "firstSeen": "2026-11-02"
   },
   "1224606736": {
    "name": "",
@@ -1539,7 +1611,7 @@
    "image": null,
    "firstSeen": "2026-10-31"
   },
-  "1224600987": {
+  "154385500": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -1549,80 +1621,8 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-10-28"
-  },
-  "834017738": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 30,
-   "order3d_raw": "30",
-   "basket": 398,
-   "views": 262,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "156043784": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 36,
-   "order3d_raw": "36",
-   "basket": 167,
+   "basket": 106,
    "views": 161,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1045500349": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 20,
-   "order3d_raw": "20",
-   "basket": 160,
-   "views": 211,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -1659,30 +1659,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1224607577": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 43,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-11-02"
-  },
   "736250093": {
    "name": "",
    "price": null,
@@ -1695,54 +1671,6 @@
    "order3d_raw": null,
    "basket": 111,
    "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "154385500": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 106,
-   "views": 161,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "812666599": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 39,
-   "views": 114,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -1779,30 +1707,6 @@
    "image": null,
    "firstSeen": "2026-07-06"
   },
-  "1045513767": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 127,
-   "views": 325,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "1140486787": {
    "name": "",
    "price": null,
@@ -1827,31 +1731,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "130000406": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 26,
-   "order3d_raw": "26",
-   "basket": 340,
-   "views": 234,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "901438648": {
+  "1045513767": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -1861,32 +1741,8 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 51,
-   "views": 120,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "901082243": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 183,
-   "views": 159,
+   "basket": 127,
+   "views": 325,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -1923,7 +1779,7 @@
    "image": null,
    "firstSeen": "2026-10-31"
   },
-  "1224606772": {
+  "1224600987": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -1933,7 +1789,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 151,
+   "basket": null,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -1945,7 +1801,79 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-10-31"
+   "firstSeen": "2026-10-28"
+  },
+  "812666599": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 39,
+   "views": 114,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "834013314": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 48,
+   "order3d_raw": "48",
+   "basket": 298,
+   "views": 124,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
+  "901438648": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 51,
+   "views": 120,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
   },
   "1045500913": {
    "name": "",
@@ -2019,7 +1947,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1224605051": {
+  "1224606772": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2029,7 +1957,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 215,
+   "basket": 151,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2041,9 +1969,9 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-10-28"
+   "firstSeen": "2026-10-31"
   },
-  "834013314": {
+  "130000406": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2051,10 +1979,10 @@
    "order": null,
    "order_raw": null,
    "favorite": null,
-   "order3d": 48,
-   "order3d_raw": "48",
-   "basket": 298,
-   "views": 124,
+   "order3d": 26,
+   "order3d_raw": "26",
+   "basket": 340,
+   "views": 234,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -2065,7 +1993,79 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-07-01"
+   "firstSeen": "2026-06-30"
+  },
+  "901082243": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 183,
+   "views": 159,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "115481492": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 72,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "772297580": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 25,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "901444145": {
    "name": "",
@@ -2091,7 +2091,7 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "115481492": {
+  "129999160": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2101,7 +2101,31 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 72,
+   "basket": 58,
+   "views": 116,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "834009380": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 109,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2139,31 +2163,7 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "834012876": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": 33,
-   "order3d_raw": "33",
-   "basket": 227,
-   "views": 131,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "129999160": {
+  "1045511699": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2173,31 +2173,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 58,
-   "views": 116,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1140323700": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 103,
+   "basket": 38,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2209,79 +2185,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-07-01"
-  },
-  "834009380": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 109,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1224602593": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 177,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-10-28"
-  },
-  "120101108": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 73,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-06-30"
   },
   "117047042": {
    "name": "",
@@ -2328,7 +2232,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "772297580": {
+  "834012876": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2336,10 +2240,10 @@
    "order": null,
    "order_raw": null,
    "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 25,
-   "views": null,
+   "order3d": 33,
+   "order3d_raw": "33",
+   "basket": 227,
+   "views": 131,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -2400,30 +2304,6 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "1224609058": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 127,
-   "views": 120,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-11-02"
-  },
   "901443759": {
    "name": "",
    "price": null,
@@ -2471,6 +2351,50 @@
    ],
    "image": null,
    "firstSeen": "2026-06-30"
+  },
+  "847775345": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 37,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
+  },
+  "120101108": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 73,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "1224608643": {
    "name": "",
@@ -2520,7 +2444,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "86701991": {
+  "1140323700": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2530,7 +2454,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 131,
+   "basket": 103,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2542,195 +2466,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1140323682": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 95,
-   "views": 138,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1045511699": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 38,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "1140402581": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 173,
-   "views": 242,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "847775345": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 37,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "736364369": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 27,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1224608974": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 26,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-11-02"
-  },
-  "1045512291": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 53,
-   "views": 225,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "834013993": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 28,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
+   "firstSeen": "2026-07-01"
   },
   "1140323664": {
    "name": "",
@@ -2756,7 +2492,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1140323921": {
+  "1224602593": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2764,9 +2500,9 @@
    "order": null,
    "order_raw": null,
    "favorite": null,
-   "order3d": 23,
-   "order3d_raw": "23",
-   "basket": 113,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 177,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2778,7 +2514,151 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-07-02"
+   "firstSeen": "2026-10-28"
+  },
+  "1224605051": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 215,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-10-28"
+  },
+  "1224608974": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 26,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-11-02"
+  },
+  "834013993": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 28,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
+  },
+  "901443685": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 114,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1224609058": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 127,
+   "views": 120,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-11-02"
+  },
+  "1140323682": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 95,
+   "views": 138,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "308170887": {
    "name": "",
@@ -2804,6 +2684,30 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
+  "130006219": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 25,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
   "1140323876": {
    "name": "",
    "price": null,
@@ -2828,7 +2732,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1140402507": {
+  "1140402581": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2838,8 +2742,8 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 113,
-   "views": 323,
+   "basket": 173,
+   "views": 242,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -2850,9 +2754,9 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-07-01"
+   "firstSeen": "2026-06-28"
   },
-  "1140323792": {
+  "736364369": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2862,8 +2766,32 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 52,
+   "basket": 27,
    "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1045512291": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 53,
+   "views": 225,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -2900,7 +2828,31 @@
    "image": null,
    "firstSeen": "2026-08-31"
   },
-  "901443685": {
+  "1140323921": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 23,
+   "order3d_raw": "23",
+   "basket": 113,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-02"
+  },
+  "86701991": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2910,7 +2862,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 114,
+   "basket": 131,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2972,7 +2924,7 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "901443788": {
+  "1140402507": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -2982,7 +2934,31 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 53,
+   "basket": 113,
+   "views": 323,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
+  "1140323792": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 52,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -2996,30 +2972,6 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "130006219": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 25,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-01"
-  },
   "1140323620": {
    "name": "",
    "price": null,
@@ -3031,6 +2983,30 @@
    "order3d": null,
    "order3d_raw": null,
    "basket": 35,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
+  },
+  "901443788": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 53,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -3068,7 +3044,7 @@
    "image": null,
    "firstSeen": "2026-07-02"
   },
-  "847776016": {
+  "772023310": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -3078,15 +3054,19 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 20,
+   "basket": 54,
    "views": null,
    "questions": null,
    "social_extra": null,
    "badges": [
-    "Hızlı Satıcı"
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-30"
+   "firstSeen": "2026-06-28"
   },
   "1142355991": {
    "name": "",
@@ -3111,30 +3091,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
-  },
-  "1224607317": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 126,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-10-31"
   },
   "736364167": {
    "name": "",
@@ -3208,6 +3164,78 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
+  "701478956": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 44,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
+  "701480694": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 59,
+   "views": 144,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
+  "1057245123": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-02"
+  },
   "1224608997": {
    "name": "",
    "price": null,
@@ -3232,7 +3260,7 @@
    "image": null,
    "firstSeen": "2026-11-02"
   },
-  "772023310": {
+  "847776016": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -3242,19 +3270,15 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 54,
+   "basket": 20,
    "views": null,
    "questions": null,
    "social_extra": null,
    "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
+    "Hızlı Satıcı"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-06-30"
   },
   "901444108": {
    "name": "",
@@ -3304,31 +3328,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "701478956": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 44,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-01"
-  },
-  "1057245123": {
+  "772308529": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -3350,9 +3350,9 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-07-02"
+   "firstSeen": "2026-06-28"
   },
-  "701480694": {
+  "1057245120": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -3362,31 +3362,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 59,
-   "views": 144,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-01"
-  },
-  "901437547": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 58,
+   "basket": 66,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -3398,7 +3374,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-30"
+   "firstSeen": "2026-06-28"
   },
   "739416538": {
    "name": "",
@@ -3472,7 +3448,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "954359466": {
+  "1224607317": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -3482,31 +3458,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 199,
-   "views": 108,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "655423584": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 83,
+   "basket": 126,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -3518,7 +3470,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-07-10"
+   "firstSeen": "2026-10-31"
   },
   "901427614": {
    "name": "",
@@ -3592,30 +3544,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "772308529": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "1140323837": {
    "name": "",
    "price": null,
@@ -3664,30 +3592,6 @@
    "image": null,
    "firstSeen": "2026-08-05"
   },
-  "1224609008": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 60,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-11-02"
-  },
   "903872945": {
    "name": "",
    "price": null,
@@ -3712,7 +3616,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "847775790": {
+  "901437547": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -3722,7 +3626,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 30,
+   "basket": 58,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -3760,30 +3664,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "125467283": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-08"
-  },
   "772303183": {
    "name": "",
    "price": null,
@@ -3807,6 +3687,30 @@
    ],
    "image": null,
    "firstSeen": "2026-06-30"
+  },
+  "655423584": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 83,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-10"
   },
   "344096123": {
    "name": "",
@@ -3928,54 +3832,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "154923203": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 22,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "772297891": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 37,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
   "1140323649": {
    "name": "",
    "price": null,
@@ -4000,7 +3856,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "1057245120": {
+  "945651489": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -4010,7 +3866,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 66,
+   "basket": null,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -4023,6 +3879,30 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
+  },
+  "1224609008": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 60,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-11-02"
   },
   "1140323878": {
    "name": "",
@@ -4069,7 +3949,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "304909286": {
+  "1224607504": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -4079,7 +3959,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 62,
+   "basket": null,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -4091,7 +3971,31 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-11-02"
+  },
+  "847775790": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 30,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
   },
   "901445433": {
    "name": "",
@@ -4117,7 +4021,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "304365085": {
+  "125467283": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -4125,10 +4029,34 @@
    "order": null,
    "order_raw": null,
    "favorite": null,
-   "order3d": 21,
-   "order3d_raw": "21",
-   "basket": 192,
-   "views": 167,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-08"
+  },
+  "954359466": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 199,
+   "views": 108,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -4237,7 +4165,7 @@
    "image": null,
    "firstSeen": "2026-08-03"
   },
-  "945651489": {
+  "154923203": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -4247,7 +4175,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": null,
+   "basket": 22,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -4259,9 +4187,9 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-06-30"
   },
-  "945479967": {
+  "772297891": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -4271,7 +4199,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 20,
+   "basket": 37,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -4283,7 +4211,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-06-30"
   },
   "304912503": {
    "name": "",
@@ -4309,30 +4237,6 @@
    "image": null,
    "firstSeen": "2026-07-02"
   },
-  "304364684": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 57,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "154466841": {
    "name": "",
    "price": null,
@@ -4356,54 +4260,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
-  },
-  "120275043": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 22,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "304912323": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 21,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
   },
   "1045501538": {
    "name": "",
@@ -4452,30 +4308,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
-  },
-  "1224607504": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-11-02"
   },
   "97606298": {
    "name": "",
@@ -4665,30 +4497,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "945607417": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 20,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
   "97574864": {
    "name": "",
    "price": null,
@@ -4712,6 +4520,78 @@
    ],
    "image": null,
    "firstSeen": "2026-07-30"
+  },
+  "945479967": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 20,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "304364684": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 57,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1140323899": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 22,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "664969524": {
    "name": "",
@@ -4757,6 +4637,30 @@
    ],
    "image": null,
    "firstSeen": "2026-07-02"
+  },
+  "304909286": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 62,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "1140487442": {
    "name": "",
@@ -4806,7 +4710,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1140323899": {
+  "116896804": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -4816,32 +4720,8 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 22,
+   "basket": null,
    "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "1140323852": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 47,
-   "views": 151,
    "questions": null,
    "social_extra": null,
    "badges": [
@@ -4878,30 +4758,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1140323672": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "736364102": {
    "name": "",
    "price": null,
@@ -4925,30 +4781,6 @@
    ],
    "image": null,
    "firstSeen": "2026-07-01"
-  },
-  "116896804": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
   },
   "847775174": {
    "name": "",
@@ -5014,7 +4846,7 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "97827059": {
+  "901442999": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -5037,6 +4869,54 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
+  },
+  "1140323672": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "120275043": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 22,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
   },
   "1053715194": {
    "name": "",
@@ -5061,30 +4941,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
-  },
-  "1142355827": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
   },
   "302230830": {
    "name": "",
@@ -5130,6 +4986,30 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
+  "97827059": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
   "154925393": {
    "name": "",
    "price": null,
@@ -5153,6 +5033,30 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
+  },
+  "1142355827": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
   },
   "772024287": {
    "name": "",
@@ -5202,6 +5106,30 @@
    "image": null,
    "firstSeen": "2026-10-28"
   },
+  "304365085": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": 21,
+   "order3d_raw": "21",
+   "basket": 192,
+   "views": 167,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
   "304912405": {
    "name": "",
    "price": null,
@@ -5213,6 +5141,30 @@
    "order3d": null,
    "order3d_raw": null,
    "basket": 94,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "120273863": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 24,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -5250,30 +5202,6 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "120273863": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 24,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "120593414": {
    "name": "",
    "price": null,
@@ -5298,7 +5226,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "175004834": {
+  "945607417": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -5308,7 +5236,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 54,
+   "basket": 20,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -5346,7 +5274,31 @@
    "image": null,
    "firstSeen": "2026-11-02"
   },
-  "1140323715": {
+  "155779464": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 26,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-02"
+  },
+  "304912323": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -5368,7 +5320,31 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-06-30"
+  },
+  "175004834": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 54,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
   },
   "701480658": {
    "name": "",
@@ -5394,54 +5370,6 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "155779464": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 26,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-02"
-  },
-  "1140323872": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 26,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "901443796": {
    "name": "",
    "price": null,
@@ -5466,7 +5394,55 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "1142355784": {
+  "1140323715": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 21,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1140323852": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 47,
+   "views": 151,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "1140323872": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -5477,78 +5453,6 @@
    "order3d": null,
    "order3d_raw": null,
    "basket": 26,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "120199038": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "901437826": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "901442999": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -5586,27 +5490,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "739819840": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "115469768": {
+  "120199038": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -5628,7 +5512,99 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-07-01"
+   "firstSeen": "2026-06-28"
+  },
+  "1142355784": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 26,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "739819840": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
+  },
+  "901437826": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "901437849": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 20,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "702042870": {
    "name": "",
@@ -5677,74 +5653,6 @@
    ],
    "image": null,
    "firstSeen": "2026-07-01"
-  },
-  "1224603563": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 21,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-10-28"
-  },
-  "664945361": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-02"
-  },
-  "901437849": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 20,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
   },
   "901437831": {
    "name": "",
@@ -5818,7 +5726,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "97554817": {
+  "664945361": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -5833,38 +5741,10 @@
    "questions": null,
    "social_extra": null,
    "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
+    "Hızlı Satıcı"
    ],
    "image": null,
-   "firstSeen": "2026-08-29"
-  },
-  "659054744": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-07-02"
   },
   "736364157": {
    "name": "",
@@ -5889,6 +5769,30 @@
    ],
    "image": null,
    "firstSeen": "2026-06-30"
+  },
+  "947445481": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "772024314": {
    "name": "",
@@ -6034,30 +5938,6 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "947445481": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "115480891": {
    "name": "",
    "price": null,
@@ -6129,30 +6009,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-30"
-  },
-  "947445615": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
   },
   "707066322": {
    "name": "",
@@ -6270,6 +6126,30 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
+  "1224610107": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 43,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-11-02"
+  },
   "945651550": {
    "name": "",
    "price": null,
@@ -6318,7 +6198,7 @@
    "image": null,
    "firstSeen": "2026-07-12"
   },
-  "1224607501": {
+  "115469768": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6340,7 +6220,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-11-30"
+   "firstSeen": "2026-07-01"
   },
   "115469860": {
    "name": "",
@@ -6390,31 +6270,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "1224610107": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 43,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-11-02"
-  },
-  "304364653": {
+  "901444133": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6462,7 +6318,7 @@
    "image": null,
    "firstSeen": "2026-08-16"
   },
-  "901444133": {
+  "304364653": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6485,30 +6341,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
-  },
-  "1053715197": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": 28,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-01"
   },
   "1140323765": {
    "name": "",
@@ -6534,6 +6366,78 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
+  "1224607501": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-11-30"
+  },
+  "1224607720": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-11-02"
+  },
+  "1053715197": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 28,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
   "120101254": {
    "name": "",
    "price": null,
@@ -6558,7 +6462,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1140323706": {
+  "1224603563": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6568,7 +6472,7 @@
    "favorite": null,
    "order3d": null,
    "order3d_raw": null,
-   "basket": 20,
+   "basket": 21,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -6580,9 +6484,9 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-10-28"
   },
-  "1142355609": {
+  "125467332": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6630,7 +6534,31 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "125467332": {
+  "1140323706": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": 20,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "659054744": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6654,7 +6582,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "736250287": {
+  "97554817": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6676,7 +6604,31 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-30"
+   "firstSeen": "2026-08-29"
+  },
+  "1142355609": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
   },
   "1140402155": {
    "name": "",
@@ -6689,30 +6641,6 @@
    "order3d": null,
    "order3d_raw": null,
    "basket": 31,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "772023360": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
    "views": null,
    "questions": null,
    "social_extra": null,
@@ -6750,7 +6678,7 @@
    "image": null,
    "firstSeen": "2026-07-13"
   },
-  "97545674": {
+  "834187765": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6774,7 +6702,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "834187765": {
+  "97545674": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6870,30 +6798,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "120593574": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "772023674": {
    "name": "",
    "price": null,
@@ -6918,7 +6822,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1224607720": {
+  "736250287": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -6940,7 +6844,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-11-02"
+   "firstSeen": "2026-06-30"
   },
   "664940326": {
    "name": "",
@@ -6990,6 +6894,30 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
+  "947445389": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-02"
+  },
   "97831704": {
    "name": "",
    "price": null,
@@ -7015,6 +6943,30 @@
    "firstSeen": "2026-10-04"
   },
   "801142206": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "772023360": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -7227,30 +7179,6 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "1140323859": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
   "772023688": {
    "name": "",
    "price": null,
@@ -7275,7 +7203,79 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "834193253": {
+  "1140323859": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
+  },
+  "120593574": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "947445615": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "736364331": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -7323,7 +7323,7 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "736364331": {
+  "834193253": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -7443,30 +7443,6 @@
    "image": null,
    "firstSeen": "2026-07-01"
   },
-  "834013696": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
   "736230221": {
    "name": "",
    "price": null,
@@ -7490,54 +7466,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
-  },
-  "97831309": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-10-02"
-  },
-  "834188146": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-01"
   },
   "125467238": {
    "name": "",
@@ -7563,7 +7491,7 @@
    "image": null,
    "firstSeen": "2026-06-30"
   },
-  "834010579": {
+  "834013696": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -7585,7 +7513,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-30"
+   "firstSeen": "2026-06-28"
   },
   "834011806": {
    "name": "",
@@ -7611,7 +7539,55 @@
    "image": null,
    "firstSeen": "2026-08-04"
   },
-  "834186818": {
+  "834188146": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
+  "97831309": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-10-02"
+  },
+  "834010579": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -7683,6 +7659,30 @@
    "image": null,
    "firstSeen": "2026-10-02"
   },
+  "834186818": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
+  },
   "736230301": {
    "name": "",
    "price": null,
@@ -7730,30 +7730,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
-  },
-  "664398214": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-06"
   },
   "834045684": {
    "name": "",
@@ -7803,7 +7779,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "947445460": {
+  "664398214": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -7825,31 +7801,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "834271448": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-01"
+   "firstSeen": "2026-07-06"
   },
   "946947837": {
    "name": "",
@@ -7875,6 +7827,54 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
+  "834271448": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
+  "947445460": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
+  },
   "834181204": {
    "name": "",
    "price": null,
@@ -7899,79 +7899,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "947445389": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-02"
-  },
   "947445417": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-28"
-  },
-  "97831721": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-10-02"
-  },
-  "947445358": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -8019,7 +7947,7 @@
    "image": null,
    "firstSeen": "2026-06-28"
   },
-  "97831440": {
+  "947445358": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -8041,9 +7969,9 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-07-01"
+   "firstSeen": "2026-06-28"
   },
-  "947445403": {
+  "97831721": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -8065,7 +7993,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-30"
+   "firstSeen": "2026-10-02"
   },
   "947445468": {
    "name": "",
@@ -8091,7 +8019,7 @@
    "image": null,
    "firstSeen": "2026-07-02"
   },
-  "834193362": {
+  "947445403": {
    "name": "",
    "price": null,
    "ratingCount": null,
@@ -8113,7 +8041,7 @@
     "Süper Kampanya"
    ],
    "image": null,
-   "firstSeen": "2026-06-28"
+   "firstSeen": "2026-06-30"
   },
   "97831278": {
    "name": "",
@@ -8138,78 +8066,6 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
-  },
-  "834010328": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-06-30"
-  },
-  "772024856": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-01"
-  },
-  "97831425": {
-   "name": "",
-   "price": null,
-   "ratingCount": null,
-   "rating": null,
-   "order": null,
-   "order_raw": null,
-   "favorite": null,
-   "order3d": null,
-   "order3d_raw": null,
-   "basket": null,
-   "views": null,
-   "questions": null,
-   "social_extra": null,
-   "badges": [
-    "Hızlı Satıcı",
-    "simplified_badge",
-    "Kargo Bedava",
-    "2. Ürün %20",
-    "Süper Kampanya"
-   ],
-   "image": null,
-   "firstSeen": "2026-07-01"
   },
   "947445773": {
    "name": "",
@@ -8258,6 +8114,126 @@
    ],
    "image": null,
    "firstSeen": "2026-06-28"
+  },
+  "97831440": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
+  "834193362": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-28"
+  },
+  "97831425": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
+  },
+  "834010328": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-06-30"
+  },
+  "772024856": {
+   "name": "",
+   "price": null,
+   "ratingCount": null,
+   "rating": null,
+   "order": null,
+   "order_raw": null,
+   "favorite": null,
+   "order3d": null,
+   "order3d_raw": null,
+   "basket": null,
+   "views": null,
+   "questions": null,
+   "social_extra": null,
+   "badges": [
+    "Hızlı Satıcı",
+    "simplified_badge",
+    "Kargo Bedava",
+    "2. Ürün %20",
+    "Süper Kampanya"
+   ],
+   "image": null,
+   "firstSeen": "2026-07-01"
   },
   "834181261": {
    "name": "",
