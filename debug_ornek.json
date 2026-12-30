@@ -1,147 +1,41 @@
 {
- "date": "2026-12-27",
+ "date": "2026-12-30",
  "katalog_ham_urunler": [
-  {
-   "id": 1045513205,
-   "contentId": 1045513205,
-   "listingId": "f5e07be94c9b8cd2bba0e9dbc16f9d9a",
-   "merchantId": 191874,
-   "campaignId": 61,
-   "boutiqueId": 61,
-   "itemNumber": 1446678475,
-   "brandId": 11222,
-   "category": {
-    "id": 563,
-    "name": "Pijama Takımı"
-   },
-   "cardType": "PRODUCT",
-   "badges": {
-    "unknownBadge": {
-     "title": "Hızlı Satıcı",
-     "type": "FAST_SELLER"
-    }
-   },
-   "url": "/los-ojos/x-ece-kahverengi-modal-kumasli-uzun-kollu-esofmanli-pijama-takimi-ribbed-pj2-p-1045513205?boutiqueId=61&merchantId=191874",
-   "title": {
-    "name": "x Ece Kahverengi Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
-    "brand": "Los Ojos",
-    "officialSeller": true
-   },
-   "media": {
-    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/3f2bcaab-5304-318c-b065-e5a5a9800716/1_org_zoom.jpg",
-    "images": [
-     "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/3f2bcaab-5304-318c-b065-e5a5a9800716/1_org_zoom.jpg",
-     "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/13/c119b185-bb57-3533-9003-d38c22e0fe92/1_org_zoom.jpg",
-     "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/f156793a-ac42-3c61-b682-70fcdc96dcef/1_org_zoom.jpg",
-     "https://cdn.dsmcdn.com/mnresize/400/-/ty1787/prod/QC_PREP/20251106/13/007d563b-8eae-38fe-a27d-4b0be3b801df/1_org_zoom.jpg",
-     "https://cdn.dsmcdn.com/mnresize/400/-/ty1787/prod/QC_PREP/20251106/13/c37ca2cc-780b-3d68-84fc-1163a0604400/1_org_zoom.jpg",
-     "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/13/d00da13a-4d66-312b-9dff-6e9414411fb2/1_org_zoom.jpg",
-     "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/98bbd70c-2a3a-394d-abdb-14f4ee28a4d5/1_org_zoom.jpg"
-    ],
-    "placeholder": "https://cdn.dsmcdn.com/sfweb-search/images/trendyol-product-card-placeholder_1759241898120.svg"
-   },
-   "price": {
-    "sanitizedPrice": {
-     "type": "default",
-     "finalPrice": {
-      "value": 944.5,
-      "text": "944,50"
-     },
-     "currency": "TL"
-    }
-   },
-   "appPrice": {
-    "oldPrice": "944,50",
-    "newPrice": "929,50",
-    "integerPart": "929,50",
-    "decimalPart": "00",
-    "discountPercentage": 2,
-    "currency": "TL",
-    "codeName": "HELLO40",
-    "discountLimit": 38
-   },
-   "labels": {
-    "topLabels": [
-     {
-      "type": "simplified_badge",
-      "badge": {
-       "type": "FREE_CARGO",
-       "title": "Kargo Bedava",
-       "icon": "https://cdn.dsmcdn.com/sfweb-search/images/icon_1746526403138.svg",
-       "color": "#666"
-      }
-     },
-     {
-      "type": "simplified_badge",
-      "badge": {
-       "type": "TAKE_MORE_PAY_LESS",
-       "title": "2. Ürün %20",
-       "icon": "https://cdn.dsmcdn.com/sfweb-search/images/icon_1746526420395.svg",
-       "color": "var(--text-primary, #f27a1a)"
-      }
-     }
-    ],
-    "stripBadge": {
-     "type": "SUPER_PROMO",
-     "title": "Süper Kampanya",
-     "color": "linear-gradient(90deg, #2D62FF 0%, #560090 100%)"
-    },
-    "simplifiedBadges": [
-     {
-      "type": "FREE_CARGO",
-      "title": "Kargo Bedava",
-      "icon": "https://cdn.dsmcdn.com/sfweb-search/images/icon_1746526403138.svg",
-      "color": "#666"
-     },
-     {
-      "type": "TAKE_MORE_PAY_LESS",
-      "title": "2. Ürün %20",
-      "icon": "https://cdn.dsmcdn.com/sfweb-search/images/icon_1746526420395.svg",
-      "color": "var(--text-primary, #f27a1a)"
-     }
-    ],
-    "dealBadge": null
-   },
-   "tagDetails": [],
-   "rating": {
-    "average": 4.294301815904822,
-    "averageText": "4.3",
-    "totalCount": 1597,
-    "hasPhotos": true
-   },
-   "delivery": {
-    "rushDelivery": false,
-    "sameDayShipping": false,
-    "nextDayDelivery": true,
-    "tomorrowShipping": true,
-    "freeCargo": true
-   },
-   "variants": {
-    "isOneSize": false,
-    "variantId": "xs",
-    "size": {
-     "count": 1,
-     "selectedLabel": "XS"
-    }
-   },
-   "flags": {
-    "isSexualContent": false,
-    "isTobacco": false,
-    "hasCollectableCoupon": false,
-    "isChoiceNNStoreProduct": false,
-    "hasCodePromo": false,
-    "hasFastDeliveryTag": false
-   },
-   "groupId": 789275283,
-   "cleanUrlFragments": {
-    "brandName": "Los Ojos",
-    "name": "x Ece Kahverengi Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
-    "webBrandName": "Los Ojos"
-   }
-  },
   {
    "id": 729649808,
    "contentId": 729649808,
+   "filterableLabelIds": [
+    "fbdf1d65-344d-4ddf-9566-123a5578fdc4",
+    "53f7d86b-1d4c-48e3-8ff8-2c493e700c87",
+    "7ac08395-d8f5-445f-8fbd-db1c02e3cde9",
+    "937dd163-52a7-4d88-9ea3-a58210afe8e0",
+    "12af30f5-56d3-4726-9fa2-ddb2fc1a1db2",
+    "5684264c-cda8-4abe-b567-9d62b6a3a203",
+    "1f7058b2-5ca3-4a05-bd00-eb38aa1054b0",
+    "1472be55-33b4-4cd1-a672-b691b3e6308b",
+    "ec6492c6-2144-462d-aa94-ab3558eb8842",
+    "712afb9b-2d3e-401f-9889-e228fa5441ad",
+    "dbecc198-4b6c-4242-837c-ccc4d771d8a5",
+    "fc2dfa20-8ffc-4b70-b7f1-7e18b86d236d",
+    "aef94e9a-6212-44cd-8191-a93b265bbd9e",
+    "a621e00c-8a05-43ab-91d7-8cd4ad9b84ee",
+    "bee68938-874f-4eb5-8349-92f6e7dcd587",
+    "5a9844e2-f3bf-4896-b272-2d31095d42cc",
+    "95aff22f-dba8-4bd4-8439-d9018dcaf826",
+    "07b4620e-0350-4479-96c9-4c52f54e85ef",
+    "197c903c-fec9-4dc7-aecc-60759828c9fd",
+    "ad1b5bd4-50a3-4f01-a3ac-16286f562029",
+    "b86078e5-c3b1-48cb-bb07-dc14eb8a67c2",
+    "22f48bf8-1f0d-4a8f-9398-7eee8a3c24db",
+    "f50460a3-9d88-4a15-b29e-5d13253d4be9",
+    "91f34656-f4e9-4b6a-b830-6809e5facb26",
+    "1ad56800-6cb4-4efb-8658-b995fa3bdacc",
+    "d4466552-5979-40bc-ad82-1563150473d4"
+   ],
+   "productGroupTags": [
+    "0b6e145f-4651-4e63-bc26-5abf0efad404",
+    "e930ffa0-9be9-4b76-8ce6-2cf2ac526186"
+   ],
    "listingId": "0e737ce5d3eb58c0fc7305f5a8a0a7cd",
    "merchantId": 191874,
    "campaignId": 61,
@@ -250,9 +144,9 @@
     }
    ],
    "rating": {
-    "average": 4.034489152605229,
+    "average": 4.035311517840636,
     "averageText": "4.0",
-    "totalCount": 5393,
+    "totalCount": 5409,
     "hasPhotos": true
    },
    "delivery": {
@@ -296,10 +190,182 @@
     ],
     "isEnergyClass": false
    }
+  },
+  {
+   "id": 1045513205,
+   "contentId": 1045513205,
+   "filterableLabelIds": [
+    "12af30f5-56d3-4726-9fa2-ddb2fc1a1db2",
+    "15bdf5e3-0be5-4590-88c0-59f185fd7ca5",
+    "b0742e52-980e-4ad6-9f74-f6e59e69282f",
+    "1f7058b2-5ca3-4a05-bd00-eb38aa1054b0",
+    "1472be55-33b4-4cd1-a672-b691b3e6308b",
+    "ec6492c6-2144-462d-aa94-ab3558eb8842",
+    "8ba6943e-c12e-4dc5-b851-78013fe5acc8",
+    "712afb9b-2d3e-401f-9889-e228fa5441ad",
+    "8c05dfbc-d645-45ad-b841-e8f75c8b195a",
+    "c6fd5c67-81d7-4241-a17c-f27aff157f82",
+    "a621e00c-8a05-43ab-91d7-8cd4ad9b84ee",
+    "bee68938-874f-4eb5-8349-92f6e7dcd587",
+    "95aff22f-dba8-4bd4-8439-d9018dcaf826",
+    "07b4620e-0350-4479-96c9-4c52f54e85ef",
+    "197c903c-fec9-4dc7-aecc-60759828c9fd",
+    "22f48bf8-1f0d-4a8f-9398-7eee8a3c24db",
+    "b86078e5-c3b1-48cb-bb07-dc14eb8a67c2",
+    "13d78141-da0b-4038-9cd2-f22c62dd9629",
+    "4fce1c2d-2ecb-4209-afd6-81ad9b2d42ea",
+    "02f098aa-d4d3-43bc-b947-20762dd3c853",
+    "1fb8a1e8-0d4a-4626-96dc-e4bccc6ff013",
+    "43d6a069-8e7a-41e8-8c8e-667e5780aa70",
+    "f50460a3-9d88-4a15-b29e-5d13253d4be9",
+    "1ad56800-6cb4-4efb-8658-b995fa3bdacc",
+    "181b8fa7-4aaa-463a-a71a-b5d0411b693b",
+    "80bdf34a-3217-48e2-8971-eb74d16391a7",
+    "cb1c377a-0043-4b85-a13d-a2c7d67b904b"
+   ],
+   "productGroupTags": [
+    "0b6e145f-4651-4e63-bc26-5abf0efad404",
+    "e930ffa0-9be9-4b76-8ce6-2cf2ac526186"
+   ],
+   "listingId": "f5e07be94c9b8cd2bba0e9dbc16f9d9a",
+   "merchantId": 191874,
+   "campaignId": 61,
+   "boutiqueId": 61,
+   "itemNumber": 1446678475,
+   "brandId": 11222,
+   "category": {
+    "id": 563,
+    "name": "Pijama Takımı"
+   },
+   "cardType": "PRODUCT",
+   "badges": {
+    "unknownBadge": {
+     "title": "Hızlı Satıcı",
+     "type": "FAST_SELLER"
+    }
+   },
+   "url": "/los-ojos/x-ece-kahverengi-modal-kumasli-uzun-kollu-esofmanli-pijama-takimi-ribbed-pj2-p-1045513205?boutiqueId=61&merchantId=191874",
+   "title": {
+    "name": "x Ece Kahverengi Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
+    "brand": "Los Ojos",
+    "officialSeller": true
+   },
+   "media": {
+    "image": "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/3f2bcaab-5304-318c-b065-e5a5a9800716/1_org_zoom.jpg",
+    "images": [
+     "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/3f2bcaab-5304-318c-b065-e5a5a9800716/1_org_zoom.jpg",
+     "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/13/c119b185-bb57-3533-9003-d38c22e0fe92/1_org_zoom.jpg",
+     "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/f156793a-ac42-3c61-b682-70fcdc96dcef/1_org_zoom.jpg",
+     "https://cdn.dsmcdn.com/mnresize/400/-/ty1787/prod/QC_PREP/20251106/13/007d563b-8eae-38fe-a27d-4b0be3b801df/1_org_zoom.jpg",
+     "https://cdn.dsmcdn.com/mnresize/400/-/ty1787/prod/QC_PREP/20251106/13/c37ca2cc-780b-3d68-84fc-1163a0604400/1_org_zoom.jpg",
+     "https://cdn.dsmcdn.com/mnresize/400/-/ty1786/prod/QC_PREP/20251106/13/d00da13a-4d66-312b-9dff-6e9414411fb2/1_org_zoom.jpg",
+     "https://cdn.dsmcdn.com/mnresize/400/-/ty1785/prod/QC_PREP/20251106/13/98bbd70c-2a3a-394d-abdb-14f4ee28a4d5/1_org_zoom.jpg"
+    ],
+    "placeholder": "https://cdn.dsmcdn.com/sfweb-search/images/trendyol-product-card-placeholder_1759241898120.svg"
+   },
+   "price": {
+    "sanitizedPrice": {
+     "type": "default",
+     "finalPrice": {
+      "value": 944.5,
+      "text": "944,50"
+     },
+     "currency": "TL"
+    }
+   },
+   "appPrice": {
+    "oldPrice": "944,50",
+    "newPrice": "929,50",
+    "integerPart": "929,50",
+    "decimalPart": "00",
+    "discountPercentage": 2,
+    "currency": "TL",
+    "codeName": "HELLO40",
+    "discountLimit": 38
+   },
+   "labels": {
+    "topLabels": [
+     {
+      "type": "simplified_badge",
+      "badge": {
+       "type": "FREE_CARGO",
+       "title": "Kargo Bedava",
+       "icon": "https://cdn.dsmcdn.com/sfweb-search/images/icon_1746526403138.svg",
+       "color": "#666"
+      }
+     },
+     {
+      "type": "simplified_badge",
+      "badge": {
+       "type": "TAKE_MORE_PAY_LESS",
+       "title": "2. Ürün %20",
+       "icon": "https://cdn.dsmcdn.com/sfweb-search/images/icon_1746526420395.svg",
+       "color": "var(--text-primary, #f27a1a)"
+      }
+     }
+    ],
+    "stripBadge": {
+     "type": "SUPER_PROMO",
+     "title": "Süper Kampanya",
+     "color": "linear-gradient(90deg, #2D62FF 0%, #560090 100%)"
+    },
+    "simplifiedBadges": [
+     {
+      "type": "FREE_CARGO",
+      "title": "Kargo Bedava",
+      "icon": "https://cdn.dsmcdn.com/sfweb-search/images/icon_1746526403138.svg",
+      "color": "#666"
+     },
+     {
+      "type": "TAKE_MORE_PAY_LESS",
+      "title": "2. Ürün %20",
+      "icon": "https://cdn.dsmcdn.com/sfweb-search/images/icon_1746526420395.svg",
+      "color": "var(--text-primary, #f27a1a)"
+     }
+    ],
+    "dealBadge": null
+   },
+   "tagDetails": [],
+   "rating": {
+    "average": 4.290142591444513,
+    "averageText": "4.3",
+    "totalCount": 1613,
+    "hasPhotos": true
+   },
+   "delivery": {
+    "rushDelivery": false,
+    "sameDayShipping": false,
+    "nextDayDelivery": true,
+    "tomorrowShipping": true,
+    "freeCargo": true
+   },
+   "variants": {
+    "isOneSize": false,
+    "variantId": "xs",
+    "size": {
+     "count": 1,
+     "selectedLabel": "XS"
+    }
+   },
+   "flags": {
+    "isSexualContent": false,
+    "isTobacco": false,
+    "hasCollectableCoupon": false,
+    "isChoiceNNStoreProduct": false,
+    "hasCodePromo": false,
+    "hasFastDeliveryTag": false
+   },
+   "groupId": 789275283,
+   "cleanUrlFragments": {
+    "brandName": "Los Ojos",
+    "name": "x Ece Kahverengi Modal Kumaşlı Uzun Kollu Eşofmanlı Pijama Takımı Ribbed PJ2",
+    "webBrandName": "Los Ojos"
+   }
   }
  ],
  "sosyal_api_ham": {},
  "detay_soru_parcalari": [
+  "e([a-z]{2}-[a-z]{2})/account/login-activities\",\"/account/my-questions\",\"/:language([a-z]{2})/account/my-questions\",\"/:culture([a-z]{2}-[a-z]{2})/account/my-questions\",\"/hesabim\",\"/:language([a-z]{2})/hesabim\",\"/:culture([a-z]{2}",
   "/:brandName/:productName-p-:productContentId(\\\\d+)/merchant-questions\",\"/:language(ar|bg|cs|de|el|en|hu|pl|ro|rs|sk|uk)/:blacklist(pd)?/:brandName/:productName-p-:productContentId(\\\\d+)/merchant-questions\",\"/:culture(ar-qa|en-qa",
   "/:brandName/:productName-p-:productContentId(\\\\d+)/merchant-questions\",\"/:blacklist(pd)?/:brandName/:productName-p-:productContentId(\\\\d+)/saticiya-soru-sor\",\"/:language(ar|bg|cs|de|el|en|hu|pl|ro|rs|sk|uk)/:blacklist(pd)?/:bran",
   "(pd)?/:brandName/:productName-p-:productContentId(\\\\d+)/ask-question\",\"/:language(ar|bg|cs|de|el|en|hu|pl|ro|rs|sk|uk)/:blacklist(pd)?/:brandName/:productName-p-:productContentId(\\\\d+)/ask-question\",\"/:culture(ar-qa|en-qa|ar-kw|",
@@ -308,23 +374,22 @@
   "mımıza Katılın\",\"about_us\":\"Hakkımızda\",\"trendyol_assistant_question_text\":\"Yardım ister misiniz? Bize danışın.\",\"trendyol_assistant\":\"Trendyol Asistan\",\"shipping_return\":\"Kargo ve İadeler\",\"help_center\":\"Yardım Merkezi\",\"shop_i",
   "im\",\"header_my_reviews\":\"Değerlendirmelerim\",\"header_seller_questions\":\"Satıcı Mesajlarım\",\"header_loan\":\"Krediler\",\"header_raffle\":\"Şanslı Çekiliş\",\"header_my_coupons\":\"İndirim Kuponlarım\",\"header_my_personal_details\":\"Kullanıc",
   "_logo\":\"Trendyol\",\"site_logo_milla\":\"Trendyolmilla\",\"header_questions\":\"Mesajlarım\",\"header_trendyol_assistant_milla\":\"Asistan\",\"flash_sales\":\"Flaş Ürünler\",\"best_sellers\":\"Çok Satanlar\",\"navigation_onboarding_title\":\"Aradığın T",
-  "\":false,\"hasPromoExclude\":false,\"originInfo\":\"TR\"},\"isSellerQuestionEnabled\":true,\"favoriteCount\":146491,\"attributes\":[{\"key\":{\"id\":33,\"name\":\"Desen\"},\"value\":{\"id\":261977,\"name\":\"Düz\"},\"searchable\":true,\"type\":\"Pattern\",\"isStar",
-  "3E{reviewCount}\\u003C\\u002Fbold\\u003E Değerlendirme\",\"total-questions-label\":\"\\u003Cbold\\u003E{questionCount}\\u003C\\u002Fbold\\u003E Soru-Cevap\",\"favorites-summary.count\":\"{favoriteCount}\",\"favorites-summary.count-with-label\":\"{f",
+  "\":false,\"hasPromoExclude\":false,\"originInfo\":\"TR\"},\"isSellerQuestionEnabled\":true,\"favoriteCount\":194984,\"attributes\":[{\"key\":{\"id\":200,\"name\":\"Kumaş Tipi\"},\"value\":{\"id\":2190,\"name\":\"Dokuma\"},\"searchable\":true,\"type\":\"Fabric Ty",
+  " {\\u003Cb\\u003E#\\u003C\\u002Fb\\u003E Değerlendirme}}\",\"total-questions-label\":\"\\u003Cbold\\u003E{questionCount}\\u003C\\u002Fbold\\u003E Soru-Cevap\",\"favorites-summary.count\":\"{favoriteCount}\",\"favorites-summary.count-with-label\":\"{f",
   "\"go-to-store-button-label-secondary\":\"Mağazaya Git\",\"seller-questions\":\"Satıcı Soruları ({questionCount})\",\"questions\":\"Toplam Fiyat\",\"your-question\":\"Sorunuz\",\"publish-question-criteria\":\"Soru Yayınlama Kriterlerimiz\",\"ask-ques",
   "ili sorularınızı buradan satıcıya sorabilirsiniz.\",\"art:ask-question-info\":\"Eser özellikleriyle ilgili sorularınızı buradan satıcıya sorabilirsiniz.\",\"ask-question-to-merchant\":\"Satıcıya Soru Sor\",\"privacy-statement-prompt\":\"Sor",
   "Sözleşmesi\\u003C\\u002Fbutton\\u003E'ni kabul ediyorum.\",\"ask-question-send-question-button-text\":\"Gönder\",\"ask-question-success-title\":\"Sorunuzu Satıcımıza İlettik\",\"ask-question-success-text\":\"Cevaplandığında size bir e-posta il",
-  "ms-of-use\":\"Kullanıcı Sözleşmesi\",\"return-back\":\"Geri Dön\",\"questions-answers\":\"Soru & Cevap\",\"hour\":\"saat\",\"minutes\":\"dakika\",\"seconds\":\"saniye\",\"authorized-seller\":\"Yetkili Satıcı\",\"follow-to-win.modal.title\":\"{priceWithCurren",
-  "puzzle-gateway=\"Product\" fragment-partial=\"product-merchant-questions\"><script>window[\"__envoy_product-merchant-questions__CLIENTSIDE_RENDER\"]=true</script><script>window[\"__envoy_product-merchant-questions__CONDITION\"]=true</sc"
+  "ms-of-use\":\"Kullanıcı Sözleşmesi\",\"return-back\":\"Geri Dön\",\"questions-answers\":\"Soru & Cevap\",\"hour\":\"saat\",\"minutes\":\"dakika\",\"seconds\":\"saniye\",\"authorized-seller\":\"Yetkili Satıcı\",\"follow-to-win.modal.title\":\"{priceWithCurren"
  ],
  "sepet_kesif": {
-  "1045513205": {
+  "729649808": {
    "detay_parcalari": [
-    "ngi\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,8B\"},{\"key\":\"favoriteCount\",\"value\":\"146,4B\"},{\"key\":\"pageViewCount\",\"value\":\"1,4B\"}]},\"listings\":{\"10455132",
-    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,8B\"},{\"key\":\"favoriteCount\",\"value\":\"146,4B\"},{\"key\":\"pageViewCount\",\"value\":\"1,4B\"}]},\"listings\":{\"1045513205",
-    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,8B\"},{\"key\":\"favoriteCount\",\"value\":\"146,4B\"},{\"key\":\"pageViewCount\",\"value\":\"1,4B\"}]},\"listings\":{\"1045513205",
-    "\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,8B\"},{\"key\":\"favoriteCount\",\"value\":\"146,4B\"},{\"key\":\"pageViewCount\",\"value\":\"1,4B\"}]},\"listings\":{\"1045513205\":{\"f5e07be94c9b8cd2bba0e9dbc16f9d9a\":{\"availableQuantity\":null,\"sellingOut\":",
-    "\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,8B\"},{\"key\":\"favoriteCount\",\"value\":\"146,4B\"},{\"key\":\"pageViewCount\",\"value\":\"1,4B\"}]},\"listings\":{\"1045513205\":{\"f5e07be94c9b8cd2bba0e9dbc16f9d9a\":{\"availableQuantity\":null,\"sellingOut\":",
-    "e,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,8B\"},{\"key\":\"favoriteCount\",\"value\":\"146,4B\"},{\"key\":\"pageViewCount\",\"value\":\"1,4B\"}]},\"listings\":{\"1045513205\":{\"f5e07be94c9b8cd2bba0e9dbc16f9d9a\":{\"availableQuantity\":null,\"sellingOut\":",
+    "yah\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,5B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"629\"}]},\"listings\":{\"729649808\":{",
+    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,5B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"629\"}]},\"listings\":{\"729649808\":{\"0",
+    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,5B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"629\"}]},\"listings\":{\"729649808\":{\"0",
+    ",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,5B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"629\"}]},\"listings\":{\"729649808\":{\"0e737ce5d3eb58c0fc7305f5a8a0a7cd\":{\"availableQuantity\":null,\"sellingOut\":fals",
+    "l\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,5B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"629\"}]},\"listings\":{\"729649808\":{\"0e737ce5d3eb58c0fc7305f5a8a0a7cd\":{\"availableQuantity\":null,\"sellingOut\":fals",
+    "ue,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,5B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"629\"}]},\"listings\":{\"729649808\":{\"0e737ce5d3eb58c0fc7305f5a8a0a7cd\":{\"availableQuantity\":null,\"sellingOut\":fals",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"{hour} saat\",\"sold-product-info-remaining-time-seconds\":\"{second} saniye\",\"sold-product-info-remaining"
@@ -333,14 +398,14 @@
    "productgw_socialproof": "HATA: HTTP Error 556: <none>",
    "socialproof_service": "HATA: HTTP Error 556: <none>"
   },
-  "729649808": {
+  "1045513205": {
    "detay_parcalari": [
-    "yah\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,9B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"916\"}]},\"listings\":{\"729649808\":{",
-    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,9B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"916\"}]},\"listings\":{\"729649808\":{\"0",
-    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,9B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"916\"}]},\"listings\":{\"729649808\":{\"0",
-    ",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,9B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"916\"}]},\"listings\":{\"729649808\":{\"0e737ce5d3eb58c0fc7305f5a8a0a7cd\":{\"availableQuantity\":null,\"sellingOut\":fals",
-    "l\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,9B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"916\"}]},\"listings\":{\"729649808\":{\"0e737ce5d3eb58c0fc7305f5a8a0a7cd\":{\"availableQuantity\":null,\"sellingOut\":fals",
-    "ue,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"729649808\":[{\"key\":\"basketCount\",\"value\":\"2,9B\"},{\"key\":\"favoriteCount\",\"value\":\"195B\"},{\"key\":\"pageViewCount\",\"value\":\"916\"}]},\"listings\":{\"729649808\":{\"0e737ce5d3eb58c0fc7305f5a8a0a7cd\":{\"availableQuantity\":null,\"sellingOut\":fals",
+    "ngi\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,1B\"},{\"key\":\"favoriteCount\",\"value\":\"146,3B\"},{\"key\":\"pageViewCount\",\"value\":\"900\"}]},\"listings\":{\"104551320",
+    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,1B\"},{\"key\":\"favoriteCount\",\"value\":\"146,3B\"},{\"key\":\"pageViewCount\",\"value\":\"900\"}]},\"listings\":{\"1045513205\"",
+    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,1B\"},{\"key\":\"favoriteCount\",\"value\":\"146,3B\"},{\"key\":\"pageViewCount\",\"value\":\"900\"}]},\"listings\":{\"1045513205\"",
+    "\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,1B\"},{\"key\":\"favoriteCount\",\"value\":\"146,3B\"},{\"key\":\"pageViewCount\",\"value\":\"900\"}]},\"listings\":{\"1045513205\":{\"f5e07be94c9b8cd2bba0e9dbc16f9d9a\":{\"availableQuantity\":null,\"sellingOut\":f",
+    "\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,1B\"},{\"key\":\"favoriteCount\",\"value\":\"146,3B\"},{\"key\":\"pageViewCount\",\"value\":\"900\"}]},\"listings\":{\"1045513205\":{\"f5e07be94c9b8cd2bba0e9dbc16f9d9a\":{\"availableQuantity\":null,\"sellingOut\":f",
+    "e,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"1045513205\":[{\"key\":\"basketCount\",\"value\":\"3,1B\"},{\"key\":\"favoriteCount\",\"value\":\"146,3B\"},{\"key\":\"pageViewCount\",\"value\":\"900\"}]},\"listings\":{\"1045513205\":{\"f5e07be94c9b8cd2bba0e9dbc16f9d9a\":{\"availableQuantity\":null,\"sellingOut\":f",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"{hour} saat\",\"sold-product-info-remaining-time-seconds\":\"{second} saniye\",\"sold-product-info-remaining"
@@ -351,12 +416,12 @@
   },
   "129998832": {
    "detay_parcalari": [
-    "yah\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,9B\"},{\"key\":\"favoriteCount\",\"value\":\"339,3B\"},{\"key\":\"pageViewCount\",\"value\":\"1,1B\"}]},\"listings\":{\"129998832",
-    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,9B\"},{\"key\":\"favoriteCount\",\"value\":\"339,3B\"},{\"key\":\"pageViewCount\",\"value\":\"1,1B\"}]},\"listings\":{\"129998832\":",
-    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,9B\"},{\"key\":\"favoriteCount\",\"value\":\"339,3B\"},{\"key\":\"pageViewCount\",\"value\":\"1,1B\"}]},\"listings\":{\"129998832\":",
-    ",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,9B\"},{\"key\":\"favoriteCount\",\"value\":\"339,3B\"},{\"key\":\"pageViewCount\",\"value\":\"1,1B\"}]},\"listings\":{\"129998832\":{\"c468226084be5667e492771e8b66fedc\":{\"availableQuantity\":null,\"sellingOut\":f",
-    "l\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,9B\"},{\"key\":\"favoriteCount\",\"value\":\"339,3B\"},{\"key\":\"pageViewCount\",\"value\":\"1,1B\"}]},\"listings\":{\"129998832\":{\"c468226084be5667e492771e8b66fedc\":{\"availableQuantity\":null,\"sellingOut\":f",
-    "ue,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,9B\"},{\"key\":\"favoriteCount\",\"value\":\"339,3B\"},{\"key\":\"pageViewCount\",\"value\":\"1,1B\"}]},\"listings\":{\"129998832\":{\"c468226084be5667e492771e8b66fedc\":{\"availableQuantity\":null,\"sellingOut\":f",
+    "yah\"},\"energyClass\":{},\"isRefundable\":true,\"isGlobalBrand\":false,\"sgrPrice\":\"\",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,7B\"},{\"key\":\"favoriteCount\",\"value\":\"338,9B\"},{\"key\":\"pageViewCount\",\"value\":\"856\"}]},\"listings\":{\"129998832\"",
+    "www.trendyol.com\",\"pageType\":\"product_detail\",\"shellPageType\":\"product_detail\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,7B\"},{\"key\":\"favoriteCount\",\"value\":\"338,9B\"},{\"key\":\"pageViewCount\",\"value\":\"856\"}]},\"listings\":{\"129998832\":{",
+    ":\"pdp\",\"layoutPageType\":\"product_detail\",\"isInstallmentOfferTableEnabled\":true,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,7B\"},{\"key\":\"favoriteCount\",\"value\":\"338,9B\"},{\"key\":\"pageViewCount\",\"value\":\"856\"}]},\"listings\":{\"129998832\":{",
+    ",\"socialProofV2\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,7B\"},{\"key\":\"favoriteCount\",\"value\":\"338,9B\"},{\"key\":\"pageViewCount\",\"value\":\"856\"}]},\"listings\":{\"129998832\":{\"c468226084be5667e492771e8b66fedc\":{\"availableQuantity\":null,\"sellingOut\":fa",
+    "l\",\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,7B\"},{\"key\":\"favoriteCount\",\"value\":\"338,9B\"},{\"key\":\"pageViewCount\",\"value\":\"856\"}]},\"listings\":{\"129998832\":{\"c468226084be5667e492771e8b66fedc\":{\"availableQuantity\":null,\"sellingOut\":fa",
+    "ue,\"socialProof\":{\"isSuccess\":true,\"data\":{\"socialProofs\":{\"129998832\":[{\"key\":\"basketCount\",\"value\":\"1,7B\"},{\"key\":\"favoriteCount\",\"value\":\"338,9B\"},{\"key\":\"pageViewCount\",\"value\":\"856\"}]},\"listings\":{\"129998832\":{\"c468226084be5667e492771e8b66fedc\":{\"availableQuantity\":null,\"sellingOut\":fa",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"saat\",\"sold-product-info-remaining-time-seconds\":\"saniye\",\"sold-product-info-remaining-time-minutes\":\"",
     "tle\":\"Diğer Flaş İndirimli Ürünleri Gör\",\"sold-product-info-text\":\"{count} adet satıldı\",\"sold-product-info-remaining-time-text\":\"KALAN SÜRE\",\"sold-product-info-remaining-time-hours\":\"{hour} saat\",\"sold-product-info-remaining-time-seconds\":\"{second} saniye\",\"sold-product-info-remaining"
